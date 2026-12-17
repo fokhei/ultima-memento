@@ -52,9 +52,8 @@ World.exe.config
 src/World.exe - Shortcut
 World/Data/Files
 World/Saves
-World/Saves/*.*
 World/Data/Data.ref
-
+World/docs
 
 
 World/Roslyn
