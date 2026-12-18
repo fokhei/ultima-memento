@@ -54,6 +54,7 @@ World/Data/Files
 World/Saves
 World/Data/Data.ref
 World/docs
+World/Crash*.log
 
 
 World/Roslyn
