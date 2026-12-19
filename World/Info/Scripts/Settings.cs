@@ -29,7 +29,7 @@ namespace Server
 
 	// Enables output messages to the console. Messages are from tasks that run and the steps of running the world building command.
 
-		public static bool ConsoleLog = false;
+		public static bool ConsoleLog = true;
 
 	// These settings will create a button on the Message of the Day. If you do not fill in a website name, the text next to the 
 	// button will simply say Website. When players select the button, it should open their browser to that site.
@@ -55,7 +55,7 @@ namespace Server
 
 	// This setting is the number of days a character must exist before a player can delete them.
 
-		public static double S_DeleteDays = 3.0;
+		public static double S_DeleteDays = 0.0;
 
 	// If true, players can just type in a name and password and it will create an account for them.
 
@@ -266,7 +266,7 @@ namespace Server
 
 	// The percent chance an item will be unidentified and no less than 10 percent.
 
-		public static int S_GetUnidentifiedChance = 50;
+		public static int S_GetUnidentifiedChance = 0;
 
 	// If true, characters can only identify items (that require a double click) within their backpack.
 
@@ -297,11 +297,11 @@ namespace Server
 
 	// The amount of minutes before you can take a bulletin board quest after finishing one.
 
-		public static int S_GetTimeBetweenQuests = 60;
+		public static int S_GetTimeBetweenQuests = 0;
 
 	// The amount of minutes before you can take a sage artifact quest after finishing one.
 
-		public static int S_GetTimeBetweenArtifactQuests = 20160;
+		public static int S_GetTimeBetweenArtifactQuests = 0;
 
 	// The percent of gold you get from creatures, treasure, cargo, museum searches, shoppes, and some quests
 	// between 5 (low) to 100 (high).
@@ -749,7 +749,7 @@ namespace Server
 	// This number can be set from 0 to 30, which determines the number of days before you can bond
 	// a pet one tamed (default is 7).
 
-		public static int S_BondDays = 7;
+		public static int S_BondDays = 0;
 
 
 

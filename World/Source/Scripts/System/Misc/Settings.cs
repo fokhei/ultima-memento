@@ -39,7 +39,7 @@ namespace Server
 			// CHANCE THAT ITEMS ARE UNIDENTIFIED
 			// IF YOU SET THIS VERY LOW, THEN MERCANTILE STARTS TO BECOME A USELESS SKILL
 
-			if ( MySettings.S_GetUnidentifiedChance < 10 ){ MySettings.S_GetUnidentifiedChance = 10; }
+			// if ( MySettings.S_GetUnidentifiedChance < 10 ){ MySettings.S_GetUnidentifiedChance = 10; }
 
 			return MySettings.S_GetUnidentifiedChance;
 		}
