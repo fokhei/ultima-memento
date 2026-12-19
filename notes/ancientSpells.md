@@ -1,4 +1,4 @@
-# 遠古魔法 (ResearchSpell / AncientSpell)
+# 遠古魔法 (Ancient Spell / Research Spell)
 
 **遠古魔法書 (AncientSpellbook)** 專屬於**大法師 (Archmage)** 使用，用以施展那些被認為已失傳許久的遠古咒語；此書無法由抄寫師直接製作，而是由大法師利用既有的**魔法書 (Spellbook)** 轉化並賦予原有屬性而成（唯部分強化效果僅於手持該書時生效）。這本書僅限本人使用且同時只能擁有一本，若重新製作將會使舊書化為灰燼；施法時除須隨身攜帶**藥材 (Reagents)** 外，還必須在書中補充**空白卷軸 (BlankScroll)** 與**抄寫筆 (ScribesPen)**（當裝備具備**降低藥材消耗 (Lower Reagent Cost)** 屬性時可能免於消耗），並可像一般法術書般裝備使用。玩家可透過**角色紙娃娃 (Paperdoll)** 的 **HELP -> SETTINGS** 切換使用**研究袋 (ResearchBag)** 或**遠古魔法書 (AncientSpellbook)** 進行施法。遠古魔法將依**魔法 (Magery)** 與**死靈法術 (Necromancy)** 中較高者作為施法技能，其威力則取決於**魔法 (Magery)**、**死靈法術 (Necromancy)**、**通靈術 (Spiritualism)** 與**心理學 (Psychology)** 四項技能的總和，且施展時能同時鍛鍊這四項技能以及**抄寫術 (Inscription)**；雖然其中極少數咒語與現代魔法或死靈法術相似，但遠古魔法通常展現出更為強大的力量。
 
