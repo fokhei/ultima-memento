@@ -224,6 +224,7 @@ namespace Server.Gumps
 							ChildNode n = (ChildNode)o;
 
 							from.MoveToWorld( n.Location, n.World );
+							from.SendGump( new GoGump( m_Page, from, m_Tree, m_Node ) );
 						}
 					}
 
