@@ -11,9 +11,9 @@ namespace Server.Gumps
 {
 	public class AddGump : Gump
 	{
-		private const int EntriesPerPage = 8;
+		private const int EntriesPerPage = 12;
 		private const int RowStartY = 40;
-		private const int RowHeight = 28;
+		private const int RowHeight = 32;
 
 		private string m_SearchString;
 		private Type[] m_SearchResults;

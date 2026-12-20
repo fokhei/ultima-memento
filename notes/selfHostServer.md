@@ -91,7 +91,7 @@ tazUO 完全可以取代第三方輔助軟件, 直接支持 UO 桌面, 建議慢
 ## 5. Admin 起手式與常用指令
 
 ### 起手式
-1. 用 `[addmenu artifact` 尋找 `Sprinter's Sandals`（快跑鞋）。更可再用 `[props` 修改或新增屬性。
+1. 用 `[addmenu artifact` 尋找 `Sprinter's Sandals`（快跑鞋）。更可再用 `[props` 修改或新增屬性。(或直接修改角的 flying 為 true)
 2. 用 `[addspellbook` 搭配 `[allspells` 製作完整魔法書，再用 `[props` 修改成 100% 免耗材。
 
 ### 常用 Admin 指令（不分大小寫）
