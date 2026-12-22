@@ -37,9 +37,9 @@
 
 
 ## 充能物品：
-- 傳送卷軸(**Recall Scroll**)、傳送門旅行卷軸(**Gate Travel Scroll**) 來自魔法 (**Magery**)
-- 星界旅行(**Astral Travel**) 來自僧侶/神秘主義的能力 (**Monk / Mystic Ability**)
-- 空間瞬移 (**Elemental Warp Scroll**)、傳送門 (**Elemental Gate Scroll**) 來自元素法術(**Elementalism**)
-- 自然之路配方(**Nature Passage Mixture**), 蘑菇傳送 (**Mushroom Gateway Growth**) 來自德魯伊教(**Druidism**)
-- 惡魔之火黏液(**Demonic Fire Ooze**) 來自巫術藥劑(**Witchery**) 
-- 黑門藥水(**Black Gate Potion**) 目前是未知之物, Ultima Memento 源碼中並沒有任何線索
+- **傳送卷軸(Recall Scroll)**、**傳送門旅行卷軸(Gate Travel Scroll)** 來自**魔法 (Magery)**
+- **星界旅行(Astral Travel)** 來自僧侶/神秘主義的能力 (Monk / Mystic Ability)
+- **空間瞬移卷軸 (Elemental Warp Scroll)**、**傳送門卷軸 (Elemental Gate Scroll)** 來自**元素法術(Elementalism)**
+- **自然之路配方(Nature Passage Mixture)**, **蘑菇傳送 (Mushroom Gateway Growth)** 來自**德魯伊教(德魯伊草藥學 Druidic Herbalism)**
+- **惡魔之火黏液(Demonic Fire Ooze)**, **黑門藥水(Black Gate Draught)** 來**女巫的藥劑 (Witch's Brew)**
+
