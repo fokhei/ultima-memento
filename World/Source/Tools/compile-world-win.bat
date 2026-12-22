@@ -35,4 +35,4 @@ echo Compiling...
 "%ROSLYN_CSC%" /nologo /optimize /unsafe /t:exe /out:"%targetfile%" /win32icon:..\System\icon.ico /d:NEWTIMERS /d:NEWPARENT /langversion:latest /r:"%FW_DIR%\System.dll" /r:"%FW_DIR%\System.Core.dll" /r:"%FW_DIR%\System.Drawing.dll" /r:"%FW_DIR%\System.Windows.Forms.dll" /r:"%FW_DIR%\System.Xml.dll" /r:"%FW_DIR%\Microsoft.CSharp.dll" /r:"..\..\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll" /recurse:..\System\*.cs /main:Server.Core
 
 :end
-pause
+@REM pause

@@ -14,6 +14,10 @@ namespace Server.Gumps
 		private const int EntriesPerPage = 12;
 		private const int RowStartY = 40;
 		private const int RowHeight = 32;
+		private const int keywordMinLength = 1;
+
+		private const int PreviewEvenX = 315;
+		private const int PreviewOddX = 370;
 
 		private string m_SearchString;
 		private Type[] m_SearchResults;
@@ -36,7 +40,7 @@ namespace Server.Gumps
 			{
 				types = Type.EmptyTypes;
 			}
-			else if ( val.Length < 3 )
+			else if ( val.Length < keywordMinLength )
 			{
 				e.Mobile.SendMessage( "Invalid search string." );
 				types = Type.EmptyTypes;
@@ -54,13 +58,22 @@ namespace Server.Gumps
 		{
 			m_SearchString = searchString;
 			m_SearchResults = searchResults;
+
+			int totalResults = searchResults != null ? searchResults.Length : 0;
+			int totalPages = Math.Max( 1, (totalResults + EntriesPerPage - 1) / EntriesPerPage );
+
+			if ( page < 0 )
+				page = 0;
+			else if ( page >= totalPages )
+				page = totalPages - 1;
+
 			m_Page = page;
 
 			from.CloseGump( typeof( AddGump ) );
 
 			AddPage( 0 );
 
-			int backWidth = 420;
+			int backWidth = 430;
 			int backHeight = RowStartY + (EntriesPerPage * RowHeight) + 46;
 
 			AddBackground( 0, 0, backWidth, backHeight, 5054 );
@@ -68,14 +81,15 @@ namespace Server.Gumps
 			AddAlphaRegion( 10, 10, backWidth - 20, backHeight - 20 );
 
 			AddButton( 14, 12, 4011, 4013, 1, GumpButtonType.Reply, 0 );
-			AddTextEntry( 48, 13, 180, 20, 0x480, 0, searchString );
+			AddTextEntry( 48, 13, 175, 20, 0x480, 0, searchString );
 
-			AddHtmlLocalized( 236, 13, 150, 20, 3010005, 0x7FFF, false, false );
+			AddHtmlLocalized( 230, 13, 95, 20, 3010005, 0x7FFF, false, false );
+			AddLabel( 330, 13, 0x480, String.Format( "Results: {0}", totalResults ) );
 
-			if ( searchResults.Length > 0 )
+			if ( totalResults > 0 )
 			{
-				int start = page * EntriesPerPage;
-				int end = Math.Min( start + EntriesPerPage, searchResults.Length );
+				int start = m_Page * EntriesPerPage;
+				int end = Math.Min( start + EntriesPerPage, totalResults );
 
 				for ( int i = start; i < end; ++i )
 				{
@@ -83,14 +97,22 @@ namespace Server.Gumps
 					int y = RowStartY + (row * RowHeight);
 					Type t = searchResults[i];
 
+					if ( row > 0 )
+					{
+						int dividerY = y - 1;
+						AddImageTiled( 14, dividerY, backWidth - 28, 1, 2624 );
+						AddAlphaRegion( 14, dividerY, backWidth - 28, 1 );
+					}
+
 					AddButton( 14, y + 4, 4023, 4025, 4 + i, GumpButtonType.Reply, 0 );
-					AddLabelCropped( 48, y + 5, 220, 20, 0x480, t.Name );
+					AddLabelCropped( 48, y + 5, 205, 20, 0x480, t.Name );
 
 					int itemID, hue;
 
 					if ( TryGetPreviewGraphic( t, out itemID, out hue ) )
 					{
-						int previewCenterX = 335;
+						// 梅花間竹：奇偶列交錯 X 中心，降低相鄰兩列預覽圖重疊機率
+						int previewCenterX = (row % 2 == 0) ? PreviewEvenX : PreviewOddX;
 						int previewCenterY = y + (RowHeight / 2);
 
 						if ( itemID < ItemBounds.Table.Length )
@@ -126,20 +148,24 @@ namespace Server.Gumps
 			}
 
 			int footerY = backHeight - 32;
+			bool hasPrev = m_Page > 0;
+			bool hasNext = ((m_Page + 1) * EntriesPerPage) < totalResults;
 
-			if ( m_Page > 0 )
+			if ( hasPrev )
 				AddButton( 14, footerY, 4014, 4016, 2, GumpButtonType.Reply, 0 );
 			else
 				AddImage( 14, footerY, 4014 );
 
-			AddHtmlLocalized( 48, footerY + 1, 150, 20, 1061028, m_Page > 0 ? 0x7FFF : 0x5EF7, false, false ); // Previous page
+			AddHtmlLocalized( 48, footerY + 1, 110, 20, 1061028, hasPrev ? 0x7FFF : 0x5EF7, false, false ); // Previous page
 
-			if ( ((m_Page + 1) * EntriesPerPage) < searchResults.Length )
-				AddButton( 220, footerY, 4005, 4007, 3, GumpButtonType.Reply, 0 );
+			AddLabel( 168, footerY + 1, 0x480, String.Format( "Page {0}/{1}", m_Page + 1, totalPages ) );
+
+			if ( hasNext )
+				AddButton( 275, footerY, 4005, 4007, 3, GumpButtonType.Reply, 0 );
 			else
-				AddImage( 220, footerY, 4005 );
+				AddImage( 275, footerY, 4005 );
 
-			AddHtmlLocalized( 254, footerY + 1, 150, 20, 1061027, ((m_Page + 1) * EntriesPerPage) < searchResults.Length ? 0x7FFF : 0x5EF7, false, false ); // Next page
+			AddHtmlLocalized( 309, footerY + 1, 110, 20, 1061027, hasNext ? 0x7FFF : 0x5EF7, false, false ); // Next page
 		}
 
 		private static bool TryGetPreviewGraphic( Type t, out int itemID, out int hue )
@@ -216,7 +242,6 @@ namespace Server.Gumps
 
 			return false;
 		}
-
 
 		private static Type typeofItem = typeof( Item ), typeofMobile = typeof( Mobile );
 
@@ -326,7 +351,7 @@ namespace Server.Gumps
 					TextRelay te = info.GetTextEntry( 0 );
 					string match = ( te == null ? "" : te.Text.Trim() );
 
-					if ( match.Length < 3 )
+					if ( match.Length < keywordMinLength )
 					{
 						from.SendMessage( "Invalid search string." );
 						from.SendGump( new AddGump( from, match, m_Page, m_SearchResults, false ) );
