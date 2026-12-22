@@ -153,4 +153,4 @@ tazUO 完全可以取代第三方輔助軟件, 直接支持 UO 桌面, 建議慢
 
 - 遺物 (Relic) : 平時怪物掉落的遺物有多種類型，辨認後會顯示其價值；但除了武器、防具和布料類遺物外，目前未知有哪些 NPC 會收購其他類型的遺物。Admin 可以用 `[addmenu DDRelic` 來生成
 - 飾品護身符 (Trinket Talisman): 平時怪物掉落的飾品護身符有多種外觀，目前已知是 50 種!! 。Admin 可以用 `[Add TrinketTalisman]` 來生成
-- 露營帳篷 (Camping Tent): 可以傅送到一個獨立的營地, 很適中途休息及整理物品, 然後回到原來的地方。獲得的方法未知, Admin 可用 `[Add CampersTent` 來生成
+- 露營帳篷 (Camping Tent): 可以傅送到一個獨立的營地, 很適中途休息及整理物品, 然後回到原來的地方。雜貨站有售, Admin 可用 `[Add CampersTent` 來生成
