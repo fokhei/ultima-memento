@@ -40,6 +40,8 @@ namespace Server.Items
                 DropItem(new StoneChair());
                 DropItem(new Vase());
                 DropItem(new LargeVase());
+                DropItem(new StatuePegasus2());
+                DropItem(new StatueWest());
 
                 m_Opened = true;
             }
