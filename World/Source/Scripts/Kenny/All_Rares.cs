@@ -107,6 +107,13 @@ namespace Server.Items
                 DropItem(new TrapKit());
                 DropItem(new TrophyBase());
                 DropItem(new UnusualDyes());
+                DropItem(new CopperWire());
+                DropItem(new GoldWire());
+                DropItem(new IronWire());
+                DropItem(new PaintsAndBrush());
+                DropItem(new Rope());
+                DropItem(new SilverWire());
+                DropItem(new Whip());
             
 
                 m_Opened = true;

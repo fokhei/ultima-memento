@@ -29,27 +29,19 @@ namespace Server.Items
                 int amount = 50;
 
                 DropItem(new Arrow(amount));
-                DropItem(new Backpack());
-                DropItem(new Bag());
                 DropItem(new Bandage(amount));
                 DropItem(new Bedroll());
                 DropItem(new Bolt(amount));
                 DropItem(new CampersTent());
-                DropItem(new Candle());
                 DropItem(new GrapplingHook());
                 DropItem(new HarpoonRope(amount));
                 DropItem(new Kindling(amount));
-                DropItem(new Lantern());
                 DropItem(new Lockpick(amount));
                 DropItem(new MageEye(amount));
-                DropItem(new SmallCrate());
                 DropItem(new SmallTent());
                 DropItem(new SpoolOfThread(amount));
                 DropItem(new Spyglass());
                 DropItem(new TenFootPole());
-                DropItem(new ThrowingWeapon(amount));
-                DropItem(new Torch());
-                DropItem(new WoodenBox());
             
 
                 m_Opened = true;

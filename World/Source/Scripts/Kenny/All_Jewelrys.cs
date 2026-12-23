@@ -85,7 +85,7 @@ namespace Server.Items
                     DropItem(CreateTirinketTailsman(i));
                 }
                 
-                
+                DropItem(new BraceletOfBinding());
                 
                 m_Opened = true;
             }

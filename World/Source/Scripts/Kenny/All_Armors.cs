@@ -161,6 +161,17 @@ namespace Server.Items
                 DropItem(new WoodenPlateHelm());
                 DropItem(new WoodenPlateLegs());
 
+                DropItem(new RangerArms());
+                DropItem(new RangerChest());
+                DropItem(new RangerGloves());
+                DropItem(new RangerGorget());
+                DropItem(new RangerLegs());
+
+                DropItem(new FemaleLeafChest());
+
+               
+
+
                 m_Opened = true;
             }
 

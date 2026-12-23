@@ -15,6 +15,7 @@ namespace Server.Items
 		{
 			Weight = 1.0;
 			Name = "construction contract";
+			ItemID = 5366; 
 		}
 
 		public override void OnDoubleClick( Mobile from )

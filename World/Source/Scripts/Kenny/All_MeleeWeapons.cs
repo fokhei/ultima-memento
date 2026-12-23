@@ -105,7 +105,10 @@ namespace Server.Items
                 DropItem(new WizardWand());
                 DropItem(new LightSword());
                 DropItem(new DoubleLaserSword());
-            
+                DropItem(new Pickaxe());
+                DropItem(new TribalSpear());
+                DropItem(new GlacialStaff());
+                DropItem(new ThinLongsword());
 
                 m_Opened = true;
             }

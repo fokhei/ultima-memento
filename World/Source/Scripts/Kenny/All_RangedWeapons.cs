@@ -26,7 +26,7 @@ namespace Server.Items
         {
             if (!m_Opened)
             {
-
+               
                 DropItem(new Bow());
                 DropItem(new CompositeBow());
                 DropItem(new Crossbow());
@@ -40,7 +40,14 @@ namespace Server.Items
                 DropItem(new ThrowingGloves());
                 DropItem(new Yumi());
                 DropItem(new MagicQuiver());
-            
+                DropItem(new ElvenCompositeLongbow());
+                DropItem(new JukaBow());
+
+                int amount = 50;
+                DropItem(new Arrow(amount));
+                DropItem(new Bolt(amount));
+                DropItem(new ThrowingWeapon(amount));
+
 
                 m_Opened = true;
             }

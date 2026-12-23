@@ -1,10 +1,11 @@
 ﻿using System;
 using Server;
+using Server.Engines.Mahjong;
 using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Statues : Bag
+    public class All_Games : Bag
     {
         private bool m_Opened;
 
@@ -16,10 +17,10 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Statues()
+        public All_Games()
         {
             m_Opened = false;
-            Name = "Statues";
+            Name = "Games";
         }
 
         public override void Open(Mobile from)
@@ -27,24 +28,22 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-                DropItem(new StatueSouth());
-                DropItem(new StatueSouth2());
-                DropItem(new StatueNorth());
-                DropItem(new StatueWest());
-                DropItem(new StatueEast());
-                DropItem(new StatueEast2());
-                DropItem(new StatueSouthEast());
-                DropItem(new BustSouth());
-                DropItem(new BustEast());
-            
-
+                DropItem(new Backgammon());
+                DropItem(new CheckerBoard());
+                DropItem(new Chessboard());
+                DropItem(new Dices());
+                DropItem(new MahjongGame());
+                DropItem(new JokeBook());
+                DropItem(new CEOBlackJack());
+                DropItem(new TarotDeck());
+                DropItem(new tarotpoker());
                 m_Opened = true;
             }
 
             base.Open(from);
         }
 
-        public All_Statues(Serial serial) : base(serial)
+        public All_Games(Serial serial) : base(serial)
         {
         }
 

@@ -115,7 +115,6 @@ namespace Server.Items
                 DropItem(new Sandals());
                 DropItem(new ScholarRobe());
                 DropItem(new Shirt());
-                DropItem(new Shirt());
                 DropItem(new Shoes());
                 DropItem(new ShortPants());
                 DropItem(new Skirt());
@@ -138,6 +137,14 @@ namespace Server.Items
                 DropItem(new WizardHood());
                 DropItem(new WizardsHat());
                 DropItem(new WizardShirt());
+
+                DropItem(new HornedTribalMask());
+                DropItem(new MagicWizardsHat());
+                DropItem(new SavageMask());
+                DropItem(new TribalMask());
+                DropItem(new LevelElvenPants());
+                DropItem(new LevelFurSarong());
+                DropItem(new DeathRobe());
 
                 m_Opened = true;
             }

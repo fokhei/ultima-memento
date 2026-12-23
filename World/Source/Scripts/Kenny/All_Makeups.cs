@@ -37,6 +37,7 @@ namespace Server.Items
                 DropItem(new SpecialBeardDye());
                 DropItem(new SpecialHairDye());
                 DropItem(new TitleChangeDeed());
+                DropItem(new DisguiseKit());
 
                 m_Opened = true;
             }

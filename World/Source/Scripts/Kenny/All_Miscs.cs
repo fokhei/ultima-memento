@@ -38,7 +38,16 @@ namespace Server.Items
                 DropItem(new ClothingBlessDeed());
                 DropItem(new PandorasBox());
                 DropItem(new DemonWings());
-            
+                DropItem(new WinterGiftPackage2003());
+                DropItem(new HalloweenBag());
+                DropItem(new ColoredAnvil());
+                DropItem(new DeathShroud());
+                DropItem(new DupreSuit());
+                DropItem(new LordBlackthorneSuit());
+                DropItem(new LordBritishSuit());
+                DropItem(new Anvil());
+
+               
 
                 m_Opened = true;
             }

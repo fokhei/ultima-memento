@@ -46,6 +46,7 @@ namespace Server.Items
                 DropItem(new RedScales(amount));
                 DropItem(new Sand { Amount = amount });
                 DropItem(new Shaft(amount));
+                DropItem(new Granite(amount));
 
 
                 m_Opened = true;
