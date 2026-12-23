@@ -34,5 +34,23 @@ if not exist "..\..\Roslyn" (
 echo Compiling...
 "%ROSLYN_CSC%" /nologo /optimize /unsafe /t:exe /out:"%targetfile%" /win32icon:..\System\icon.ico /d:NEWTIMERS /d:NEWPARENT /langversion:latest /r:"%FW_DIR%\System.dll" /r:"%FW_DIR%\System.Core.dll" /r:"%FW_DIR%\System.Drawing.dll" /r:"%FW_DIR%\System.Windows.Forms.dll" /r:"%FW_DIR%\System.Xml.dll" /r:"%FW_DIR%\Microsoft.CSharp.dll" /r:"..\..\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll" /recurse:..\System\*.cs /main:Server.Core
 
+if errorlevel 1 (
+	echo.
+	echo Compilation failed! Skipping World.exe.
+	goto end
+)
+
+if not exist "%targetfile%" (
+	echo.
+	echo "%targetfile%" not found! Skipping World.exe.
+	goto end
+)
+
+echo.
+echo Starting World.exe...
+pushd "..\.."
+start "" "World.exe"
+popd
+
 :end
 @REM pause
