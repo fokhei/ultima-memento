@@ -56,6 +56,8 @@ namespace Server.Items
                 DropItem(new Monocle());
                 DropItem(new WaxingPot());
                 DropItem(new SkinningKnifeTool());
+                DropItem(new Blowpipe());
+                DropItem(new MalletAndChisel());
             
 
                 m_Opened = true;
