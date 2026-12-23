@@ -9491,17 +9491,15 @@ namespace Server.Mobiles
 				}
 			}
 
-			if ( ( this is TownGuards || ( this is BaseVendor && this.WhisperHue != 999 && !((this.GetType()).IsAssignableFrom(typeof(PlayerVendor))) && !(this is PlayerBarkeeper) ) ) // GUARDS/MERCHANTS SHOULD MOVE BACK TO THEIR POST
-				&& 
-				( Math.Abs( this.X-this.Home.X ) > 8 || Math.Abs( this.Y-this.Home.Y ) > 8 || Math.Abs( this.Z-this.Home.Z ) > 8 )
-				&& 
-				Combatant == null
-                &&
-                this.Title != "the wandering healer")
-			{
-				this.Location = this.Home;
-			}
-			else if ( WhisperHue == 999 && CanSwim && !(CanOnlyMoveOnSea()) && !CantWalk && Combatant == null && !Hidden && !Server.Mobiles.BasePirate.IsSailor( this ) ) // DIVE UNDER WATER AND WAIT FOR VICTIM
+            if (this.Home != Point3D.Zero &&
+				(this is TownGuards || (this is BaseVendor && this.WhisperHue != 999 && !((this.GetType()).IsAssignableFrom(typeof(PlayerVendor))) && !(this is PlayerBarkeeper))) &&
+				(Math.Abs(this.X - this.Home.X) > 8 || Math.Abs(this.Y - this.Home.Y) > 8 || Math.Abs(this.Z - this.Home.Z) > 8) &&
+				Combatant == null &&
+				this.Title != "the wandering healer")
+            {
+                this.Location = this.Home;
+            }
+            else if ( WhisperHue == 999 && CanSwim && !(CanOnlyMoveOnSea()) && !CantWalk && Combatant == null && !Hidden && !Server.Mobiles.BasePirate.IsSailor( this ) ) // DIVE UNDER WATER AND WAIT FOR VICTIM
 			{
 				bool dive = true;
 
