@@ -42,12 +42,17 @@ namespace Server.Items
                 DropItem(new Cloak());
                 DropItem(new ClothCowl());
                 DropItem(new ClothHood());
+                DropItem(new ClothingBlessDeed());
                 DropItem(new ClothNinjaHood());
                 DropItem(new ClothNinjaJacket());
                 DropItem(new CultistRobe());
                 DropItem(new DeadMask());
+                DropItem(new DeathRobe());
+                DropItem(new DeathShroud());
+                DropItem(new DemonWings());
                 DropItem(new Doublet());
                 DropItem(new DragonRobe());
+                DropItem(new DupreSuit());
                 DropItem(new ElegantRobe());
                 DropItem(new ElvenBoots());
                 DropItem(new ExquisiteRobe());
@@ -72,6 +77,7 @@ namespace Server.Items
                 DropItem(new HalfApron());
                 DropItem(new HikingBoots());
                 DropItem(new HoodedMantle());
+                DropItem(new HornedTribalMask());
                 DropItem(new JesterGarb());
                 DropItem(new JesterHat());
                 DropItem(new JesterShoes());
@@ -83,8 +89,13 @@ namespace Server.Items
                 DropItem(new Kasa());
                 DropItem(new Kilt());
                 DropItem(new LeatherNinjaBelt());
+                DropItem(new LevelElvenPants());
+                DropItem(new LevelFurSarong());
                 DropItem(new LoinCloth());
                 DropItem(new LongPants());
+                DropItem(new LordBlackthorneSuit());
+                DropItem(new LordBritishSuit());
+                DropItem(new MagicWizardsHat());
                 DropItem(new MagistrateRobe());
                 DropItem(new MaleKimono());
                 DropItem(new NecromancerRobe());
@@ -113,6 +124,7 @@ namespace Server.Items
                 DropItem(new SailorPants());
                 DropItem(new SamuraiTabi());
                 DropItem(new Sandals());
+                DropItem(new SavageMask());
                 DropItem(new ScholarRobe());
                 DropItem(new Shirt());
                 DropItem(new Shoes());
@@ -127,6 +139,7 @@ namespace Server.Items
                 DropItem(new TallStrawHat());
                 DropItem(new TattsukeHakama());
                 DropItem(new ThighBoots());
+                DropItem(new TribalMask());
                 DropItem(new TricorneHat());
                 DropItem(new Tunic());
                 DropItem(new VagabondRobe());
@@ -137,14 +150,6 @@ namespace Server.Items
                 DropItem(new WizardHood());
                 DropItem(new WizardsHat());
                 DropItem(new WizardShirt());
-
-                DropItem(new HornedTribalMask());
-                DropItem(new MagicWizardsHat());
-                DropItem(new SavageMask());
-                DropItem(new TribalMask());
-                DropItem(new LevelElvenPants());
-                DropItem(new LevelFurSarong());
-                DropItem(new DeathRobe());
 
                 m_Opened = true;
             }

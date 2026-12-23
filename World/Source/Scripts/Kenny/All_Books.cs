@@ -33,6 +33,8 @@ namespace Server.Items
                 DropItem(new BookWitchBrewing());
                 DropItem(new DDRelicBook());
                 DropItem(new GoldenRangers());
+                DropItem(new GolemManual());
+                DropItem(new GygaxStatue());
                 DropItem(new JokeBook());
                 DropItem(new LargeHollowBook());
                 DropItem(new LearnGraniteBook());

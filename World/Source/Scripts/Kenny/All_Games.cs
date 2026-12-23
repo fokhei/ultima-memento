@@ -29,12 +29,28 @@ namespace Server.Items
             {
 
                 DropItem(new Backgammon());
+                DropItem(new CEOBlackJack());
                 DropItem(new CheckerBoard());
                 DropItem(new Chessboard());
+                DropItem(new DecoDeckOfTarot());
+                DropItem(new DecoDeckOfTarot2());
+                DropItem(new DecoTarot());
+                DropItem(new DecoTarot2());
+                DropItem(new DecoTarot3());
+                DropItem(new DecoTarot4());
+                DropItem(new DecoTarot5());
+                DropItem(new DecoTarot6());
+                DropItem(new DecoTarot7());
+                DropItem(new Dice10());
+                DropItem(new Dice12());
+                DropItem(new Dice20());
+                DropItem(new Dice4());
+                DropItem(new Dice6());
+                DropItem(new Dice8());
                 DropItem(new Dices());
-                DropItem(new MahjongGame());
                 DropItem(new JokeBook());
-                DropItem(new CEOBlackJack());
+                DropItem(new MahjongGame());
+                DropItem(new PuzzleCube());
                 DropItem(new TarotDeck());
                 DropItem(new tarotpoker());
                 m_Opened = true;

@@ -28,6 +28,7 @@ namespace Server.Items
             if (!m_Opened)
             {
 
+                DropItem(new DeathKnightWarhorse());
                 DropItem(new EtherealBeetle());
                 DropItem(new EtherealCuSidhe());
                 DropItem(new EtherealHiryu());
@@ -39,11 +40,9 @@ namespace Server.Items
                 DropItem(new EtherealRidgeback());
                 DropItem(new EtherealSwampDragon());
                 DropItem(new EtherealUnicorn());
-
-                DropItem(new DeathKnightWarhorse());
+                DropItem(new GrizzledMareStatuette());
                 DropItem(new PaladinWarhorse());
                 DropItem(new Warhorse());
-
 
                 m_Opened = true;
             }

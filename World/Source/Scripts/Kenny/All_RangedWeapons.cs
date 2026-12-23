@@ -27,26 +27,33 @@ namespace Server.Items
             if (!m_Opened)
             {
                
+                 int amount = 50;
+
+                DropItem(new Arrow{Amount = amount});
+                DropItem(new Bolt{Amount = amount});
                 DropItem(new Bow());
                 DropItem(new CompositeBow());
                 DropItem(new Crossbow());
+                DropItem(new ElvenCompositeLongbow());
+                DropItem(new Harpoon());
+                DropItem(new HarpoonRope{Amount = amount});
                 DropItem(new HeavyCrossbow());
+                DropItem(new JukaBow());
                 DropItem(new KilrathiGun());
                 DropItem(new KilrathiHeavyGun());
                 DropItem(new MagicalShortbow());
+                DropItem(new MagicQuiver());
+                DropItem(new ManyArrows100());
+                DropItem(new ManyBolts100());
                 DropItem(new RepeatingCrossbow());
                 DropItem(new Shuriken());
                 DropItem(new ThrowingGloves());
                 DropItem(new ThrowingGloves());
+                DropItem(new ThrowingWeapon{Amount = amount});
                 DropItem(new Yumi());
-                DropItem(new MagicQuiver());
-                DropItem(new ElvenCompositeLongbow());
-                DropItem(new JukaBow());
-
-                int amount = 50;
-                DropItem(new Arrow(amount));
-                DropItem(new Bolt(amount));
-                DropItem(new ThrowingWeapon(amount));
+                DropItem(new MageEye(amount));
+                DropItem(new WizardStick());
+                DropItem(new WizardStaff());
 
 
                 m_Opened = true;

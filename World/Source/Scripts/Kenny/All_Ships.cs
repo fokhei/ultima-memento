@@ -1,10 +1,11 @@
 ﻿using System;
 using Server;
 using Server.Items;
+using Server.Multis;
 
 namespace Server.Items
 {
-    public class All_Provisions : Bag
+    public class All_Ships : Bag
     {
         private bool m_Opened;
 
@@ -16,33 +17,26 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Provisions()
+        public All_Ships()
         {
             m_Opened = false;
-            Name = "Provisions";
+            Name = "Ships";
         }
 
         public override void Open(Mobile from)
         {
             if (!m_Opened)
             {
-                int amount = 50;
 
-                DropItem(new Arrow(amount));
-                DropItem(new Bandage(amount));
-                DropItem(new Bedroll());
-                DropItem(new Bolt(amount));
-                DropItem(new CampersTent());
+                DropItem(new BoatBuild());
                 DropItem(new GrapplingHook());
-                DropItem(new HarpoonRope(amount));
-                DropItem(new Kindling(amount));
-                DropItem(new Lockpick(amount));
-                DropItem(new MageEye(amount));
-                DropItem(new SmallTent());
-                DropItem(new SpoolOfThread(amount));
-                DropItem(new Spyglass());
-                DropItem(new TenFootPole());
-            
+                DropItem(new KeyRing());
+                DropItem(new LargeBoatDeed());
+                DropItem(new LargeDragonBoatDeed());
+                DropItem(new MediumBoatDeed());
+                DropItem(new MediumDragonBoatDeed());
+                DropItem(new SmallBoatDeed());
+
 
                 m_Opened = true;
             }
@@ -50,7 +44,7 @@ namespace Server.Items
             base.Open(from);
         }
 
-        public All_Provisions(Serial serial) : base(serial)
+        public All_Ships(Serial serial) : base(serial)
         {
         }
 

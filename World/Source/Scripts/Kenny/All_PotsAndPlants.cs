@@ -27,6 +27,33 @@ namespace Server.Items
             if (!m_Opened)
             {
 
+                DropItem(new DecoFlower());
+                DropItem(new DecoFlower2());
+                DropItem(new DecoGarlic());
+                DropItem(new DecoGarlic2());
+                DropItem(new DecoGarlicBulb());
+                DropItem(new DecoGarlicBulb2());
+                DropItem(new DecoGinseng());
+                DropItem(new DecoGinseng2());
+                DropItem(new DecoGinsengRoot());
+                DropItem(new DecoGinsengRoot2());
+                DropItem(new DecoMandrake());
+                DropItem(new DecoMandrake2());
+                DropItem(new DecoMandrake3());
+                DropItem(new DecoMandrakeRoot());
+                DropItem(new DecoMandrakeRoot2());
+                DropItem(new DecoNightshade());
+                DropItem(new DecoNightshade2());
+                DropItem(new DecoNightshade3());
+                DropItem(new DecoRock());
+                DropItem(new DecoRock2());
+                DropItem(new DecoRocks());
+                DropItem(new DecoRocks2());
+                DropItem(new DecoRoseOfTrinsic());
+                DropItem(new DecoRoseOfTrinsic2());
+                DropItem(new DecoRoseOfTrinsic3());
+                DropItem(new DyingPlant());
+                DropItem(new LargeDyingPlant());
                 DropItem(new LargeEmptyPot());
                 DropItem(new PottedCactus());
                 DropItem(new PottedCactus1());
@@ -39,11 +66,12 @@ namespace Server.Items
                 DropItem(new PottedPlant2());
                 DropItem(new PottedTree());
                 DropItem(new PottedTree1());
-                DropItem(new SmallEmptyPot());
                 DropItem(new RedPoinsettia());
+                DropItem(new SmallEmptyPot());
+                DropItem(new Vines());
+                DropItem(new WhitePoinsettia());
                 DropItem(new WhitePoinsettia());
                 DropItem(new WreathAddon());
-            
 
                 m_Opened = true;
             }

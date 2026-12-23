@@ -256,6 +256,7 @@ namespace Server.Items
                 DropItem(new SilverChest());
                 DropItem(new SkullChest());
                 DropItem(new SmallBagBall());
+                DropItem(new SmallBagofHolding());
                 DropItem(new SmallCrate());
                 DropItem(new SmallHollowBook());
                 DropItem(new SpaceChest());

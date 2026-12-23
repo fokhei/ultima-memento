@@ -43,8 +43,32 @@ namespace Server.Items
                 DropItem(new WoodenThrone());
                 DropItem(new WritingTable());
                 DropItem(new YewWoodTable());
-            
 
+                DropItem(new halloween_ruined_bookcase());
+                DropItem(new EvilItems());
+                DropItem(new halloween_covered_chair());
+                DropItem(new BrokenChair());
+                DropItem(new NecromancerTable());
+                DropItem(new ShojiScreen());
+                DropItem(new BrokenArmoireDeed());
+                DropItem(new BrokenChestOfDrawersDeed());
+                DropItem(new BrokenBedDeed());
+                DropItem(new BrokenVanityDeed());
+                DropItem(new BrokenBookcaseDeed());
+                DropItem(new BrokenFallenChairDeed());
+                DropItem(new StandingBrokenChairDeed());
+                DropItem(new BrokenCoveredChairDeed());
+                DropItem(new BambooScreen());
+                DropItem(new FancyWindChimes());
+                DropItem(new WindChimes());
+                DropItem(new Clock());
+                DropItem(new ClockFrame());
+                DropItem(new ClockLeft());
+                DropItem(new ClockRight());
+                DropItem(new Anvil());
+                DropItem(new ColoredAnvil());
+                DropItem(new RareAnvil());
+                DropItem(new DwarvenForge());
                 m_Opened = true;
             }
 

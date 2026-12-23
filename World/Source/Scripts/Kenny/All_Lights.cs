@@ -29,32 +29,36 @@ namespace Server.Items
 
                
                 DropItem(new Brazier());
+                DropItem(new BrazierArtifact());
                 DropItem(new BrazierTall());
                 DropItem(new Candelabra());
+                DropItem(new CandelabraOfSouls());
                 DropItem(new CandelabraStand());
                 DropItem(new Candle());
                 DropItem(new CandleLarge());
                 DropItem(new CandleLong());
                 DropItem(new CandleShort());
                 DropItem(new CandleSkull());
+                DropItem(new ColoredWallTorch());
+                DropItem(new GothicCandelabraA());
+                DropItem(new GothicCandelabraB());
                 DropItem(new HangingLantern());
                 DropItem(new HeatingStand());
                 DropItem(new LampPost1());
                 DropItem(new LampPost2());
                 DropItem(new LampPost3());
+                DropItem(new LampPostArtifact());
                 DropItem(new Lantern());
+                DropItem(new light_dragon_brazier());
                 DropItem(new PaperLantern());
                 DropItem(new RedHangingLantern());
                 DropItem(new RoundPaperLantern());
                 DropItem(new ShojiLantern());
                 DropItem(new Torch());
+                DropItem(new TowerLantern());
                 DropItem(new WallSconce());
                 DropItem(new WallTorch());
                 DropItem(new WhiteHangingLantern());
-                DropItem(new ColoredWallTorch());
-                DropItem(new BrazierArtifact());
-                DropItem(new CandelabraOfSouls());
-                DropItem(new LampPostArtifact());
 
                 m_Opened = true;
             }

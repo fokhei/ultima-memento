@@ -5,7 +5,6 @@
 			<object type="Server.Items.All_Armors" gfx="3702" />
 			<object type="Server.Items.All_Artifacts" gfx="3702" />
 			<object type="Server.Items.All_Boards" gfx="3702" />
-			<object type="Server.Items.All_Boats" gfx="3702" />
 			<object type="Server.Items.All_Books" gfx="3702" />
 			<object type="Server.Items.All_Cartographys" gfx="3702" />
 			<object type="Server.Items.All_Clothings" gfx="3702" />
@@ -37,13 +36,10 @@
 			<object type="Server.Items.All_MagicRunes" gfx="3702" />
 			<object type="Server.Items.All_Makeups" gfx="3702" />
 			<object type="Server.Items.All_MeleeWeapons" gfx="3702" />
-			<object type="Server.Items.All_Miscs" gfx="3702" />
 			<object type="Server.Items.All_NecromancyScrolls" gfx="3702" />
 			<object type="Server.Items.All_Ores" gfx="3702" />
 			<object type="Server.Items.All_PotsAndPlants" gfx="3702" />
-			<object type="Server.Items.All_Provisions" gfx="3702" />
 			<object type="Server.Items.All_RangedWeapons" gfx="3702" />
-			<object type="Server.Items.All_Rares" gfx="3702" />
 			<object type="Server.Items.All_Raws" gfx="3702" />
 			<object type="Server.Items.All_Reagents" gfx="3702" />
 			<object type="Server.Items.All_Relics" gfx="3702" />
@@ -51,9 +47,9 @@
 			<object type="Server.Items.All_ScienceFictions" gfx="3702" />
 			<object type="Server.Items.All_SeaArtifacts" gfx="3702" />
 			<object type="Server.Items.All_Shields" gfx="3702" />
+			<object type="Server.Items.All_Ships" gfx="3702" />
 			<object type="Server.Items.All_SongScrolls" gfx="3702" />
 			<object type="Server.Items.All_Spellbooks" gfx="3702" />
-			<object type="Server.Items.All_StealableArtifacts" gfx="3702" />
 			<object type="Server.Items.All_Stonecrafts" gfx="3702" />
 			<object type="Server.Items.All_Tools" gfx="3702" />
 		</category>
@@ -70,12 +66,58 @@
 				<object type="Server.Items.StoneOvenEastDeed" gfx="5360" />
 				<object type="Server.Items.StoneOvenSouthDeed" gfx="5360" />
 			</category>
+
+			<category title="Crystal">
+				<object type="Server.Items.ECrystalAltarDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalBeggarStatueDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalBrazierDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalBullDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalRunnerStatueDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalSupplicantStatueDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalTableDeed" gfx="5360" />
+				<object type="Server.Items.ECrystalThroneDeed" gfx="5360" />
+			</category>
+
+
 			<category title="Furniture">
 				<object type="Server.Items.LargeStoneTableEastDeed" gfx="5360" />
 				<object type="Server.Items.LargeStoneTableSouthDeed" gfx="5360" />
 				<object type="Server.Items.MediumStoneTableEastDeed" gfx="5360" />
 				<object type="Server.Items.MediumStoneTableSouthDeed" gfx="5360" />
 			</category>
+
+
+			<category title="Horrors">
+				<object type="Server.Items.BedOfNailsDeed" gfx="5360" />
+				<object type="Server.Items.BloodPentagramDeed" gfx="5360" />
+				<object type="Server.Items.BloodyTableAddonDeed" gfx="5360" />
+				<object type="Server.Items.BoneCouchDeed" gfx="5360" />
+				<object type="Server.Items.BoneTableDeed" gfx="5360" />
+				<object type="Server.Items.BoneThroneDeed" gfx="5360" />
+				<object type="Server.Items.DeadBodyEWDeed" gfx="5360" />
+				<object type="Server.Items.DeadBodyNSDeed" gfx="5360" />
+				<object type="Server.Items.EObsidianPillarDeed" gfx="5360" />
+				<object type="Server.Items.EObsidianRockDeed" gfx="5360" />
+				<object type="Server.Items.EShadowAltarDeed" gfx="5360" />
+				<object type="Server.Items.EShadowBannerDeed" gfx="5360" />
+				<object type="Server.Items.EShadowFirePitCrossDeed" gfx="5360" />
+				<object type="Server.Items.EShadowFirePitDeed" gfx="5360" />
+				<object type="Server.Items.EShadowPillarDeed" gfx="5360" />
+				<object type="Server.Items.ESpikeColumnDeed" gfx="5360" />
+				<object type="Server.Items.ESpikePostEastDeed" gfx="5360" />
+				<object type="Server.Items.ESpikePostSouthDeed" gfx="5360" />
+				<object type="Server.Items.EvilFireplaceSouthFaceAddonDeed" gfx="5360" />
+				<object type="Server.Items.FlamingHeadDeed" gfx="5360" />
+				<object type="Server.Items.GuillotineDeed" gfx="5360" />
+				<object type="Server.Items.HalloweenBonePileDeed" gfx="5360" />
+				<object type="Server.Items.HalloweenShrineChaosDeed" gfx="5360" />
+				<object type="Server.Items.HangingSkeletonDeed" gfx="5360" />
+				<object type="Server.Items.HaunterMirrorDeed" gfx="5360" />
+				<object type="Server.Items.IronMaidenDeed" gfx="5360" />
+				<object type="Server.Items.SacrificialAltarDeed" gfx="5360" />
+				<object type="Server.Items.WoodenCoffinDeed" gfx="5360" />
+			</category>
+
 			<category title="Misc">
 				<object type="Server.Items.AlchemistTableEastDeed" gfx="5360" />
 				<object type="Server.Items.AlchemistTableSouthDeed" gfx="5360" />
@@ -129,6 +171,17 @@
 				<object type="Server.Items.WarriorStatueSouthDeed" gfx="5360" />
 				<object type="Server.Items.WaterTroughEastDeed" gfx="5360" />
 				<object type="Server.Items.WaterTroughSouthDeed" gfx="5360" />
+				<object type="Server.Items.RewardBrazierDeed" gfx="5360" />
+				<object type="Server.Items.ScarecrowDeed" gfx="5360" />
+				<object type="Server.Items.TrainingDaemonEastDeed" gfx="5360" />
+				<object type="Server.Items.MongbatDartBoardEastDeed" gfx="5360" />
+				<object type="Server.Items.MongbatDartBoardSouthDeed" gfx="5360" />
+
+				<object type="Server.Items.CreepyPortraitDeed" gfx="5360" />
+				<object type="Server.Items.DisturbingPortraitDeed" gfx="5360" />
+				<object type="Server.Items.UnsettlingPortraitDeed" gfx="5360" />
+				<object type="Server.Items.AwesomeDisturbingPortraitDeed" gfx="5360" />
+				<object type="Server.Items.DisturbingPortraitDeed" gfx="5360" />
 			</category>
 			<category title="Smithing">
 				<object type="Server.Items.AnvilEastDeed" gfx="5360" />

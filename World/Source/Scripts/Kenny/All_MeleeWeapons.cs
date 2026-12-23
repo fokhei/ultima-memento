@@ -54,7 +54,6 @@ namespace Server.Items
                 DropItem(new Halberd());
                 DropItem(new HammerPick());
                 DropItem(new Hammers());
-                DropItem(new Harpoon());
                 DropItem(new Hatchet());
                 DropItem(new Kama());
                 DropItem(new Katana());
@@ -75,7 +74,6 @@ namespace Server.Items
                 DropItem(new PugilistGlove());
                 DropItem(new QuarterStaff());
                 DropItem(new RadiantScimitar());
-                DropItem(new RepeatingCrossbow());
                 DropItem(new RoyalSword());
                 DropItem(new RuneBlade());
                 DropItem(new Sai());
@@ -100,8 +98,6 @@ namespace Server.Items
                 DropItem(new WarMace());
                 DropItem(new Whips());
                 DropItem(new WildStaff());
-                DropItem(new WizardStaff());
-                DropItem(new WizardStick());
                 DropItem(new WizardWand());
                 DropItem(new LightSword());
                 DropItem(new DoubleLaserSword());
@@ -109,7 +105,6 @@ namespace Server.Items
                 DropItem(new TribalSpear());
                 DropItem(new GlacialStaff());
                 DropItem(new ThinLongsword());
-
                 m_Opened = true;
             }
 

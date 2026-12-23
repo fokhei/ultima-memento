@@ -37,6 +37,7 @@ namespace Server.Items
                 DropItem(new DemonSkins(amount));
                 DropItem(new Fabric(amount));
                 DropItem(new Feather(amount));
+                DropItem(new Granite(amount));
                 DropItem(new Hides(amount));
                 DropItem(new IronIngot(amount));
                 DropItem(new IronOre(amount));
@@ -46,7 +47,7 @@ namespace Server.Items
                 DropItem(new RedScales(amount));
                 DropItem(new Sand { Amount = amount });
                 DropItem(new Shaft(amount));
-                DropItem(new Granite(amount));
+                DropItem(new SpoolOfThread(amount));
 
 
                 m_Opened = true;
