@@ -198,7 +198,7 @@ namespace Server.Gumps
 		private static readonly int NextLabelOffsetX = -29;
 		private static readonly int NextLabelOffsetY = 0;
 
-		private static readonly int EntryWidth = 240;
+		private static readonly int EntryWidth = 260;
 		private static readonly int EntryCount = 15;
 
 		private static readonly int TotalWidth = OffsetSize + EntryWidth + OffsetSize + SetWidth + OffsetSize;
@@ -306,7 +306,8 @@ namespace Server.Gumps
 				CAGNode node = nodes[index];
 
 				AddImageTiled( x, y, EntryWidth, EntryHeight, EntryGumpID );
-				AddLabelCropped( x + TextOffsetX, y + ((EntryHeight - 20) / 2), EntryWidth - TextOffsetX, EntryHeight, TextHue, node.Caption );
+
+                AddLabelCropped( x + TextOffsetX, y + ((EntryHeight - 20) / 2), EntryWidth - TextOffsetX, EntryHeight, TextHue, node.Caption );
 
 				x += EntryWidth + OffsetSize;
 
@@ -320,14 +321,27 @@ namespace Server.Gumps
 					CAGObject obj = (CAGObject)node;
 					int itemID = obj.ItemID;
 
-					Rectangle2D bounds = ItemBounds.Table[itemID];
-
-					if ( itemID != 1 && bounds.Height < (EntryHeight * 2) )
+					if ( itemID > 0 && itemID != 1 )
 					{
+						Rectangle2D bounds = ItemBounds.Table[itemID];
+						int drawX = x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X;
+						int drawY;
+
 						if ( bounds.Height < EntryHeight )
-							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + (EntryHeight / 2) - (bounds.Height / 2) - bounds.Y, itemID );
+						{
+							// 高度小於 1 倍 row height：垂直置中
+							drawY = y + (EntryHeight / 2) - (bounds.Height / 2) - bounds.Y;
+						}
 						else
-							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + EntryHeight - 1 - bounds.Height - bounds.Y, itemID );
+						{
+							// 高度大於等於 1 倍 row height：靠底對齊，避免頂部超出太多
+							drawY = y + EntryHeight - 1 - bounds.Height - bounds.Y;
+						}
+
+						if ( obj.Hue > 0 )
+							AddItem( drawX, drawY, itemID, obj.Hue );
+						else
+							AddItem( drawX, drawY, itemID );
 					}
 				}
 			}
