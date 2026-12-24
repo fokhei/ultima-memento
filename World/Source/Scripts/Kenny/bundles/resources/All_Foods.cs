@@ -28,6 +28,9 @@ namespace Server.Items
             {
 
                 int amount = 3;
+				DropItem(new PrizedFish());
+				DropItem(new TrulyRareFish());
+				DropItem(new WondrousFish());
                 DropItem(new Apple { Amount = amount });
                 DropItem(new ApplePie());
                 DropItem(new AwaseMisoSoup());
@@ -74,6 +77,7 @@ namespace Server.Items
                 DropItem(new Peach { Amount = amount });
                 DropItem(new PeachCobbler());
                 DropItem(new Pear { Amount = amount });
+                DropItem(new PeculiarFish());
                 DropItem(new PewterBowlOfCarrots());
                 DropItem(new PewterBowlOfCorn());
                 DropItem(new PewterBowlOfLettuce());
@@ -104,6 +108,7 @@ namespace Server.Items
                 DropItem(new WoodenBowlOfStew());
                 DropItem(new WoodenBowlOfTomatoSoup());
                 DropItem(new YellowGourd { Amount = amount });
+
 
 
                 m_Opened = true;

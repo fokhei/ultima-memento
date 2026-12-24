@@ -27,6 +27,8 @@ namespace Server.Items
             if (!m_Opened)
             {
                 int amount = 20;
+				DropItem(new Fish{ Amount = amount});
+                DropItem(new BigFish{ Amount = amount});
                 DropItem(new BrightlyColoredEggs());
                 DropItem(new CakeMix());
                 DropItem(new CookieMix());

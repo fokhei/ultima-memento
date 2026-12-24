@@ -19,7 +19,6 @@
 			<object type="Server.Items.All_Crafts" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Drinkings" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Fabrics" gfx="3702" hue="2913" />
-			<object type="Server.Items.All_Fishs" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Foods" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Gems" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Granites" gfx="3702" hue="2913" />
@@ -987,15 +986,9 @@
 				<object type="Server.Items.Feather" gfx="19661" />
 				<object type="Server.Items.Shaft" gfx="7124" />
 			</category>
-			<category title="Fish">
-				<object type="Server.Items.BigFish" gfx="2508" hue="2119" />
-				<object type="Server.Items.Fish" gfx="2511" />
-				<object type="Server.Items.PeculiarFish" gfx="3542" hue="66" />
-				<object type="Server.Items.PrizedFish" gfx="3542" hue="51" />
-				<object type="Server.Items.TrulyRareFish" gfx="3542" hue="76" />
-				<object type="Server.Items.WondrousFish" gfx="3542" hue="86" />
-			</category>
+			
 			<category title="Foods">
+			
 				<object type="Server.Items.Apple" gfx="2512" />
 				<object type="Server.Items.ApplePie" gfx="4161" />
 				<object type="Server.Items.AwaseMisoSoup" gfx="10320" />
@@ -1042,11 +1035,13 @@
 				<object type="Server.Items.Peach" gfx="2514" />
 				<object type="Server.Items.PeachCobbler" gfx="4161" />
 				<object type="Server.Items.Pear" gfx="2452" />
+				<object type="Server.Items.PeculiarFish" gfx="3542" hue="66" />
 				<object type="Server.Items.PewterBowlOfCarrots" gfx="5630" />
 				<object type="Server.Items.PewterBowlOfCorn" gfx="5631" />
 				<object type="Server.Items.PewterBowlOfLettuce" gfx="5632" />
 				<object type="Server.Items.PewterBowlOfPeas" gfx="5633" />
 				<object type="Server.Items.PewterBowlOfPotatos" gfx="5634" />
+				<object type="Server.Items.PrizedFish" gfx="3542" hue="51" />
 				<object type="Server.Items.Pumpkin" gfx="3178" />
 				<object type="Server.Items.PumpkinPie" gfx="4161" />
 				<object type="Server.Items.Quiche" gfx="4161" />
@@ -1062,10 +1057,12 @@
 				<object type="Server.Items.Squash" gfx="3186" />
 				<object type="Server.Items.SushiPlatter" gfx="10304" />
 				<object type="Server.Items.SushiRolls" gfx="10302" />
+				<object type="Server.Items.TrulyRareFish" gfx="3542" hue="76" />
 				<object type="Server.Items.Turnip" gfx="3386" />
 				<object type="Server.Items.WasabiClumps" gfx="9451" />
 				<object type="Server.Items.Watermelon" gfx="3164" />
 				<object type="Server.Items.WhiteMisoSoup" gfx="10318" />
+				<object type="Server.Items.WondrousFish" gfx="3542" hue="86" />
 				<object type="Server.Items.WoodenBowlOfCarrots" gfx="5625" />
 				<object type="Server.Items.WoodenBowlOfCorn" gfx="5626" />
 				<object type="Server.Items.WoodenBowlOfLettuce" gfx="5627" />
@@ -1212,11 +1209,13 @@
 				<object type="Server.Items.DwarvenOre" gfx="6585" hue="1079" />
 			</category>
 			<category title="Raws">
+				<object type="Server.Items.BigFish" gfx="2508" hue="2119" />
 				<object type="Server.Items.BrightlyColoredEggs" gfx="2485" hue="93" />
 				<object type="Server.Items.CakeMix" gfx="4159" />
 				<object type="Server.Items.CookieMix" gfx="4159" />
 				<object type="Server.Items.EasterEggs" gfx="2485" hue="83" />
 				<object type="Server.Items.Eggs" gfx="2485" />
+				<object type="Server.Items.Fish" gfx="2511" />
 				<object type="Server.Items.RawBird" gfx="2489" />
 				<object type="Server.Items.RawChickenLeg" gfx="5639" />
 				<object type="Server.Items.RawFishSteak" gfx="2426" />
