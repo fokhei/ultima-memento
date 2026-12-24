@@ -56,9 +56,9 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-                DropItem(new TrinketCandle());
-                DropItem(new TrinketTorch());
-                DropItem(new TrinketLantern());
+                DropItem(new TrinketCandle{Hue = 0});
+                DropItem(new TrinketTorch{Hue = 0});
+                DropItem(new TrinketLantern{Hue = 0});
 
                 foreach (var gemType in GetGemTypes())
                  {

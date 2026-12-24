@@ -48,7 +48,6 @@ namespace Server.Items
                 DropItem(new RepeatingCrossbow());
                 DropItem(new Shuriken());
                 DropItem(new ThrowingGloves());
-                DropItem(new ThrowingGloves());
                 DropItem(new ThrowingWeapon{Amount = amount});
                 DropItem(new Yumi());
                 DropItem(new MageEye(amount));

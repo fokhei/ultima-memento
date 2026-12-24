@@ -29,7 +29,6 @@ namespace Server.Items
 
                 DropItem(new AdmiralsHeartyRum());
                 DropItem(new CeramicMug());
-                //DropItem(new Glass());
                 DropItem(new GlassMug());
                 DropItem(new Goblet());
                 DropItem(new PewterMug());

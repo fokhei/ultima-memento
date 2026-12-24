@@ -26,25 +26,25 @@ namespace Server.Items
         {
             if (!m_Opened)
             {
-                int amount = 50;
-                DropItem(new BrightlyColoredEggs{ Amount = amount});
-                DropItem(new CakeMix{ Amount = amount});
-                DropItem(new CookieMix{ Amount = amount});
-                DropItem(new EasterEggs{ Amount = amount});
+                int amount = 20;
+                DropItem(new BrightlyColoredEggs());
+                DropItem(new CakeMix());
+                DropItem(new CookieMix());
+                DropItem(new EasterEggs());
                 DropItem(new Eggs{ Amount = amount});
                 DropItem(new RawBird{ Amount = amount});
                 DropItem(new RawChickenLeg{ Amount = amount});
                 DropItem(new RawFishSteak{ Amount = amount});
                 DropItem(new RawLambLeg{ Amount = amount});
                 DropItem(new RawRibs{ Amount = amount});
-                DropItem(new UnbakedApplePie{ Amount = amount});
-                DropItem(new UnbakedFruitPie{ Amount = amount});
-                DropItem(new UnbakedMeatPie{ Amount = amount});
-                DropItem(new UnbakedPeachCobbler{ Amount = amount});
-                DropItem(new UnbakedPumpkinPie{ Amount = amount});
-                DropItem(new UnbakedQuiche{ Amount = amount});
-                DropItem(new UncookedCheesePizza{ Amount = amount});
-                DropItem(new UncookedSausagePizza{ Amount = amount});
+                DropItem(new UnbakedApplePie());
+                DropItem(new UnbakedFruitPie());
+                DropItem(new UnbakedMeatPie());
+                DropItem(new UnbakedPeachCobbler());
+                DropItem(new UnbakedPumpkinPie());
+                DropItem(new UnbakedQuiche());
+                DropItem(new UncookedCheesePizza());
+                DropItem(new UncookedSausagePizza());
             
 
                 m_Opened = true;

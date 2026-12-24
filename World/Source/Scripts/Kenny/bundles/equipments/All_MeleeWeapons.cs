@@ -26,7 +26,7 @@ namespace Server.Items
         {
             if (!m_Opened)
             {
-
+                
                 DropItem(new AssassinSpike());
                 DropItem(new Axe());
                 DropItem(new Bardiche());
@@ -47,9 +47,11 @@ namespace Server.Items
                 DropItem(new DiamondMace());
                 DropItem(new DoubleAxe());
                 DropItem(new DoubleBladedStaff());
+                DropItem(new DoubleLaserSword());
                 DropItem(new ElvenMachete());
                 DropItem(new ElvenSpellblade());
                 DropItem(new ExecutionersAxe());
+                DropItem(new GlacialStaff());
                 DropItem(new GnarledStaff());
                 DropItem(new Halberd());
                 DropItem(new HammerPick());
@@ -63,12 +65,14 @@ namespace Server.Items
                 DropItem(new LargeBattleAxe());
                 DropItem(new LargeKnife());
                 DropItem(new Leafblade());
+                DropItem(new LightSword());
                 DropItem(new Longsword());
                 DropItem(new Mace());
                 DropItem(new Maul());
                 DropItem(new NoDachi());
                 DropItem(new Nunchaku());
                 DropItem(new OrnateAxe());
+                DropItem(new Pickaxe());
                 DropItem(new Pike());
                 DropItem(new Pitchfork());
                 DropItem(new PugilistGlove());
@@ -88,6 +92,8 @@ namespace Server.Items
                 DropItem(new Tekagi());
                 DropItem(new Tessen());
                 DropItem(new Tetsubo());
+                DropItem(new ThinLongsword());
+                DropItem(new TribalSpear());
                 DropItem(new TwoHandedAxe());
                 DropItem(new VikingSword());
                 DropItem(new Wakizashi());
@@ -99,12 +105,6 @@ namespace Server.Items
                 DropItem(new Whips());
                 DropItem(new WildStaff());
                 DropItem(new WizardWand());
-                DropItem(new LightSword());
-                DropItem(new DoubleLaserSword());
-                DropItem(new Pickaxe());
-                DropItem(new TribalSpear());
-                DropItem(new GlacialStaff());
-                DropItem(new ThinLongsword());
                 m_Opened = true;
             }
 

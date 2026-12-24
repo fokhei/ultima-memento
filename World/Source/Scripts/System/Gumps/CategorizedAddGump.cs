@@ -35,7 +35,7 @@ namespace Server.Gumps
 			}
 			else
 			{
-				CommandSystem.Handle( from, String.Format( "{0}Add {1}", CommandSystem.Prefix, m_Type.Name ) );
+				CommandSystem.Handle( from, String.Format( "{0}m Add {1}", CommandSystem.Prefix, m_Type.Name ) );
 
 				from.SendGump( new CategorizedAddGump( from, m_Parent, page ) );
 			}
@@ -199,7 +199,7 @@ namespace Server.Gumps
 		private static readonly int NextLabelOffsetY = 0;
 
 		private static readonly int EntryWidth = 260;
-		private static readonly int EntryCount = 15;
+		private static readonly int EntryCount = 16;
 
 		private static readonly int TotalWidth = OffsetSize + EntryWidth + OffsetSize + SetWidth + OffsetSize;
 		private static readonly int TotalHeight = OffsetSize + ((EntryHeight + OffsetSize) * (EntryCount + 1));
