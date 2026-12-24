@@ -48,11 +48,11 @@ namespace Server.Items
                 DropItem(new CultistRobe());
                 DropItem(new DeadMask());
                 DropItem(new DeathRobe());
-                DropItem(new DeathShroud());
+               
                 DropItem(new DemonWings());
                 DropItem(new Doublet());
                 DropItem(new DragonRobe());
-                DropItem(new DupreSuit());
+              
                 DropItem(new ElegantRobe());
                 DropItem(new ElvenBoots());
                 DropItem(new ExquisiteRobe());
@@ -93,8 +93,7 @@ namespace Server.Items
                 DropItem(new LevelFurSarong());
                 DropItem(new LoinCloth());
                 DropItem(new LongPants());
-                DropItem(new LordBlackthorneSuit());
-                DropItem(new LordBritishSuit());
+              
                 DropItem(new MagicWizardsHat());
                 DropItem(new MagistrateRobe());
                 DropItem(new MaleKimono());

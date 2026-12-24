@@ -53,6 +53,8 @@ namespace Server.Items
                 DropItem(new PuzzleCube());
                 DropItem(new TarotDeck());
                 DropItem(new tarotpoker());
+                DropItem(new EverlastingLoaf());
+                DropItem(new EverlastingBottle());
                 m_Opened = true;
             }
 

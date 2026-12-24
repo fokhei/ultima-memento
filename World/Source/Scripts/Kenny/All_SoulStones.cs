@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Scales : Bag
+    public class All_SoulStones : Bag
     {
         private bool m_Opened;
 
@@ -16,11 +16,10 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Scales()
+        public All_SoulStones()
         {
             m_Opened = false;
-            Name = "Scales";
-            
+            Name = "SoulStones";
         }
 
         public override void Open(Mobile from)
@@ -28,14 +27,11 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-                int amount = 50;
-                DropItem(new BlackScales{Amount = amount});
-				DropItem(new BlueScales{Amount = amount});
-				DropItem(new GreenScales{Amount = amount});
-				DropItem(new RedScales{Amount = amount});
-				DropItem(new WhiteScales{Amount = amount});
-				DropItem(new YellowScales{Amount = amount});
-            
+                DropItem(new BlueSoulstone());
+                DropItem(new SoulStone());
+                DropItem(new RedSoulstone());
+                DropItem(new SoulstoneFragment());
+                DropItem(new SoulstoneFragmentToken());
 
                 m_Opened = true;
             }
@@ -43,7 +39,7 @@ namespace Server.Items
             base.Open(from);
         }
 
-        public All_Scales(Serial serial) : base(serial)
+        public All_SoulStones(Serial serial) : base(serial)
         {
         }
 

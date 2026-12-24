@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Ores : Bag
+    public class All_Suits : Bag
     {
         private bool m_Opened;
 
@@ -16,10 +16,10 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Ores()
+        public All_Suits()
         {
             m_Opened = false;
-            Name = "Ores";
+            Name = "Suits";
         }
 
         public override void Open(Mobile from)
@@ -27,25 +27,22 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-                int amount = 50;
-                DropItem(new AgapiteOre{Amount = amount});
-				DropItem(new BronzeOre{Amount = amount});
-				DropItem(new CopperOre{Amount = amount});
-				DropItem(new DullCopperOre{Amount = amount});
-				DropItem(new GoldOre{Amount = amount});
-				DropItem(new IronOre{Amount = amount});
-				DropItem(new ShadowIronOre{Amount = amount});
-				DropItem(new ValoriteOre{Amount = amount});
-				DropItem(new VeriteOre{Amount = amount});
-            
+                DropItem(new DupreSuit());
+                DropItem(new LordBlackthorneSuit());
+                DropItem(new LordBritishSuit());
+                DropItem(new DeathShroud());
 
+               for (int i = 0; i <=25; i++) {
+                HalloweenCostume costume = new HalloweenCostume((HalloweenCostumeType)i);
+                DropItem(costume);
+               }
                 m_Opened = true;
             }
 
             base.Open(from);
         }
 
-        public All_Ores(Serial serial) : base(serial)
+        public All_Suits(Serial serial) : base(serial)
         {
         }
 

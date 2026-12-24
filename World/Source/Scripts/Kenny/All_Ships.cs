@@ -36,6 +36,7 @@ namespace Server.Items
                 DropItem(new MediumBoatDeed());
                 DropItem(new MediumDragonBoatDeed());
                 DropItem(new SmallBoatDeed());
+                DropItem(new DockingLantern());
 
 
                 m_Opened = true;

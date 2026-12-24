@@ -48,6 +48,9 @@ namespace Server.Items
                 DropItem(new Sand { Amount = amount });
                 DropItem(new Shaft(amount));
                 DropItem(new SpoolOfThread(amount));
+                DropItem(new Wool{ Amount = amount });
+                DropItem(new Cotton{ Amount = amount });
+
 
 
                 m_Opened = true;

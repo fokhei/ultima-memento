@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Boards : Bag
+    public class All_Henchmans : Bag
     {
         private bool m_Opened;
 
@@ -16,27 +16,28 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Boards()
+        public All_Henchmans()
         {
             m_Opened = false;
-            Name = "Boards";
+            Name = "Henchmans";
         }
 
         public override void Open(Mobile from)
         {
             if (!m_Opened)
             {
-                int amount = 50;
-                DropItem(new Board{ Amount = amount });
-           
 
+                DropItem(new HenchmanArcherItem());
+                DropItem(new HenchmanFighterItem());
+                DropItem(new HenchmanMonsterItem());
+                DropItem(new HenchmanWizardItem());
                 m_Opened = true;
             }
 
             base.Open(from);
         }
 
-        public All_Boards(Serial serial) : base(serial)
+        public All_Henchmans(Serial serial) : base(serial)
         {
         }
 

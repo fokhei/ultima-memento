@@ -1,61 +1,78 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <category title="Add Menu">
-	<category title="Items">
-		<category title="All in one Bag">
-			<object type="Server.Items.All_Armors" gfx="3702" />
-			<object type="Server.Items.All_Artifacts" gfx="3702" />
-			<object type="Server.Items.All_Boards" gfx="3702" />
-			<object type="Server.Items.All_Books" gfx="3702" />
-			<object type="Server.Items.All_Cartographys" gfx="3702" />
-			<object type="Server.Items.All_Clothings" gfx="3702" />
-			<object type="Server.Items.All_Containers" gfx="3702" />
-			<object type="Server.Items.All_Crafts" gfx="3702" />
-			<object type="Server.Items.All_Drinkings" gfx="3702" />
-			<object type="Server.Items.All_Dyes" gfx="3702" />
-			<object type="Server.Items.All_ElementalScrolls" gfx="3702" />
-			<object type="Server.Items.All_EtherealMounts" gfx="3702" />
-			<object type="Server.Items.All_Fishs" gfx="3702" />
-			<object type="Server.Items.All_Foods" gfx="3702" />
-			<object type="Server.Items.All_Furnitures" gfx="3702" />
-			<object type="Server.Items.All_Games" gfx="3702" />
-			<object type="Server.Items.All_Gems" gfx="3702" />
-			<object type="Server.Items.All_Glassblowings" gfx="3702" />
-			<object type="Server.Items.All_Granites" gfx="3702" />
-			<object type="Server.Items.All_Hides" gfx="3702" />
-			<object type="Server.Items.All_HighPotions" gfx="3702" />
-			<object type="Server.Items.All_Horrors" gfx="3702" />
-			<object type="Server.Items.All_Houses" gfx="3702" />
-			<object type="Server.Items.All_Ingots" gfx="3702" />
-			<object type="Server.Items.All_Instruments" gfx="3702" />
-			<object type="Server.Items.All_Jewelrys" gfx="3702" />
-			<object type="Server.Items.All_Junks" gfx="3702" />
-			<object type="Server.Items.All_Leathers" gfx="3702" />
-			<object type="Server.Items.All_Lights" gfx="3702" />
-			<object type="Server.Items.All_Logs" gfx="3702" />
-			<object type="Server.Items.All_MageryScrolls" gfx="3702" />
-			<object type="Server.Items.All_MagicRunes" gfx="3702" />
-			<object type="Server.Items.All_Makeups" gfx="3702" />
-			<object type="Server.Items.All_MeleeWeapons" gfx="3702" />
-			<object type="Server.Items.All_NecromancyScrolls" gfx="3702" />
-			<object type="Server.Items.All_Ores" gfx="3702" />
-			<object type="Server.Items.All_PotsAndPlants" gfx="3702" />
-			<object type="Server.Items.All_RangedWeapons" gfx="3702" />
-			<object type="Server.Items.All_Raws" gfx="3702" />
-			<object type="Server.Items.All_Reagents" gfx="3702" />
-			<object type="Server.Items.All_Relics" gfx="3702" />
-			<object type="Server.Items.All_Scales" gfx="3702" />
-			<object type="Server.Items.All_ScienceFictions" gfx="3702" />
-			<object type="Server.Items.All_SeaArtifacts" gfx="3702" />
-			<object type="Server.Items.All_Shields" gfx="3702" />
-			<object type="Server.Items.All_Ships" gfx="3702" />
-			<object type="Server.Items.All_SongScrolls" gfx="3702" />
-			<object type="Server.Items.All_Spellbooks" gfx="3702" />
-			<object type="Server.Items.All_Stonecrafts" gfx="3702" />
-			<object type="Server.Items.All_Tools" gfx="3702" />
+	<category title="Bundles">
+		<category title="Equipments">
+			<object type="Server.Items.All_Armors" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Artifacts" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Clothings" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Instruments" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Jewelrys" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_MeleeWeapons" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_RangedWeapons" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Shields" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Spellbooks" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Suits" gfx="3702" hue="2913" />
 		</category>
+		<category title="Resources">
+			<object type="Server.Items.All_Blocks" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Boards" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Crafts" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Drinkings" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Fabrics" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Fishs" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Foods" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Gems" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Granites" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Hides" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Ingots" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Leathers" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Logs" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Ores" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Raws" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Reagents" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Scales" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Skeletals" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Skins" gfx="3702" hue="2913" />
+		</category>
+		<category title="Scrolls">
+			<object type="Server.Items.All_ElementalScrolls" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_MageryScrolls" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_MagicRunes" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_NecromancyScrolls" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_SongScrolls" gfx="3702" hue="2913" />
+		</category>
+		<category title="Misc">
+			<object type="Server.Items.All_Miscs" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Books" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Cartographys" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Containers" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Dyes" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_EtherealMounts" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Furnitures" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Games" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Glassblowings" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Henchmans" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_HighPotions" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Horrors" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Houses" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Junks" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Lights" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Makeups" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_MonsterStatuettes" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_PotsAndPlants" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Relics" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_ScienceFictions" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_SeaArtifacts" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Ships" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_SoulStones" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Stonecrafts" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Tools" gfx="3702" hue="2913" />
+		</category>
+	</category>
+	<category title="Items">
 		<category title="House Addon">
 			<category title="Bedding">
-				<object type="Server.Items.LargeBedEastDeed" gfx="5360" />
+				<object type="Server.Items.LargeBedEastDeed" gfx="5360"  />
 				<object type="Server.Items.LargeBedSouthDeed" gfx="5360" />
 				<object type="Server.Items.SmallBedEastDeed" gfx="5360" />
 				<object type="Server.Items.SmallBedSouthDeed" gfx="5360" />
@@ -66,7 +83,6 @@
 				<object type="Server.Items.StoneOvenEastDeed" gfx="5360" />
 				<object type="Server.Items.StoneOvenSouthDeed" gfx="5360" />
 			</category>
-
 			<category title="Crystal">
 				<object type="Server.Items.ECrystalAltarDeed" gfx="5360" />
 				<object type="Server.Items.ECrystalBeggarStatueDeed" gfx="5360" />
@@ -77,16 +93,12 @@
 				<object type="Server.Items.ECrystalTableDeed" gfx="5360" />
 				<object type="Server.Items.ECrystalThroneDeed" gfx="5360" />
 			</category>
-
-
 			<category title="Furniture">
 				<object type="Server.Items.LargeStoneTableEastDeed" gfx="5360" />
 				<object type="Server.Items.LargeStoneTableSouthDeed" gfx="5360" />
 				<object type="Server.Items.MediumStoneTableEastDeed" gfx="5360" />
 				<object type="Server.Items.MediumStoneTableSouthDeed" gfx="5360" />
 			</category>
-
-
 			<category title="Horrors">
 				<object type="Server.Items.BedOfNailsDeed" gfx="5360" />
 				<object type="Server.Items.BloodPentagramDeed" gfx="5360" />
@@ -116,8 +128,8 @@
 				<object type="Server.Items.IronMaidenDeed" gfx="5360" />
 				<object type="Server.Items.SacrificialAltarDeed" gfx="5360" />
 				<object type="Server.Items.WoodenCoffinDeed" gfx="5360" />
+				<object type="Server.Items.halloween_block_eastAddonDeed" gfx="5360" />
 			</category>
-
 			<category title="Misc">
 				<object type="Server.Items.AlchemistTableEastDeed" gfx="5360" />
 				<object type="Server.Items.AlchemistTableSouthDeed" gfx="5360" />
@@ -174,9 +186,10 @@
 				<object type="Server.Items.RewardBrazierDeed" gfx="5360" />
 				<object type="Server.Items.ScarecrowDeed" gfx="5360" />
 				<object type="Server.Items.TrainingDaemonEastDeed" gfx="5360" />
+				<object type="Server.Items.DaemonDartBoardEastDeed" gfx="5360" />
+				<object type="Server.Items.DaemonDartBoardSouthDeed" gfx="5360" />
 				<object type="Server.Items.MongbatDartBoardEastDeed" gfx="5360" />
 				<object type="Server.Items.MongbatDartBoardSouthDeed" gfx="5360" />
-
 				<object type="Server.Items.CreepyPortraitDeed" gfx="5360" />
 				<object type="Server.Items.DisturbingPortraitDeed" gfx="5360" />
 				<object type="Server.Items.UnsettlingPortraitDeed" gfx="5360" />

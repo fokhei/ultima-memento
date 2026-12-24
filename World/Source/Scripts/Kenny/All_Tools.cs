@@ -28,35 +28,51 @@ namespace Server.Items
             {
 
                 int amount = 20;
+                DropItem(new Bandage(amount));
+                DropItem(new Bedroll());
                 DropItem(new Blowpipe());
+                DropItem(new CampersTent());
                 DropItem(new CarpenterTools());
                 DropItem(new Chainsaw());
                 DropItem(new CulinarySet());
                 DropItem(new DruidCauldron());
+                DropItem(new DungeonMastersGuide());
                 DropItem(new Dyes());
                 DropItem(new DyeTub());
                 DropItem(new FishingPole());
+                DropItem(new FishingPole());
                 DropItem(new FletcherTools());
+                DropItem(new GlassblowingBook());
                 DropItem(new GraveSpade());
                 DropItem(new Hatchet());
                 DropItem(new HousePlacementTool());
                 DropItem(new InteriorDecorator());
+                DropItem(new Kindling(amount));
                 DropItem(new LeatherworkingTools());
+                DropItem(new Lockpick(amount));
                 DropItem(new MalletAndChisel());
                 DropItem(new MapmakersPen());
+                DropItem(new MasonryBook());
                 DropItem(new Monocle());
+                DropItem(new MonsterManual());
                 DropItem(new MortarPestle());
                 DropItem(new Pickaxe());
+                DropItem(new PlayersHandbook());
                 DropItem(new PolishBoneBrush());
                 DropItem(new PortableSmelter());
                 DropItem(new ProspectorsTool());
+                DropItem(new SandMiningBook());
                 DropItem(new ScalingTools());
                 DropItem(new Scissors());
                 DropItem(new ScribesPen());
                 DropItem(new SewingKit());
                 DropItem(new SkinningKnifeTool());
+                DropItem(new SmallTent());
                 DropItem(new SmithHammer());
                 DropItem(new Spade());
+                DropItem(new Spyglass());
+                DropItem(new StoneMiningBook());
+                DropItem(new TenFootPole());
                 DropItem(new TinkerTools());
                 DropItem(new TrapKit());
                 DropItem(new UndertakerKit());
@@ -64,15 +80,10 @@ namespace Server.Items
                 DropItem(new WeaponEngravingTool());
                 DropItem(new WitchCauldron());
                 DropItem(new WoodworkingTools());
-                DropItem(new Lockpick(amount));
-                DropItem(new TenFootPole());
-                DropItem(new Bandage(amount));
-                DropItem(new Bedroll());
-                DropItem(new CampersTent());
-                DropItem(new Kindling(amount));
-                DropItem(new SmallTent());
-                DropItem(new Spyglass());
-                DropItem(new FishingPole());
+                DropItem(new ArtifactManual());
+                DropItem(new PandorasBox());
+                DropItem(new SlaversNet());
+
 
                 m_Opened = true;
             }

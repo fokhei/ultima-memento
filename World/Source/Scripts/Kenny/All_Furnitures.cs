@@ -61,10 +61,7 @@ namespace Server.Items
                 DropItem(new BambooScreen());
                 DropItem(new FancyWindChimes());
                 DropItem(new WindChimes());
-                DropItem(new Clock());
-                DropItem(new ClockFrame());
-                DropItem(new ClockLeft());
-                DropItem(new ClockRight());
+               
                 DropItem(new Anvil());
                 DropItem(new ColoredAnvil());
                 DropItem(new RareAnvil());

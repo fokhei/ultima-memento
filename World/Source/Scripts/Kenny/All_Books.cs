@@ -28,15 +28,17 @@ namespace Server.Items
             {
 
                 DropItem(new AlchemicalElixirs());
+                DropItem(new BookBottleCity());
                 DropItem(new BookDruidBrewing());
+                DropItem(new BookGuideToAdventure());
+                DropItem(new BookofDeadClue());
                 DropItem(new BookOfPoisons());
                 DropItem(new BookWitchBrewing());
-                DropItem(new DDRelicBook());
+                DropItem(new CBookElvesandOrks());
+                DropItem(new CBookTheLostTribeofSosaria());
+                DropItem(new CBookTombofDurmas());
                 DropItem(new GoldenRangers());
                 DropItem(new GolemManual());
-                DropItem(new GygaxStatue());
-                DropItem(new JokeBook());
-                DropItem(new LargeHollowBook());
                 DropItem(new LearnGraniteBook());
                 DropItem(new LearnLeatherBook());
                 DropItem(new LearnMetalBook());
@@ -48,18 +50,15 @@ namespace Server.Items
                 DropItem(new LearnTitles());
                 DropItem(new LearnTraps());
                 DropItem(new LearnWoodBook());
+                DropItem(new LillyBook());
                 DropItem(new LoreBook());
-                DropItem(new MapRanger());
-                DropItem(new MapWorld());
-                DropItem(new PlaceMap());
-                DropItem(new QuestTake());
+                DropItem(new MagestykcClueBook());
+                DropItem(new MuseumBook());     
                 DropItem(new RuneJournal());
                 DropItem(new ScrollClue());
-                DropItem(new SmallHollowBook());
-                DropItem(new SomeRandomNote());
                 DropItem(new SwordsAndShackles());
+                DropItem(new WeaponAbilityBook());
                 DropItem(new WorkShoppes());
-                DropItem(new WritingBook());
 
                 m_Opened = true;
             }

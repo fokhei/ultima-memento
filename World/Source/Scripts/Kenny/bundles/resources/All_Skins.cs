@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Leathers : Bag
+    public class All_Skins : Bag
     {
         private bool m_Opened;
 
@@ -16,23 +16,27 @@ namespace Server.Items
         }
 
         [Constructable]
-        public All_Leathers()
+        public All_Skins()
         {
             m_Opened = false;
-            Name = "Leathers";
+            Name = "Skins";
         }
 
         public override void Open(Mobile from)
         {
             if (!m_Opened)
             {
-
                 int amount = 50;
-
-                DropItem(new BarbedLeather{ Amount = amount});
-                DropItem(new HornedLeather{ Amount = amount});
-                DropItem(new Leather{ Amount = amount});
-                DropItem(new SpinedLeather{ Amount = amount});
+                DropItem(new DemonSkins{ Amount = amount });
+                DropItem(new DragonSkins{ Amount = amount });
+                DropItem(new NightmareSkins{ Amount = amount });
+                DropItem(new SnakeSkins{ Amount = amount });
+                DropItem(new TrollSkins{ Amount = amount });
+                DropItem(new UnicornSkins{ Amount = amount });
+                DropItem(new IcySkins{ Amount = amount });
+                DropItem(new LavaSkins{ Amount = amount });
+                DropItem(new Seaweeds{ Amount = amount });
+                DropItem(new DeadSkins{ Amount = amount });
             
 
                 m_Opened = true;
@@ -41,7 +45,7 @@ namespace Server.Items
             base.Open(from);
         }
 
-        public All_Leathers(Serial serial) : base(serial)
+        public All_Skins(Serial serial) : base(serial)
         {
         }
 

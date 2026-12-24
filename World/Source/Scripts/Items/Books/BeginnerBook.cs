@@ -21,8 +21,8 @@ namespace Server.Items
 			if ( ColorText1 == null && X > 0 )
 			{
 				ColorText1 = "The Journey Begins";
-				ColorText2 = "How to start a new";
-				ColorText3 = "life in this world";
+				ColorText2 = "How to start a new life in this world";
+				ColorText3 = "This book has been deprecated in favor of external documentation";
 				ColorHue1 = "FF9900";
 				ColorHue2 = "B57B24";
 				ColorHue3 = "B57B24";

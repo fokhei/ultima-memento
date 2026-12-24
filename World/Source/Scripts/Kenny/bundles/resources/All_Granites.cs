@@ -28,15 +28,22 @@ namespace Server.Items
             {
 
                 int amount = 50;
-                DropItem(new AgapiteGranite(amount));
-				DropItem(new BronzeGranite(amount));
-				DropItem(new CopperGranite(amount));
-				DropItem(new DullCopperGranite(amount));
-				DropItem(new GoldGranite(amount));
-				DropItem(new Granite(amount));
-				DropItem(new ShadowIronGranite(amount));
-				DropItem(new ValoriteGranite(amount));
-				DropItem(new VeriteGranite(amount));
+                DropItem(new Granite{ Amount = amount });
+                DropItem(new DullCopperGranite{ Amount = amount });
+                DropItem(new ShadowIronGranite{ Amount = amount });
+                DropItem(new CopperGranite{ Amount = amount });
+                DropItem(new BronzeGranite{ Amount = amount });
+                DropItem(new GoldGranite{ Amount = amount });
+                DropItem(new AgapiteGranite{ Amount = amount });
+                DropItem(new VeriteGranite{ Amount = amount });
+                DropItem(new ValoriteGranite{ Amount = amount });
+                DropItem(new DwarvenGranite{ Amount = amount });
+                DropItem(new NepturiteGranite{ Amount = amount });
+                DropItem(new ObsidianGranite{ Amount = amount });
+                DropItem(new MithrilGranite{ Amount = amount });
+                DropItem(new XormiteGranite{ Amount = amount });
+                DropItem(new SteelGranite{ Amount = amount });
+                DropItem(new BrassGranite{ Amount = amount });
             
 
                 m_Opened = true;
