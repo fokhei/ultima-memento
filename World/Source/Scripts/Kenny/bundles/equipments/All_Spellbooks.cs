@@ -27,7 +27,7 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-               DropItem(new BookOfBushido());
+                DropItem(new BookOfBushido());
                 DropItem(new BookOfChivalry());
                 DropItem(new BookOfNinjitsu());
                 DropItem(new DeathKnightSpellbook());
