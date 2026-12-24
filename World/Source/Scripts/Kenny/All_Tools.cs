@@ -83,6 +83,8 @@ namespace Server.Items
                 DropItem(new ArtifactManual());
                 DropItem(new PandorasBox());
                 DropItem(new SlaversNet());
+                
+                DropItem(new TaxidermyKit());
 
 
                 m_Opened = true;

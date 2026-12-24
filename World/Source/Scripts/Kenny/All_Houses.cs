@@ -51,6 +51,8 @@ namespace Server.Items
                 DropItem(new HousePlacementTool());
                 DropItem(new InteriorDecorator());
 
+                DropItem(new BarkeepContract());
+
                 m_Opened = true;
             }
 

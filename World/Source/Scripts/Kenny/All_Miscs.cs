@@ -27,42 +27,33 @@ namespace Server.Items
             if (!m_Opened)
             {
 
-                DropItem(new SpecialJars());
                 DropItem(new AlternateRealityMap());
-                DropItem(new AwesomeDisturbingPortraitDeed());
-                DropItem(new AwesomeDisturbingPortraitDeed());
+                DropItem(new BagOfSending());
+                DropItem(new BallOfSummoning());
                 DropItem(new Beeswax());
                 DropItem(new BlackCatStatue());
                 DropItem(new Bone());
                 DropItem(new BurningScarecrowA());
-                
                 DropItem(new CarpetBuild());
-                DropItem(new CeramicMug());
                 DropItem(new ConsecratedBowString());
                 DropItem(new ConsecratedSharpeningStone());
                 DropItem(new ConsecratedWeightingStone());
-                DropItem(new CreepyPortraitDeed());
                 DropItem(new CrossbowBolts());
                 DropItem(new CrystallineJar());
                 DropItem(new DecoArrowShafts());
-              
-                
-                DropItem(new OrientalItems());
                 DropItem(new DecoStatueDeed());
                 DropItem(new DenseBowString());
                 DropItem(new DenseSharpeningStone());
                 DropItem(new DenseWeightingStone());
-                DropItem(new DisturbingPortraitDeed());
-                DropItem(new DisturbingPortraitDeed());
                 DropItem(new DragonOrbStatue());
                 DropItem(new DruidMirror());
+                DropItem(new EggBomb());
                 DropItem(new ElementalBowString());
                 DropItem(new ElementalSharpeningStone());
                 DropItem(new ElementalWeightingStone());
                 DropItem(new FireHorn());
                 DropItem(new Flax{ Amount = 10 });
                 DropItem(new GemOfSeeing());
-                DropItem(new GlassMug());
                 DropItem(new GoldBricks());
                 DropItem(new halloween_shackles());
                 DropItem(new HalloweenBag());
@@ -75,20 +66,23 @@ namespace Server.Items
                 DropItem(new MagicalWand());
                 DropItem(new MagicSkeltonsKey());
                 DropItem(new MalletStake());
+                DropItem(new MapRanger());
                 DropItem(new MasterSkeletonsKey());
-                DropItem(new MonsterStatueDeed());
                 DropItem(new MoonStone());
                 DropItem(new MountingBase());
                 DropItem(new MyCircusTentEastAddonDeed());
                 DropItem(new MyTentSouthAddonDeed());
                 DropItem(new OilCloth());
+                DropItem(new OrientalItems());
                 DropItem(new OrigamiPaper());
                 DropItem(new PaintCanvas());
                 DropItem(new Pillows());
+                DropItem(new PotionKeg());
                 DropItem(new PowderOfTemperament());
+                DropItem(new PowderOfTranslocation{Amount = 50});
                 DropItem(new PowerScroll(SkillName.Alchemy, 105));
                 DropItem(new RecallRune());
-                DropItem(new WinterGiftPackage2003());
+                DropItem(new RepairDeed());
                 DropItem(new RoseEastLargeAddonDeed());
                 DropItem(new RoseEastSmallAddonDeed());
                 DropItem(new RoseSouthLargeAddonDeed());
@@ -101,6 +95,8 @@ namespace Server.Items
                 DropItem(new ScrollofTranscendence(SkillName.Alchemy, 0.1));
                 DropItem(new SkeletonsKey());
                 DropItem(new SlayerDeed());
+                DropItem(new SmokeBomb());
+                DropItem(new SpecialJars());
                 DropItem(new StoneStatueDeed());
                 DropItem(new StuffingBasket());
                 DropItem(new SummonPrison());
@@ -110,8 +106,8 @@ namespace Server.Items
                 DropItem(new TrophyBase());
                 DropItem(new UnfinishedBarrel());
                 DropItem(new UnsettlingPortraitDeed());
+                DropItem(new WinterGiftPackage2003());
                 DropItem(new WizardsStatue());
-                DropItem(new MapRanger());
 
                 m_Opened = true;
             }

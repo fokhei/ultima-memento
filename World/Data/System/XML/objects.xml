@@ -69,7 +69,7 @@
 			<object type="Server.Items.All_Tools" gfx="3702" hue="2913" />
 		</category>
 	</category>
-	<category title="Constructions">
+	<category title="Immobiles">
 		<category title="Bedding">
 			<object type="Server.Items.LargeBedEastAddon" gfx="1" />
 			<object type="Server.Items.LargeBedSouthAddon" gfx="1" />
@@ -210,6 +210,7 @@
 			<object type="Server.Items.WaterTroughSouthAddon" gfx="1" />
 			<object type="Server.Items.WaterVatEast" gfx="1" />
 			<object type="Server.Items.WaterVatSouth" gfx="1" />
+			<object type="Server.Items.BallotBox" gfx="2472" />
 		</category>
 		<category title="Paintings &amp; Portraits">
 			<object type="Server.Items.LadyPortrait1" gfx="3750" />
@@ -320,33 +321,36 @@
 			<object type="Server.Items.Teleporter" gfx="7107" />
 			<object type="Server.Items.WayPoint" gfx="7956" hue="1176" />
 		</category>
-		<object type="Server.Items.AnkhEast" gfx="4" />
-		<object type="Server.Items.AnkhWest" gfx="3" />
-		<object type="Server.Items.ArcheryButte" gfx="4106" />
-		<object type="Server.Items.Blocker" gfx="4483" />
-		<object type="Server.Items.Blood" gfx="5701" />
-		<object type="Server.Items.DartBoard" gfx="7727" />
-		<object type="Server.Items.FarmableCabbage" gfx="3254" />
-		<object type="Server.Items.FarmableCarrot" gfx="3190" />
-		<object type="Server.Items.FarmableCotton" gfx="3154" />
-		<object type="Server.Items.FarmableFlax" gfx="6809" />
-		<object type="Server.Items.FarmableLettuce" gfx="3254" />
-		<object type="Server.Items.FarmableOnion" gfx="3183" />
-		<object type="Server.Items.FarmablePumpkin" gfx="3168" />
-		<object type="Server.Items.FarmableTurnip" gfx="3169" />
-		<object type="Server.Items.FarmableWheat" gfx="3157" />
-		<object type="Server.Items.Forge" gfx="4017" />
-		<object type="Server.Items.Guillotine" gfx="4656" />
-		<object type="Server.Items.LargeForgeEast" gfx="6522" />
-		<object type="Server.Items.LargeForgeWest" gfx="6554" />
-		<object type="Server.Items.MeltedWax" gfx="4650" hue="2101" />
-		<object type="Server.Items.Obelisk" gfx="4484" />
-		<object type="Server.Items.PoolOfAcid" gfx="4650" hue="63" />
-		<object type="Server.Items.SerpentPillar" gfx="9023" />
-		<object type="Server.Misc.ShardPoller" gfx="4167" />
-		<object type="Server.Items.SwarmOfFlies" gfx="2331" hue="1" />
-		<object type="Server.Items.TrainingDummy" gfx="4212" />
-		<object type="Server.Items.UnholyBone" gfx="3966" hue="1175" />
+		<category title="Misc">
+			<object type="Server.Items.AnkhEast" gfx="4" />
+			<object type="Server.Items.AnkhWest" gfx="3" />
+			<object type="Server.Items.ArcheryButte" gfx="4106" />
+			<object type="Server.Items.Blocker" gfx="4483" />
+			<object type="Server.Items.Blood" gfx="5701" />
+			<object type="Server.Items.DartBoard" gfx="7727" />
+			<object type="Server.Items.FarmableCabbage" gfx="3254" />
+			<object type="Server.Items.FarmableCarrot" gfx="3190" />
+			<object type="Server.Items.FarmableCotton" gfx="3154" />
+			<object type="Server.Items.FarmableFlax" gfx="6809" />
+			<object type="Server.Items.FarmableLettuce" gfx="3254" />
+			<object type="Server.Items.FarmableOnion" gfx="3183" />
+			<object type="Server.Items.FarmablePumpkin" gfx="3168" />
+			<object type="Server.Items.FarmableTurnip" gfx="3169" />
+			<object type="Server.Items.FarmableWheat" gfx="3157" />
+			<object type="Server.Items.Forge" gfx="4017" />
+			<object type="Server.Items.Guillotine" gfx="4656" />
+			<object type="Server.Items.LargeForgeEast" gfx="6522" />
+			<object type="Server.Items.LargeForgeWest" gfx="6554" />
+			<object type="Server.Items.MeltedWax" gfx="4650" hue="2101" />
+			<object type="Server.Items.Obelisk" gfx="4484" />
+			<object type="Server.Items.PoolOfAcid" gfx="4650" hue="63" />
+			<object type="Server.Items.SerpentPillar" gfx="9023" />
+			<object type="Server.Misc.ShardPoller" gfx="4167" />
+			<object type="Server.Items.SwarmOfFlies" gfx="2331" hue="1" />
+			<object type="Server.Items.TrainingDummy" gfx="4212" />
+			<object type="Server.Items.UnholyBone" gfx="3966" hue="1175" />
+			<object type="Server.Items.WreathAddon" gfx="9004" hue="939" />
+		</category>
 	</category>
 	<category title="Items">
 		<category title="Addon Deeds">
@@ -616,352 +620,352 @@
 				<object type="Server.Items.StuddedSuneate" gfx="10194" />
 			</category>
 			<category title="Artifacts">
-				<object type="Server.Items.Artifact_AchillesShield" gfx="5360" />
-				<object type="Server.Items.Artifact_AchillesSpear" gfx="5360" />
-				<object type="Server.Items.Artifact_AcidProofRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_Aegis" gfx="5360" />
-				<object type="Server.Items.Artifact_AegisOfGrace" gfx="5360" />
-				<object type="Server.Items.Artifact_AilricsLongbow" gfx="5360" />
-				<object type="Server.Items.Artifact_AlchemistsBauble" gfx="5360" />
-				<object type="Server.Items.Artifact_ANecromancerShroud" gfx="5360" />
-				<object type="Server.Items.Artifact_AngelicEmbrace" gfx="5360" />
-				<object type="Server.Items.Artifact_AngeroftheGods" gfx="5360" />
-				<object type="Server.Items.Artifact_Annihilation" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneArms" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneCap" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneShield" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcaneTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcanicRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcticBeacon" gfx="5360" />
-				<object type="Server.Items.Artifact_ArcticDeathDealer" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmorOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmorOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmorOfNobility" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfNobility" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfTheHarrower" gfx="5360" />
-				<object type="Server.Items.Artifact_ArmsOfToxicity" gfx="5360" />
-				<object type="Server.Items.Artifact_AuraOfShadows" gfx="5360" />
-				<object type="Server.Items.Artifact_AxeOfTheHeavens" gfx="5360" />
-				<object type="Server.Items.Artifact_AxeoftheMinotaur" gfx="5360" />
-				<object type="Server.Items.Artifact_BeggarsRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_BelmontWhip" gfx="5360" />
-				<object type="Server.Items.Artifact_BeltofHercules" gfx="5360" />
-				<object type="Server.Items.Artifact_BladeDance" gfx="5360" />
-				<object type="Server.Items.Artifact_BladeOfInsanity" gfx="5360" />
-				<object type="Server.Items.Artifact_BladeOfTheRighteous" gfx="5360" />
-				<object type="Server.Items.Artifact_BlazeOfDeath" gfx="5360" />
-				<object type="Server.Items.Artifact_BlightGrippedLongbow" gfx="5360" />
-				<object type="Server.Items.Artifact_BloodwoodSpirit" gfx="5360" />
-				<object type="Server.Items.Artifact_BoneCrusher" gfx="5360" />
-				<object type="Server.Items.Artifact_Bonesmasher" gfx="5360" />
-				<object type="Server.Items.Artifact_BookOfKnowledge" gfx="5360" />
-				<object type="Server.Items.Artifact_Boomstick" gfx="5360" />
-				<object type="Server.Items.Artifact_BootsofHermes" gfx="5360" />
-				<object type="Server.Items.Artifact_BootsofHydros" gfx="5360" />
-				<object type="Server.Items.Artifact_BootsofLithos" gfx="5360" />
-				<object type="Server.Items.Artifact_BootsofPyros" gfx="5360" />
-				<object type="Server.Items.Artifact_BootsofStratos" gfx="5360" />
-				<object type="Server.Items.Artifact_BowOfTheJukaKing" gfx="5360" />
-				<object type="Server.Items.Artifact_BowofthePhoenix" gfx="5360" />
-				<object type="Server.Items.Artifact_BraceletOfHealth" gfx="5360" />
-				<object type="Server.Items.Artifact_BraceletOfTheElements" gfx="5360" />
-				<object type="Server.Items.Artifact_BraceletOfTheVile" gfx="5360" />
-				<object type="Server.Items.Artifact_BrambleCoat" gfx="5360" />
-				<object type="Server.Items.Artifact_BraveKnightOfTheBritannia" gfx="5360" />
-				<object type="Server.Items.Artifact_BreathOfTheDead" gfx="5360" />
-				<object type="Server.Items.Artifact_BurglarsBandana" gfx="5360" />
-				<object type="Server.Items.Artifact_Calm" gfx="5360" />
-				<object type="Server.Items.Artifact_CandleCold" gfx="5360" />
-				<object type="Server.Items.Artifact_CandleEnergy" gfx="5360" />
-				<object type="Server.Items.Artifact_CandleFire" gfx="5360" />
-				<object type="Server.Items.Artifact_CandleNecromancer" gfx="5360" />
-				<object type="Server.Items.Artifact_CandlePoison" gfx="5360" />
-				<object type="Server.Items.Artifact_CandleWizard" gfx="5360" />
-				<object type="Server.Items.Artifact_CapOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_CapOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_CaptainJohnsHat" gfx="5360" />
-				<object type="Server.Items.Artifact_CaptainQuacklebushsCutlass" gfx="5360" />
-				<object type="Server.Items.Artifact_CavortingClub" gfx="5360" />
-				<object type="Server.Items.Artifact_CircletOfTheSorceress" gfx="5360" />
-				<object type="Server.Items.Artifact_CoifOfBane" gfx="5360" />
-				<object type="Server.Items.Artifact_CoifOfFire" gfx="5360" />
-				<object type="Server.Items.Artifact_ColdBlood" gfx="5360" />
-				<object type="Server.Items.Artifact_ColdForgedBlade" gfx="5360" />
-				<object type="Server.Items.Artifact_ConansHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_ConansLoinCloth" gfx="5360" />
-				<object type="Server.Items.Artifact_ConansSword" gfx="5360" />
-				<object type="Server.Items.Artifact_CrimsonCincture" gfx="5360" />
-				<object type="Server.Items.Artifact_CrownOfTalKeesh" gfx="5360" />
-				<object type="Server.Items.Artifact_DaggerOfVenom" gfx="5360" />
-				<object type="Server.Items.Artifact_DarkGuardiansChest" gfx="5360" />
-				<object type="Server.Items.Artifact_DarkLordsPitchfork" gfx="5360" />
-				<object type="Server.Items.Artifact_DarkNeck" gfx="5360" />
-				<object type="Server.Items.Artifact_DeathsMask" gfx="5360" />
-				<object type="Server.Items.Artifact_DetectiveBoots" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineArms" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineCountenance" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_DivineTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_DjinnisRing" gfx="5360" />
-				<object type="Server.Items.Artifact_DreadPirateHat" gfx="5360" />
-				<object type="Server.Items.Artifact_DupresCollar" gfx="5360" />
-				<object type="Server.Items.Artifact_DupresShield" gfx="5360" />
-				<object type="Server.Items.Artifact_EarringsOfHealth" gfx="5360" />
-				<object type="Server.Items.Artifact_EarringsOfTheElements" gfx="5360" />
-				<object type="Server.Items.Artifact_EarringsOfTheMagician" gfx="5360" />
-				<object type="Server.Items.Artifact_EarringsOfTheVile" gfx="5360" />
-				<object type="Server.Items.Artifact_EmbroideredOakLeafCloak" gfx="5360" />
-				<object type="Server.Items.Artifact_EnchantedTitanLegBone" gfx="5360" />
-				<object type="Server.Items.Artifact_EssenceOfBattle" gfx="5360" />
-				<object type="Server.Items.Artifact_EternalFlame" gfx="5360" />
-				<object type="Server.Items.Artifact_EvilMageGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_Excalibur" gfx="5360" />
-				<object type="Server.Items.Artifact_FalseGodsScepter" gfx="5360" />
-				<object type="Server.Items.Artifact_FangOfRactus" gfx="5360" />
-				<object type="Server.Items.Artifact_FesteringWound" gfx="5360" />
-				<object type="Server.Items.Artifact_FeyLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_FleshRipper" gfx="5360" />
-				<object type="Server.Items.Artifact_Fortifiedarms" gfx="5360" />
-				<object type="Server.Items.Artifact_FortunateBlades" gfx="5360" />
-				<object type="Server.Items.Artifact_Frostbringer" gfx="5360" />
-				<object type="Server.Items.Artifact_FurCapeOfTheSorceress" gfx="5360" />
-				<object type="Server.Items.Artifact_Fury" gfx="5360" />
-				<object type="Server.Items.Artifact_GandalfsHat" gfx="5360" />
-				<object type="Server.Items.Artifact_GandalfsRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_GandalfsStaff" gfx="5360" />
-				<object type="Server.Items.Artifact_GauntletsOfNobility" gfx="5360" />
-				<object type="Server.Items.Artifact_GeishasObi" gfx="5360" />
-				<object type="Server.Items.Artifact_GiantBlackjack" gfx="5360" />
-				<object type="Server.Items.Artifact_GladiatorsCollar" gfx="5360" />
-				<object type="Server.Items.Artifact_GlassSword" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfCorruption" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfDexterity" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfRegeneration" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfTheHarrower" gfx="5360" />
-				<object type="Server.Items.Artifact_GlovesOfThePugilist" gfx="5360" />
-				<object type="Server.Items.Artifact_GorgetOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_GorgetOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_GorgetOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_GrayMouserCloak" gfx="5360" />
-				<object type="Server.Items.Artifact_GrimReapersLantern" gfx="5360" />
-				<object type="Server.Items.Artifact_GrimReapersMask" gfx="5360" />
-				<object type="Server.Items.Artifact_GrimReapersRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_GrimReapersScythe" gfx="5360" />
-				<object type="Server.Items.Artifact_GuantletsOfAnger" gfx="5360" />
-				<object type="Server.Items.Artifact_GwennosHarp" gfx="5360" />
-				<object type="Server.Items.Artifact_HammerofThor" gfx="5360" />
-				<object type="Server.Items.Artifact_HatOfTheMagi" gfx="5360" />
-				<object type="Server.Items.Artifact_HeartOfTheLion" gfx="5360" />
-				<object type="Server.Items.Artifact_HellForgedArms" gfx="5360" />
-				<object type="Server.Items.Artifact_HelmOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_HelmOfBrilliance" gfx="5360" />
-				<object type="Server.Items.Artifact_HelmOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_HelmOfSwiftness" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsArmPlates" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsBreastplate" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsLegging" gfx="5360" />
-				<object type="Server.Items.Artifact_HolyKnightsPlateHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_HolySword" gfx="5360" />
-				<object type="Server.Items.Artifact_HoodedShroudOfShadows" gfx="5360" />
-				<object type="Server.Items.Artifact_HornOfKingTriton" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersArms" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersHeaddress" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_HuntersTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_HydrosLexicon" gfx="5360" />
-				<object type="Server.Items.Artifact_Indecency" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsArms" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsResolution" gfx="5360" />
-				<object type="Server.Items.Artifact_InquisitorsTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_IolosLute" gfx="5360" />
-				<object type="Server.Items.Artifact_IronwoodCrown" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsArms" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsCollar" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_JackalsTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_JadeScimitar" gfx="5360" />
-				<object type="Server.Items.Artifact_JesterHatofChuckles" gfx="5360" />
-				<object type="Server.Items.Artifact_JinBaoriOfGoodFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_KamiNarisIndestructableDoubleAxe" gfx="5360" />
-				<object type="Server.Items.Artifact_KodiakBearMask" gfx="5360" />
-				<object type="Server.Items.Artifact_LegacyOfTheDreadLord" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfBane" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfDeceit" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfEmbers" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfEnlightenment" gfx="5360" />
-				<object type="Server.Items.Artifact_LeggingsOfFire" gfx="5360" />
-				<object type="Server.Items.Artifact_LegsOfFortune" gfx="5360" />
-				<object type="Server.Items.Artifact_LegsOfInsight" gfx="5360" />
-				<object type="Server.Items.Artifact_LegsOfNobility" gfx="5360" />
-				<object type="Server.Items.Artifact_LegsOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_LegsOfTheHarrower" gfx="5360" />
-				<object type="Server.Items.Artifact_LieutenantOfTheBritannianRoyalGuard" gfx="5360" />
-				<object type="Server.Items.Artifact_LithosTome" gfx="5360" />
-				<object type="Server.Items.Artifact_LongShot" gfx="5360" />
-				<object type="Server.Items.Artifact_LuckyEarrings" gfx="5360" />
-				<object type="Server.Items.Artifact_LuckyNecklace" gfx="5360" />
-				<object type="Server.Items.Artifact_LuminousRuneBlade" gfx="5360" />
-				<object type="Server.Items.Artifact_LunaLance" gfx="5360" />
-				<object type="Server.Items.Artifact_MadmansHatchet" gfx="5360" />
-				<object type="Server.Items.Artifact_MagesBand" gfx="5360" />
-				<object type="Server.Items.Artifact_MagiciansIllusion" gfx="5360" />
-				<object type="Server.Items.Artifact_MagiciansMempo" gfx="5360" />
-				<object type="Server.Items.Artifact_MantleofHydros" gfx="5360" />
-				<object type="Server.Items.Artifact_MantleofLithos" gfx="5360" />
-				<object type="Server.Items.Artifact_MantleofPyros" gfx="5360" />
-				<object type="Server.Items.Artifact_MantleofStratos" gfx="5360" />
-				<object type="Server.Items.Artifact_MarbleShield" gfx="5360" />
-				<object type="Server.Items.Artifact_MauloftheBeast" gfx="5360" />
-				<object type="Server.Items.Artifact_MaulOfTheTitans" gfx="5360" />
-				<object type="Server.Items.Artifact_MelisandesCorrodedHatchet" gfx="5360" />
-				<object type="Server.Items.Artifact_MidnightBracers" gfx="5360" />
-				<object type="Server.Items.Artifact_MidnightGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_MidnightHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_MidnightLegs" gfx="5360" />
-				<object type="Server.Items.Artifact_MidnightTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_MinersPickaxe" gfx="5360" />
-				<object type="Server.Items.Artifact_NightsKiss" gfx="5360" />
-				<object type="Server.Items.Artifact_NordicVikingSword" gfx="5360" />
-				<object type="Server.Items.Artifact_NoxBow" gfx="5360" />
-				<object type="Server.Items.Artifact_NoxNightlight" gfx="5360" />
-				<object type="Server.Items.Artifact_NoxRangersHeavyCrossbow" gfx="5360" />
-				<object type="Server.Items.Artifact_OblivionsNeedle" gfx="5360" />
-				<object type="Server.Items.Artifact_OrcChieftainHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_OrcishVisage" gfx="5360" />
-				<object type="Server.Items.Artifact_OrnamentOfTheMagician" gfx="5360" />
-				<object type="Server.Items.Artifact_OrnateCrownOfTheHarrower" gfx="5360" />
-				<object type="Server.Items.Artifact_OssianGrimoire" gfx="5360" />
-				<object type="Server.Items.Artifact_OverseerSunderedBlade" gfx="5360" />
-				<object type="Server.Items.Artifact_Pacify" gfx="5360" />
-				<object type="Server.Items.Artifact_PadsOfTheCuSidhe" gfx="5360" />
-				<object type="Server.Items.Artifact_PendantOfTheMagi" gfx="5360" />
-				<object type="Server.Items.Artifact_Pestilence" gfx="5360" />
-				<object type="Server.Items.Artifact_PhantomStaff" gfx="5360" />
-				<object type="Server.Items.Artifact_PixieSwatter" gfx="5360" />
-				<object type="Server.Items.Artifact_PolarBearBoots" gfx="5360" />
-				<object type="Server.Items.Artifact_PolarBearCape" gfx="5360" />
-				<object type="Server.Items.Artifact_PolarBearMask" gfx="5360" />
-				<object type="Server.Items.Artifact_PowerSurge" gfx="5360" />
-				<object type="Server.Items.Artifact_PyrosGrimoire" gfx="5360" />
-				<object type="Server.Items.Artifact_Quell" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfBlight" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfElements" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfFire" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfIce" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfInfinity" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfLightning" gfx="5360" />
-				<object type="Server.Items.Artifact_QuiverOfRage" gfx="5360" />
-				<object type="Server.Items.Artifact_RaedsGlory" gfx="5360" />
-				<object type="Server.Items.Artifact_RamusNecromanticScalpel" gfx="5360" />
-				<object type="Server.Items.Artifact_ResilientBracer" gfx="5360" />
-				<object type="Server.Items.Artifact_Retort" gfx="5360" />
-				<object type="Server.Items.Artifact_RighteousAnger" gfx="5360" />
-				<object type="Server.Items.Artifact_RingOfHealth" gfx="5360" />
-				<object type="Server.Items.Artifact_RingOfProtection" gfx="5360" />
-				<object type="Server.Items.Artifact_RingOfTheElements" gfx="5360" />
-				<object type="Server.Items.Artifact_RingOfTheMagician" gfx="5360" />
-				<object type="Server.Items.Artifact_RingOfTheVile" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeofHydros" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeofLithos" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeofPyros" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeofStratos" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeOfTeleportation" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeOfTheEclipse" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeOfTheEquinox" gfx="5360" />
-				<object type="Server.Items.Artifact_RobeOfTreason" gfx="5360" />
-				<object type="Server.Items.Artifact_RobinHoodsBow" gfx="5360" />
-				<object type="Server.Items.Artifact_RobinHoodsFeatheredHat" gfx="5360" />
-				<object type="Server.Items.Artifact_RodOfResurrection" gfx="5360" />
-				<object type="Server.Items.Artifact_RoyalArchersBow" gfx="5360" />
-				<object type="Server.Items.Artifact_RoyalGuardsChestplate" gfx="5360" />
-				<object type="Server.Items.Artifact_RoyalGuardsGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_RoyalGuardSurvivalKnife" gfx="5360" />
-				<object type="Server.Items.Artifact_RuneCarvingKnife" gfx="5360" />
-				<object type="Server.Items.Artifact_SamaritanRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_SamuraiHelm" gfx="5360" />
-				<object type="Server.Items.Artifact_SerpentsFang" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowBlade" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerArms" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerCap" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_ShadowDancerTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_ShaMontorrossbow" gfx="5360" />
-				<object type="Server.Items.Artifact_ShardThrasher" gfx="5360" />
-				<object type="Server.Items.Artifact_ShieldOfInvulnerability" gfx="5360" />
-				<object type="Server.Items.Artifact_ShimmeringTalisman" gfx="5360" />
-				<object type="Server.Items.Artifact_ShroudOfDeciet" gfx="5360" />
-				<object type="Server.Items.Artifact_SilvanisFeywoodBow" gfx="5360" />
-				<object type="Server.Items.Artifact_SinbadsSword" gfx="5360" />
-				<object type="Server.Items.Artifact_SongWovenMantle" gfx="5360" />
-				<object type="Server.Items.Artifact_SoulSeeker" gfx="5360" />
-				<object type="Server.Items.Artifact_SpellWovenBritches" gfx="5360" />
-				<object type="Server.Items.Artifact_SpiritOfTheTotem" gfx="5360" />
-				<object type="Server.Items.Artifact_SprintersSandals" gfx="5360" />
-				<object type="Server.Items.Artifact_StaffOfPower" gfx="5360" />
-				<object type="Server.Items.Artifact_StaffofSnakes" gfx="5360" />
-				<object type="Server.Items.Artifact_StaffOfTheMagi" gfx="5360" />
-				<object type="Server.Items.Artifact_StitchersMittens" gfx="5360" />
-				<object type="Server.Items.Artifact_Stormbringer" gfx="5360" />
-				<object type="Server.Items.Artifact_StratosManual" gfx="5360" />
-				<object type="Server.Items.Artifact_Subdue" gfx="5360" />
-				<object type="Server.Items.Artifact_SwiftStrike" gfx="5360" />
-				<object type="Server.Items.Artifact_TalonBite" gfx="5360" />
-				<object type="Server.Items.Artifact_TheBeserkersMaul" gfx="5360" />
-				<object type="Server.Items.Artifact_TheDragonSlayer" gfx="5360" />
-				<object type="Server.Items.Artifact_TheDryadBow" gfx="5360" />
-				<object type="Server.Items.Artifact_TheNightReaper" gfx="5360" />
-				<object type="Server.Items.Artifact_TheRobeOfBritanniaAri" gfx="5360" />
-				<object type="Server.Items.Artifact_TheTaskmaster" gfx="5360" />
-				<object type="Server.Items.Artifact_TitansHammer" gfx="5360" />
-				<object type="Server.Items.Artifact_TorchOfTrapFinding" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemArms" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemGloves" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemGorget" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemLeggings" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemOfVoid" gfx="5360" />
-				<object type="Server.Items.Artifact_TotemTunic" gfx="5360" />
-				<object type="Server.Items.Artifact_TownGuardsHalberd" gfx="5360" />
-				<object type="Server.Items.Artifact_TunicOfAegis" gfx="5360" />
-				<object type="Server.Items.Artifact_TunicOfBane" gfx="5360" />
-				<object type="Server.Items.Artifact_TunicOfFire" gfx="5360" />
-				<object type="Server.Items.Artifact_TunicOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_TunicOfTheHarrower" gfx="5360" />
-				<object type="Server.Items.Artifact_VampiresRobe" gfx="5360" />
-				<object type="Server.Items.Artifact_VampiricDaisho" gfx="5360" />
-				<object type="Server.Items.Artifact_VioletCourage" gfx="5360" />
-				<object type="Server.Items.Artifact_VoiceOfTheFallenKing" gfx="5360" />
-				<object type="Server.Items.Artifact_WarriorsClasp" gfx="5360" />
-				<object type="Server.Items.Artifact_WildfireBow" gfx="5360" />
-				<object type="Server.Items.Artifact_Windsong" gfx="5360" />
-				<object type="Server.Items.Artifact_WizardsPants" gfx="5360" />
-				<object type="Server.Items.Artifact_WrathOfTheDryad" gfx="5360" />
-				<object type="Server.Items.Artifact_YashimotosHatsuburi" gfx="5360" />
-				<object type="Server.Items.Artifact_ZyronicClaw" gfx="5360" />
+				<object type="Server.Items.Artifact_AchillesShield" />
+				<object type="Server.Items.Artifact_AchillesSpear" />
+				<object type="Server.Items.Artifact_AcidProofRobe" />
+				<object type="Server.Items.Artifact_Aegis" />
+				<object type="Server.Items.Artifact_AegisOfGrace" />
+				<object type="Server.Items.Artifact_AilricsLongbow" />
+				<object type="Server.Items.Artifact_AlchemistsBauble" />
+				<object type="Server.Items.Artifact_ANecromancerShroud" />
+				<object type="Server.Items.Artifact_AngelicEmbrace" />
+				<object type="Server.Items.Artifact_AngeroftheGods" />
+				<object type="Server.Items.Artifact_Annihilation" />
+				<object type="Server.Items.Artifact_ArcaneArms" />
+				<object type="Server.Items.Artifact_ArcaneCap" />
+				<object type="Server.Items.Artifact_ArcaneGloves" />
+				<object type="Server.Items.Artifact_ArcaneGorget" />
+				<object type="Server.Items.Artifact_ArcaneLeggings" />
+				<object type="Server.Items.Artifact_ArcaneShield" />
+				<object type="Server.Items.Artifact_ArcaneTunic" />
+				<object type="Server.Items.Artifact_ArcanicRobe" />
+				<object type="Server.Items.Artifact_ArcticBeacon" />
+				<object type="Server.Items.Artifact_ArcticDeathDealer" />
+				<object type="Server.Items.Artifact_ArmorOfFortune" />
+				<object type="Server.Items.Artifact_ArmorOfInsight" />
+				<object type="Server.Items.Artifact_ArmorOfNobility" />
+				<object type="Server.Items.Artifact_ArmsOfAegis" />
+				<object type="Server.Items.Artifact_ArmsOfFortune" />
+				<object type="Server.Items.Artifact_ArmsOfInsight" />
+				<object type="Server.Items.Artifact_ArmsOfNobility" />
+				<object type="Server.Items.Artifact_ArmsOfTheFallenKing" />
+				<object type="Server.Items.Artifact_ArmsOfTheHarrower" />
+				<object type="Server.Items.Artifact_ArmsOfToxicity" />
+				<object type="Server.Items.Artifact_AuraOfShadows" />
+				<object type="Server.Items.Artifact_AxeOfTheHeavens" />
+				<object type="Server.Items.Artifact_AxeoftheMinotaur" />
+				<object type="Server.Items.Artifact_BeggarsRobe" />
+				<object type="Server.Items.Artifact_BelmontWhip" />
+				<object type="Server.Items.Artifact_BeltofHercules" />
+				<object type="Server.Items.Artifact_BladeDance" />
+				<object type="Server.Items.Artifact_BladeOfInsanity" />
+				<object type="Server.Items.Artifact_BladeOfTheRighteous" />
+				<object type="Server.Items.Artifact_BlazeOfDeath" />
+				<object type="Server.Items.Artifact_BlightGrippedLongbow" />
+				<object type="Server.Items.Artifact_BloodwoodSpirit" />
+				<object type="Server.Items.Artifact_BoneCrusher" />
+				<object type="Server.Items.Artifact_Bonesmasher" />
+				<object type="Server.Items.Artifact_BookOfKnowledge" />
+				<object type="Server.Items.Artifact_Boomstick" />
+				<object type="Server.Items.Artifact_BootsofHermes" />
+				<object type="Server.Items.Artifact_BootsofHydros" />
+				<object type="Server.Items.Artifact_BootsofLithos" />
+				<object type="Server.Items.Artifact_BootsofPyros" />
+				<object type="Server.Items.Artifact_BootsofStratos" />
+				<object type="Server.Items.Artifact_BowOfTheJukaKing" />
+				<object type="Server.Items.Artifact_BowofthePhoenix" />
+				<object type="Server.Items.Artifact_BraceletOfHealth" />
+				<object type="Server.Items.Artifact_BraceletOfTheElements" />
+				<object type="Server.Items.Artifact_BraceletOfTheVile" />
+				<object type="Server.Items.Artifact_BrambleCoat" />
+				<object type="Server.Items.Artifact_BraveKnightOfTheBritannia" />
+				<object type="Server.Items.Artifact_BreathOfTheDead" />
+				<object type="Server.Items.Artifact_BurglarsBandana" />
+				<object type="Server.Items.Artifact_Calm" />
+				<object type="Server.Items.Artifact_CandleCold" />
+				<object type="Server.Items.Artifact_CandleEnergy" />
+				<object type="Server.Items.Artifact_CandleFire" />
+				<object type="Server.Items.Artifact_CandleNecromancer" />
+				<object type="Server.Items.Artifact_CandlePoison" />
+				<object type="Server.Items.Artifact_CandleWizard" />
+				<object type="Server.Items.Artifact_CapOfFortune" />
+				<object type="Server.Items.Artifact_CapOfTheFallenKing" />
+				<object type="Server.Items.Artifact_CaptainJohnsHat" />
+				<object type="Server.Items.Artifact_CaptainQuacklebushsCutlass" />
+				<object type="Server.Items.Artifact_CavortingClub" />
+				<object type="Server.Items.Artifact_CircletOfTheSorceress" />
+				<object type="Server.Items.Artifact_CoifOfBane" />
+				<object type="Server.Items.Artifact_CoifOfFire" />
+				<object type="Server.Items.Artifact_ColdBlood" />
+				<object type="Server.Items.Artifact_ColdForgedBlade" />
+				<object type="Server.Items.Artifact_ConansHelm" />
+				<object type="Server.Items.Artifact_ConansLoinCloth" />
+				<object type="Server.Items.Artifact_ConansSword" />
+				<object type="Server.Items.Artifact_CrimsonCincture" />
+				<object type="Server.Items.Artifact_CrownOfTalKeesh" />
+				<object type="Server.Items.Artifact_DaggerOfVenom" />
+				<object type="Server.Items.Artifact_DarkGuardiansChest" />
+				<object type="Server.Items.Artifact_DarkLordsPitchfork" />
+				<object type="Server.Items.Artifact_DarkNeck" />
+				<object type="Server.Items.Artifact_DeathsMask" />
+				<object type="Server.Items.Artifact_DetectiveBoots" />
+				<object type="Server.Items.Artifact_DivineArms" />
+				<object type="Server.Items.Artifact_DivineCountenance" />
+				<object type="Server.Items.Artifact_DivineGloves" />
+				<object type="Server.Items.Artifact_DivineGorget" />
+				<object type="Server.Items.Artifact_DivineLeggings" />
+				<object type="Server.Items.Artifact_DivineTunic" />
+				<object type="Server.Items.Artifact_DjinnisRing" />
+				<object type="Server.Items.Artifact_DreadPirateHat" />
+				<object type="Server.Items.Artifact_DupresCollar" />
+				<object type="Server.Items.Artifact_DupresShield" />
+				<object type="Server.Items.Artifact_EarringsOfHealth" />
+				<object type="Server.Items.Artifact_EarringsOfTheElements" />
+				<object type="Server.Items.Artifact_EarringsOfTheMagician" />
+				<object type="Server.Items.Artifact_EarringsOfTheVile" />
+				<object type="Server.Items.Artifact_EmbroideredOakLeafCloak" />
+				<object type="Server.Items.Artifact_EnchantedTitanLegBone" />
+				<object type="Server.Items.Artifact_EssenceOfBattle" />
+				<object type="Server.Items.Artifact_EternalFlame" />
+				<object type="Server.Items.Artifact_EvilMageGloves" />
+				<object type="Server.Items.Artifact_Excalibur" />
+				<object type="Server.Items.Artifact_FalseGodsScepter" />
+				<object type="Server.Items.Artifact_FangOfRactus" />
+				<object type="Server.Items.Artifact_FesteringWound" />
+				<object type="Server.Items.Artifact_FeyLeggings" />
+				<object type="Server.Items.Artifact_FleshRipper" />
+				<object type="Server.Items.Artifact_Fortifiedarms" />
+				<object type="Server.Items.Artifact_FortunateBlades" />
+				<object type="Server.Items.Artifact_Frostbringer" />
+				<object type="Server.Items.Artifact_FurCapeOfTheSorceress" />
+				<object type="Server.Items.Artifact_Fury" />
+				<object type="Server.Items.Artifact_GandalfsHat" />
+				<object type="Server.Items.Artifact_GandalfsRobe" />
+				<object type="Server.Items.Artifact_GandalfsStaff" />
+				<object type="Server.Items.Artifact_GauntletsOfNobility" />
+				<object type="Server.Items.Artifact_GeishasObi" />
+				<object type="Server.Items.Artifact_GiantBlackjack" />
+				<object type="Server.Items.Artifact_GladiatorsCollar" />
+				<object type="Server.Items.Artifact_GlassSword" />
+				<object type="Server.Items.Artifact_GlovesOfAegis" />
+				<object type="Server.Items.Artifact_GlovesOfCorruption" />
+				<object type="Server.Items.Artifact_GlovesOfDexterity" />
+				<object type="Server.Items.Artifact_GlovesOfFortune" />
+				<object type="Server.Items.Artifact_GlovesOfInsight" />
+				<object type="Server.Items.Artifact_GlovesOfRegeneration" />
+				<object type="Server.Items.Artifact_GlovesOfTheFallenKing" />
+				<object type="Server.Items.Artifact_GlovesOfTheHarrower" />
+				<object type="Server.Items.Artifact_GlovesOfThePugilist" />
+				<object type="Server.Items.Artifact_GorgetOfAegis" />
+				<object type="Server.Items.Artifact_GorgetOfFortune" />
+				<object type="Server.Items.Artifact_GorgetOfInsight" />
+				<object type="Server.Items.Artifact_GrayMouserCloak" />
+				<object type="Server.Items.Artifact_GrimReapersLantern" />
+				<object type="Server.Items.Artifact_GrimReapersMask" />
+				<object type="Server.Items.Artifact_GrimReapersRobe" />
+				<object type="Server.Items.Artifact_GrimReapersScythe" />
+				<object type="Server.Items.Artifact_GuantletsOfAnger" />
+				<object type="Server.Items.Artifact_GwennosHarp" />
+				<object type="Server.Items.Artifact_HammerofThor" />
+				<object type="Server.Items.Artifact_HatOfTheMagi" />
+				<object type="Server.Items.Artifact_HeartOfTheLion" />
+				<object type="Server.Items.Artifact_HellForgedArms" />
+				<object type="Server.Items.Artifact_HelmOfAegis" />
+				<object type="Server.Items.Artifact_HelmOfBrilliance" />
+				<object type="Server.Items.Artifact_HelmOfInsight" />
+				<object type="Server.Items.Artifact_HelmOfSwiftness" />
+				<object type="Server.Items.Artifact_HolyKnightsArmPlates" />
+				<object type="Server.Items.Artifact_HolyKnightsBreastplate" />
+				<object type="Server.Items.Artifact_HolyKnightsGloves" />
+				<object type="Server.Items.Artifact_HolyKnightsGorget" />
+				<object type="Server.Items.Artifact_HolyKnightsLegging" />
+				<object type="Server.Items.Artifact_HolyKnightsPlateHelm" />
+				<object type="Server.Items.Artifact_HolySword" />
+				<object type="Server.Items.Artifact_HoodedShroudOfShadows" />
+				<object type="Server.Items.Artifact_HornOfKingTriton" />
+				<object type="Server.Items.Artifact_HuntersArms" />
+				<object type="Server.Items.Artifact_HuntersGloves" />
+				<object type="Server.Items.Artifact_HuntersGorget" />
+				<object type="Server.Items.Artifact_HuntersHeaddress" />
+				<object type="Server.Items.Artifact_HuntersLeggings" />
+				<object type="Server.Items.Artifact_HuntersTunic" />
+				<object type="Server.Items.Artifact_HydrosLexicon" />
+				<object type="Server.Items.Artifact_Indecency" />
+				<object type="Server.Items.Artifact_InquisitorsArms" />
+				<object type="Server.Items.Artifact_InquisitorsGorget" />
+				<object type="Server.Items.Artifact_InquisitorsHelm" />
+				<object type="Server.Items.Artifact_InquisitorsLeggings" />
+				<object type="Server.Items.Artifact_InquisitorsResolution" />
+				<object type="Server.Items.Artifact_InquisitorsTunic" />
+				<object type="Server.Items.Artifact_IolosLute" />
+				<object type="Server.Items.Artifact_IronwoodCrown" />
+				<object type="Server.Items.Artifact_JackalsArms" />
+				<object type="Server.Items.Artifact_JackalsCollar" />
+				<object type="Server.Items.Artifact_JackalsGloves" />
+				<object type="Server.Items.Artifact_JackalsHelm" />
+				<object type="Server.Items.Artifact_JackalsLeggings" />
+				<object type="Server.Items.Artifact_JackalsTunic" />
+				<object type="Server.Items.Artifact_JadeScimitar" />
+				<object type="Server.Items.Artifact_JesterHatofChuckles" />
+				<object type="Server.Items.Artifact_JinBaoriOfGoodFortune" />
+				<object type="Server.Items.Artifact_KamiNarisIndestructableDoubleAxe" />
+				<object type="Server.Items.Artifact_KodiakBearMask" />
+				<object type="Server.Items.Artifact_LegacyOfTheDreadLord" />
+				<object type="Server.Items.Artifact_LeggingsOfAegis" />
+				<object type="Server.Items.Artifact_LeggingsOfBane" />
+				<object type="Server.Items.Artifact_LeggingsOfDeceit" />
+				<object type="Server.Items.Artifact_LeggingsOfEmbers" />
+				<object type="Server.Items.Artifact_LeggingsOfEnlightenment" />
+				<object type="Server.Items.Artifact_LeggingsOfFire" />
+				<object type="Server.Items.Artifact_LegsOfFortune" />
+				<object type="Server.Items.Artifact_LegsOfInsight" />
+				<object type="Server.Items.Artifact_LegsOfNobility" />
+				<object type="Server.Items.Artifact_LegsOfTheFallenKing" />
+				<object type="Server.Items.Artifact_LegsOfTheHarrower" />
+				<object type="Server.Items.Artifact_LieutenantOfTheBritannianRoyalGuard" />
+				<object type="Server.Items.Artifact_LithosTome" />
+				<object type="Server.Items.Artifact_LongShot" />
+				<object type="Server.Items.Artifact_LuckyEarrings" />
+				<object type="Server.Items.Artifact_LuckyNecklace" />
+				<object type="Server.Items.Artifact_LuminousRuneBlade" />
+				<object type="Server.Items.Artifact_LunaLance" />
+				<object type="Server.Items.Artifact_MadmansHatchet" />
+				<object type="Server.Items.Artifact_MagesBand" />
+				<object type="Server.Items.Artifact_MagiciansIllusion" />
+				<object type="Server.Items.Artifact_MagiciansMempo" />
+				<object type="Server.Items.Artifact_MantleofHydros" />
+				<object type="Server.Items.Artifact_MantleofLithos" />
+				<object type="Server.Items.Artifact_MantleofPyros" />
+				<object type="Server.Items.Artifact_MantleofStratos" />
+				<object type="Server.Items.Artifact_MarbleShield" />
+				<object type="Server.Items.Artifact_MauloftheBeast" />
+				<object type="Server.Items.Artifact_MaulOfTheTitans" />
+				<object type="Server.Items.Artifact_MelisandesCorrodedHatchet" />
+				<object type="Server.Items.Artifact_MidnightBracers" />
+				<object type="Server.Items.Artifact_MidnightGloves" />
+				<object type="Server.Items.Artifact_MidnightHelm" />
+				<object type="Server.Items.Artifact_MidnightLegs" />
+				<object type="Server.Items.Artifact_MidnightTunic" />
+				<object type="Server.Items.Artifact_MinersPickaxe" />
+				<object type="Server.Items.Artifact_NightsKiss" />
+				<object type="Server.Items.Artifact_NordicVikingSword" />
+				<object type="Server.Items.Artifact_NoxBow" />
+				<object type="Server.Items.Artifact_NoxNightlight" />
+				<object type="Server.Items.Artifact_NoxRangersHeavyCrossbow" />
+				<object type="Server.Items.Artifact_OblivionsNeedle" />
+				<object type="Server.Items.Artifact_OrcChieftainHelm" />
+				<object type="Server.Items.Artifact_OrcishVisage" />
+				<object type="Server.Items.Artifact_OrnamentOfTheMagician" />
+				<object type="Server.Items.Artifact_OrnateCrownOfTheHarrower" />
+				<object type="Server.Items.Artifact_OssianGrimoire" />
+				<object type="Server.Items.Artifact_OverseerSunderedBlade" />
+				<object type="Server.Items.Artifact_Pacify" />
+				<object type="Server.Items.Artifact_PadsOfTheCuSidhe" />
+				<object type="Server.Items.Artifact_PendantOfTheMagi" />
+				<object type="Server.Items.Artifact_Pestilence" />
+				<object type="Server.Items.Artifact_PhantomStaff" />
+				<object type="Server.Items.Artifact_PixieSwatter" />
+				<object type="Server.Items.Artifact_PolarBearBoots" />
+				<object type="Server.Items.Artifact_PolarBearCape" />
+				<object type="Server.Items.Artifact_PolarBearMask" />
+				<object type="Server.Items.Artifact_PowerSurge" />
+				<object type="Server.Items.Artifact_PyrosGrimoire" />
+				<object type="Server.Items.Artifact_Quell" />
+				<object type="Server.Items.Artifact_QuiverOfBlight" />
+				<object type="Server.Items.Artifact_QuiverOfElements" />
+				<object type="Server.Items.Artifact_QuiverOfFire" />
+				<object type="Server.Items.Artifact_QuiverOfIce" />
+				<object type="Server.Items.Artifact_QuiverOfInfinity" />
+				<object type="Server.Items.Artifact_QuiverOfLightning" />
+				<object type="Server.Items.Artifact_QuiverOfRage" />
+				<object type="Server.Items.Artifact_RaedsGlory" />
+				<object type="Server.Items.Artifact_RamusNecromanticScalpel" />
+				<object type="Server.Items.Artifact_ResilientBracer" />
+				<object type="Server.Items.Artifact_Retort" />
+				<object type="Server.Items.Artifact_RighteousAnger" />
+				<object type="Server.Items.Artifact_RingOfHealth" />
+				<object type="Server.Items.Artifact_RingOfProtection" />
+				<object type="Server.Items.Artifact_RingOfTheElements" />
+				<object type="Server.Items.Artifact_RingOfTheMagician" />
+				<object type="Server.Items.Artifact_RingOfTheVile" />
+				<object type="Server.Items.Artifact_RobeofHydros" />
+				<object type="Server.Items.Artifact_RobeofLithos" />
+				<object type="Server.Items.Artifact_RobeofPyros" />
+				<object type="Server.Items.Artifact_RobeofStratos" />
+				<object type="Server.Items.Artifact_RobeOfTeleportation" />
+				<object type="Server.Items.Artifact_RobeOfTheEclipse" />
+				<object type="Server.Items.Artifact_RobeOfTheEquinox" />
+				<object type="Server.Items.Artifact_RobeOfTreason" />
+				<object type="Server.Items.Artifact_RobinHoodsBow" />
+				<object type="Server.Items.Artifact_RobinHoodsFeatheredHat" />
+				<object type="Server.Items.Artifact_RodOfResurrection" />
+				<object type="Server.Items.Artifact_RoyalArchersBow" />
+				<object type="Server.Items.Artifact_RoyalGuardsChestplate" />
+				<object type="Server.Items.Artifact_RoyalGuardsGorget" />
+				<object type="Server.Items.Artifact_RoyalGuardSurvivalKnife" />
+				<object type="Server.Items.Artifact_RuneCarvingKnife" />
+				<object type="Server.Items.Artifact_SamaritanRobe" />
+				<object type="Server.Items.Artifact_SamuraiHelm" />
+				<object type="Server.Items.Artifact_SerpentsFang" />
+				<object type="Server.Items.Artifact_ShadowBlade" />
+				<object type="Server.Items.Artifact_ShadowDancerArms" />
+				<object type="Server.Items.Artifact_ShadowDancerCap" />
+				<object type="Server.Items.Artifact_ShadowDancerGloves" />
+				<object type="Server.Items.Artifact_ShadowDancerGorget" />
+				<object type="Server.Items.Artifact_ShadowDancerLeggings" />
+				<object type="Server.Items.Artifact_ShadowDancerTunic" />
+				<object type="Server.Items.Artifact_ShaMontorrossbow" />
+				<object type="Server.Items.Artifact_ShardThrasher" />
+				<object type="Server.Items.Artifact_ShieldOfInvulnerability" />
+				<object type="Server.Items.Artifact_ShimmeringTalisman" />
+				<object type="Server.Items.Artifact_ShroudOfDeciet" />
+				<object type="Server.Items.Artifact_SilvanisFeywoodBow" />
+				<object type="Server.Items.Artifact_SinbadsSword" />
+				<object type="Server.Items.Artifact_SongWovenMantle" />
+				<object type="Server.Items.Artifact_SoulSeeker" />
+				<object type="Server.Items.Artifact_SpellWovenBritches" />
+				<object type="Server.Items.Artifact_SpiritOfTheTotem" />
+				<object type="Server.Items.Artifact_SprintersSandals" />
+				<object type="Server.Items.Artifact_StaffOfPower" />
+				<object type="Server.Items.Artifact_StaffofSnakes" />
+				<object type="Server.Items.Artifact_StaffOfTheMagi" />
+				<object type="Server.Items.Artifact_StitchersMittens" />
+				<object type="Server.Items.Artifact_Stormbringer" />
+				<object type="Server.Items.Artifact_StratosManual" />
+				<object type="Server.Items.Artifact_Subdue" />
+				<object type="Server.Items.Artifact_SwiftStrike" />
+				<object type="Server.Items.Artifact_TalonBite" />
+				<object type="Server.Items.Artifact_TheBeserkersMaul" />
+				<object type="Server.Items.Artifact_TheDragonSlayer" />
+				<object type="Server.Items.Artifact_TheDryadBow" />
+				<object type="Server.Items.Artifact_TheNightReaper" />
+				<object type="Server.Items.Artifact_TheRobeOfBritanniaAri" />
+				<object type="Server.Items.Artifact_TheTaskmaster" />
+				<object type="Server.Items.Artifact_TitansHammer" />
+				<object type="Server.Items.Artifact_TorchOfTrapFinding" />
+				<object type="Server.Items.Artifact_TotemArms" />
+				<object type="Server.Items.Artifact_TotemGloves" />
+				<object type="Server.Items.Artifact_TotemGorget" />
+				<object type="Server.Items.Artifact_TotemLeggings" />
+				<object type="Server.Items.Artifact_TotemOfVoid" />
+				<object type="Server.Items.Artifact_TotemTunic" />
+				<object type="Server.Items.Artifact_TownGuardsHalberd" />
+				<object type="Server.Items.Artifact_TunicOfAegis" />
+				<object type="Server.Items.Artifact_TunicOfBane" />
+				<object type="Server.Items.Artifact_TunicOfFire" />
+				<object type="Server.Items.Artifact_TunicOfTheFallenKing" />
+				<object type="Server.Items.Artifact_TunicOfTheHarrower" />
+				<object type="Server.Items.Artifact_VampiresRobe" />
+				<object type="Server.Items.Artifact_VampiricDaisho" />
+				<object type="Server.Items.Artifact_VioletCourage" />
+				<object type="Server.Items.Artifact_VoiceOfTheFallenKing" />
+				<object type="Server.Items.Artifact_WarriorsClasp" />
+				<object type="Server.Items.Artifact_WildfireBow" />
+				<object type="Server.Items.Artifact_Windsong" />
+				<object type="Server.Items.Artifact_WizardsPants" />
+				<object type="Server.Items.Artifact_WrathOfTheDryad" />
+				<object type="Server.Items.Artifact_YashimotosHatsuburi" />
+				<object type="Server.Items.Artifact_ZyronicClaw" />
 			</category>
 			<category title="Clothing">
 				<category title="Cloaks">
@@ -1645,94 +1649,61 @@
 				<object type="Server.Items.WeaponAbilityBook" gfx="4081"  />
 				<object type="Server.Items.WorkShoppes" gfx="4081"  />
 			</category>
-			<category title="Uncategorized">
-				<object type="Server.Items.ArcaneGem" gfx="7847" />
+			<category title="Cools">
 				<object type="Server.Items.BagOfSending" gfx="3702" hue="2213" />
 				<object type="Server.Items.BallOfSummoning" gfx="3630" />
-				<object type="Server.Items.BallotBox" gfx="2472" />
-				<object type="Server.Items.BambooScreen" gfx="9424" />
-				<object type="Server.Items.Bandage" gfx="3617" />
+
+			</category>
+			<category title="Uncategorized">
+				<object type="Server.Engines.Plants.Seed" gfx="3535" hue="2213" />
+				<object type="Server.Items.ArcaneGem" gfx="7847" />
+				
 				<object type="Server.Items.BarkeepContract" gfx="5360" />
 				<object type="Server.Items.BarkFragment" gfx="12687" />
-				<object type="Server.Items.Bedroll" gfx="2647" />
 				<object type="Server.Items.Beeswax" gfx="5154" />
-				<object type="Server.Items.BigElvenChair" gfx="11755" />
-				<object type="Server.Items.BloodyWaterArtifact" gfx="3619" />
-				<object type="Server.Items.BlueSnowflake" gfx="9006" />
 				<object type="Server.Items.Bola" gfx="9900" />
 				<object type="Server.Items.BolaBall" gfx="3699" hue="2220" />
 				<object type="Server.Items.BonePile" gfx="6926" />
 				<object type="Server.Items.BooksFaceDownArtifact" gfx="7713" />
 				<object type="Server.Items.BooksNorthArtifact" gfx="7716" />
 				<object type="Server.Items.BooksWestArtifact" gfx="7717" />
-				<object type="Server.Items.Bottle" gfx="3854" />
 				<object type="Server.Items.BottleArtifact" gfx="3624" />
 				<object type="Server.Items.BowlFlour" gfx="2590" />
 				<object type="Server.Items.BroadcastCrystal" gfx="7888" />
 				<object type="Server.Items.BulletinBoard" gfx="7774" />
 				<object type="Server.Items.ChiselsNorth" gfx="4134" />
 				<object type="Server.Items.ChiselsWest" gfx="4135" />
-				<object type="Server.Items.ClockworkAssembly" gfx="7848" hue="1102" />
-				<object type="Server.Items.CocoonArtifact" gfx="4314" />
 				<object type="Server.Items.CommodityDeed" gfx="5360" hue="71" />
 				<object type="Server.Items.ContractOfEmployment" gfx="5360" />
 				<object type="Server.Items.DamagedBooksArtifact" gfx="3094" />
-				<object type="Server.Items.DirtyFrypan" gfx="2526" />
-				<object type="Server.Items.DirtyKettle" gfx="2524" />
-				<object type="Server.Items.DirtyPan" gfx="2536" />
-				<object type="Server.Items.DirtyPot" gfx="2534" />
-				<object type="Server.Items.DirtyRoundPot" gfx="2527" />
-				<object type="Server.Items.DirtySmallPot" gfx="2525" />
-				<object type="Server.Items.DirtySmallRoundPot" gfx="2535" />
-				<object type="Server.Items.DisguiseKit" gfx="3589" />
 				<object type="Server.Items.Dough" gfx="4157" />
 				<object type="Server.Items.Dressform" gfx="3782" />
-				<object type="Server.Items.DriedHerbs" gfx="3138" />
-				<object type="Server.Items.DriedOnions" gfx="3136" />
-				<object type="Server.Items.EggBomb" gfx="10249" />
-				<object type="Server.Items.EggCaseArtifact" gfx="4313" />
 				<object type="Server.Items.Eggshells" gfx="2484" />
-				<object type="Server.Items.ElegantLowTable" gfx="10265" />
-				<object type="Server.Items.ElvenReadingChair" gfx="11765" />
 				<object type="Server.Items.EmptyBentoBox" gfx="10292" />
 				<object type="Server.Items.EmptyPewterBowl" gfx="5629" />
 				<object type="Server.Items.EmptyPewterTub" gfx="5635" />
 				<object type="Server.Items.EmptyWoodenBowl" gfx="5624" />
 				<object type="Server.Items.EmptyWoodenTub" gfx="5637" />
 				<object type="Server.Items.FabledFishingNet" gfx="3530" hue="1153" />
-				<object type="Server.Items.FancyWindChimes" gfx="10291" />
 				<object type="Server.Items.FertileDirt" gfx="3969" />
 				<object type="Server.Items.FireHorn" gfx="4039" hue="1126" />
 				<object type="Server.Items.FishingPole" gfx="3520" />
 				<object type="Server.Items.ForgedMetal" gfx="4024" />
-				<object type="Server.Items.Fork" gfx="2548" />
-				<object type="Server.Items.ForkLeft" gfx="2548" />
-				<object type="Server.Items.ForkRight" gfx="2549" />
 				<object type="Server.Items.Fukiya" gfx="10154" />
 				<object type="Server.Items.FukiyaDarts" gfx="10246" />
 				<object type="Server.Items.GhostShipAnchor" gfx="5367" hue="1150" />
 				<object type="Server.Items.GlassblowingBook" gfx="4084" />
-				<object type="Server.Items.Globe" gfx="4167" />
-				<object type="Server.Items.Gold" gfx="3821" />
 				<object type="Server.Items.GoldBricks" gfx="7147" />
-				<object type="Server.Items.GreenDriedFlowers" gfx="3134" />
 				<object type="Server.Items.GreenTeaBasket" gfx="10315" />
 				<object type="Server.Items.GreenThorns" gfx="3906" hue="66" />
-				<object type="Server.Items.GruesomeStandardArtifact" gfx="1064" />
 				<object type="Server.Items.GuildDeed" gfx="5360" />
 				<object type="Server.Items.GuildTeleporter" gfx="6249" />
-				<object type="Server.Items.Head" gfx="7584" />
 				<object type="Server.Items.HorseShoes" gfx="4022" />
 				<object type="Server.Items.JarHoney" gfx="2540" />
 				<object type="Server.Items.Key" gfx="4112" />
 				<object type="Server.Items.KeyRing" gfx="4113" />
 				<object type="Server.Items.Kindling" gfx="3553" />
 				<object type="Server.Items.LeatherTunicArtifact" gfx="5066" />
-				<object type="Server.Items.LeftArm" gfx="7585" />
-				<object type="Server.Items.LeftLeg" gfx="7587" />
-				<object type="Server.Items.Lockpick" gfx="5372" />
-				<object type="Server.Items.MasonryBook" gfx="4030" />
-				<object type="Server.Items.MonsterStatuette" gfx="8410" />
 				<object type="Server.Items.OilCloth" gfx="5981" hue="2001" />
 				<object type="Server.Items.OrangePetals" gfx="4129" hue="43" />
 				<object type="Server.Items.OrigamiButterfly" gfx="10296" />
@@ -1742,49 +1713,27 @@
 				<object type="Server.Items.OrigamiShape" gfx="10299" />
 				<object type="Server.Items.OrigamiSongbird" gfx="10300" />
 				<object type="Server.Items.OrigamiSwan" gfx="10297" />
-				<object type="Server.Items.OrnateElvenChair" gfx="11747" />
 				<object type="Server.Items.PenAndInk" gfx="4031" />
-				<object type="Server.Items.PhillipsWoodenSteed" gfx="16382" />
-				<object type="Server.Items.PlainLowTable" gfx="10266" />
-				<object type="Server.Engines.Plants.PlantBowl" gfx="5629" />
-				<object type="Server.Engines.Plants.PlantItem" gfx="5634" />
 				<object type="Server.Items.Plate" gfx="2519" />
 				<object type="Server.Items.PlayerBBEast" gfx="8978" />
 				<object type="Server.Items.PlayerBBSouth" gfx="8977" />
 				<object type="Server.Items.PotionKeg" gfx="6464" />
-				<object type="Server.Items.PowderOfTranslocation" gfx="9912" />
 				<object type="Server.Items.PowerCrystal" gfx="7964" />
 				<object type="Server.Items.RecallRune" gfx="7956" />
 				<object type="Server.Items.ReceiverCrystal" gfx="7888" />
 				<object type="Server.Items.RedLeaves" gfx="7813" hue="33" />
-				<object type="Server.Items.RedPoinsettia" gfx="9008" />
 				<object type="Server.Items.RepairDeed" gfx="5360" hue="444" />
 				<object type="Server.Items.RewardCake" gfx="2537" hue="205" />
 				<object type="Server.Items.RibCage" gfx="6935" />
-				<object type="Server.Items.RightArm" gfx="7586" />
-				<object type="Server.Items.RightLeg" gfx="7588" />
-				<object type="Server.Items.RockArtifact" gfx="4963" />
 				<object type="Server.Items.RuinedPaintingArtifact" gfx="3116" />
-				<object type="Server.Items.Runebook" gfx="8901" hue="1121" />
 				<object type="Server.Items.SackFlour" gfx="4153" />
 				<object type="Server.Items.SaddleArtifact" gfx="3896" />
 				<object type="Server.Items.SandMiningBook" gfx="4084" />
-				<object type="Server.Items.Scales" gfx="6226" />
-				<object type="Server.Engines.Plants.Seed" gfx="3535" hue="2213" />
-				<object type="Server.Items.Sextant" gfx="4184" />
 				<object type="Server.Items.SheafOfHay" gfx="3894" />
 				<object type="Server.Items.ShipModelOfTheHMSCape" gfx="5363" hue="891" />
-				<object type="Server.Items.ShojiScreen" gfx="9419" />
 				<object type="Server.Items.SHTeleComponent" gfx="6005" hue="1" />
-				<object type="Server.Items.SkinnedDeerArtifact" gfx="7825" />
-				<object type="Server.Items.SkinnedGoatArtifact" gfx="7816" />
 				<object type="Server.Items.SmallTowerSculpture" gfx="9242" />
 				<object type="Server.Items.SmallUrn" gfx="9244" />
-				<object type="Server.Items.SmokeBomb" gfx="10248" />
-				<object type="Server.Items.Snowman" gfx="9001" hue="105" />
-				<object type="Server.Items.SoulStone" gfx="10899" />
-				<object type="Server.Items.SoulstoneFragment" gfx="10914" />
-				<object type="Server.Items.SoulstoneFragmentToken" gfx="10922" />
 				<object type="Server.Items.SpecialFishingNet" gfx="3530" hue="2208" />
 				<object type="Server.Items.SpecialHairDye" gfx="3622" />
 				<object type="Server.Items.Spyglass" gfx="5365" />
@@ -1795,19 +1744,12 @@
 				<object type="Server.Items.SweetDough" gfx="4157" hue="150" />
 				<object type="Server.Items.TapestryOfSosaria" gfx="9038" />
 				<object type="Server.Items.TarotCardsArtifact" gfx="4773" />
-				<object type="Server.Items.TaxidermyKit" gfx="7866" />
 				<object type="Server.Items.ThrowingDagger" gfx="3922" />
-				<object type="Server.Items.Torso" gfx="7583" />
 				<object type="Server.Items.VendorRentalContract" gfx="5360" hue="1650" />
 				<object type="Server.Items.Vines" gfx="3307" />
 				<object type="Server.Items.Wasabi" gfx="9448" />
 				<object type="Server.Items.WheatSheaf" gfx="7869" />
-				<object type="Server.Items.WhiteDriedFlowers" gfx="3132" />
-				<object type="Server.Items.WhitePoinsettia" gfx="9009" />
-				<object type="Server.Items.WhiteSnowflake" gfx="9007" />
-				<object type="Server.Items.WindChimes" gfx="10290" />
 				<object type="Server.Items.WoodenBowl" gfx="5624" />
-				<object type="Server.Items.WreathAddon" gfx="9004" hue="939" />
 				<object type="Server.Items.WreathDeed" gfx="5360" hue="491" />
 			</category>
 		</category>

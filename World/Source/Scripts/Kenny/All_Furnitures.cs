@@ -66,6 +66,11 @@ namespace Server.Items
                 DropItem(new ColoredAnvil());
                 DropItem(new RareAnvil());
                 DropItem(new DwarvenForge());
+                DropItem(new BigElvenChair());
+                DropItem(new ElvenReadingChair());
+                DropItem(new ElegantLowTable());
+                DropItem(new OrnateElvenChair());
+                DropItem(new PlainLowTable());
                 m_Opened = true;
             }
 

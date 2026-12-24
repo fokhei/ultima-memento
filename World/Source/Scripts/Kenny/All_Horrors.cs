@@ -57,6 +57,24 @@ namespace Server.Items
                 DropItem(new WallBlood());
                 DropItem(new WindSpirit());
 
+                DropItem(new GruesomeStandardArtifact());
+                DropItem(new CocoonArtifact());
+                DropItem(new DirtyFrypan());
+                DropItem(new DirtyKettle());
+                DropItem(new DirtyPan());
+                DropItem(new DirtySmallRoundPot());
+                DropItem(new DirtyPot());
+                DropItem(new DirtySmallPot());
+                DropItem(new EggCaseArtifact());
+                DropItem(new Head());
+                DropItem(new LeftArm());
+                DropItem(new LeftLeg());
+
+                DropItem(new RightArm());
+                DropItem(new RightLeg());
+                DropItem(new SkinnedDeerArtifact());
+                DropItem(new SkinnedGoatArtifact());
+                DropItem(new Torso());
 
                 m_Opened = true;
             }

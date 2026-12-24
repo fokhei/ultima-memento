@@ -1,5 +1,6 @@
 ﻿using System;
 using Server;
+using Server.Engines.Plants;
 using Server.Items;
 
 namespace Server.Items
@@ -72,6 +73,15 @@ namespace Server.Items
                 DropItem(new WhitePoinsettia());
                 DropItem(new WhitePoinsettia());
                 DropItem(new WreathAddon());
+
+                DropItem(new RockArtifact());
+                DropItem(new WhiteDriedFlowers());
+                DropItem(new DriedHerbs());
+                DropItem(new DriedOnions());
+                DropItem(new GreenDriedFlowers());
+                DropItem(new PlantBowl());
+                DropItem(new PlantItem());
+                DropItem(new Seed());
 
                 m_Opened = true;
             }

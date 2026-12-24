@@ -62,7 +62,6 @@ namespace Server.Items
                 DropItem(new DeadBodyEWDeed());
                 DropItem(new DeadBodyNSDeed());
                 DropItem(new DisturbingPortraitDeed());
-                DropItem(new DisturbingPortraitDeed());
                 DropItem(new ECrystalAltarDeed());
                 DropItem(new ECrystalBeggarStatueDeed());
                 DropItem(new ECrystalBrazierDeed());
