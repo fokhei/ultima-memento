@@ -7,75 +7,122 @@ using Server.Mobiles;
 
 namespace Server.Items
 {
+	public enum HalloweenCostumeType
+	{
+		Ghost = 0,
+		Mummy = 1,
+		Zombie = 2,
+		Vampire = 3,
+		Skeleton = 4,
+		Devil = 5,
+		Lizardman = 6,
+		Orc = 7,
+		Goblin = 8,
+		Harpy = 9,
+		Gargoyle = 10,
+		Headless = 11,
+		Lich = 12,
+		Toad = 13,
+		Elemental = 14,
+		Centaur = 15,
+		Succubus = 16,
+		Werewolf = 17,
+		Ape = 18,
+		Nightmare = 19,
+		Treant = 20,
+		Minotaur = 21,
+		Frankenstein = 22,
+		SwampThing = 23,
+		BlackKnight = 24,
+		Dragon = 25
+	}
+
 	public class HalloweenCostume : Robe
 	{
-		[Constructable]
-		public HalloweenCostume()
+		private void InitBaseProperties()
 		{
 			LootType = LootType.Blessed;
 			ItemID = 9902;
 			Weight = 100;
-
-			if ( 2 > Utility.Random( 100 ) ) { Name="Dragon Costume"; Hue = 38; }
-			else {
-			switch ( Utility.RandomMinMax( 0, 24 ) )
-			{
-				case 0: Name="Ghost Costume"; Hue = 1150; break;
-				case 1: Name="Mummy Costume"; Hue = 646; break;
-				case 2: Name="Zombie Costume"; Hue = 357; break;
-				case 3: Name="Vampire Costume"; Hue = 1316; break;
-				case 4: Name="Skeleton Costume"; Hue = 761; break;
-				case 5: Name="Devil Costume"; Hue = 1194; break;
-				case 6: Name="Lizardman Costume"; Hue = 765; break;
-				case 7: Name="Orc Costume"; Hue = 645; break;
-				case 8: Name="Goblin Costume"; Hue = 61; break;
-				case 9: Name="Harpy Costume"; Hue = 443; break;
-				case 10: Name="Gargoyle Costume"; Hue = 440; break;
-				case 11: Name="Headless Costume"; Hue = 546; break;
-				case 12: Name="Lich Costume"; Hue = 919; break;
-				case 13: Name="Toad Costume"; Hue = 268; break;
-				case 14: Name="Elemental Costume"; Hue = 1159; break;
-				case 15: Name="Centaur Costume"; Hue = 505; break;
-				case 16: Name="Succubus Costume"; Hue = 617; break;
-				case 17: Name="Werewolf Costume"; Hue = 2312; break;
-				case 18: Name="Ape Costume"; Hue = 903; break;
-				case 19: Name="Nightmare Costume"; Hue = 0x386; break;
-				case 20: Name="Treant Costume"; Hue = 345; break;
-				case 21: Name="Minotaur Costume"; Hue = 537; break;
-				case 22: Name="Frankenstein Costume"; Hue = 446; break;
-				case 23: Name="Swamp Thing Costume"; Hue = 752; break;
-				case 24: Name="Black Knight Costume"; Hue = 1; break;
-			}}
 		}
-		
-		public override void OnRemoved( object parent )
-		{      	
+
+		private void ApplyCostumeType(HalloweenCostumeType type)
+		{
+			switch (type)
+			{
+				case HalloweenCostumeType.Ghost:        Name = "Ghost Costume"; Hue = 1150; break;
+				case HalloweenCostumeType.Mummy:        Name = "Mummy Costume"; Hue = 646; break;
+				case HalloweenCostumeType.Zombie:       Name = "Zombie Costume"; Hue = 357; break;
+				case HalloweenCostumeType.Vampire:      Name = "Vampire Costume"; Hue = 1316; break;
+				case HalloweenCostumeType.Skeleton:     Name = "Skeleton Costume"; Hue = 761; break;
+				case HalloweenCostumeType.Devil:        Name = "Devil Costume"; Hue = 1194; break;
+				case HalloweenCostumeType.Lizardman:    Name = "Lizardman Costume"; Hue = 765; break;
+				case HalloweenCostumeType.Orc:          Name = "Orc Costume"; Hue = 645; break;
+				case HalloweenCostumeType.Goblin:       Name = "Goblin Costume"; Hue = 61; break;
+				case HalloweenCostumeType.Harpy:        Name = "Harpy Costume"; Hue = 443; break;
+				case HalloweenCostumeType.Gargoyle:     Name = "Gargoyle Costume"; Hue = 440; break;
+				case HalloweenCostumeType.Headless:     Name = "Headless Costume"; Hue = 546; break;
+				case HalloweenCostumeType.Lich:         Name = "Lich Costume"; Hue = 919; break;
+				case HalloweenCostumeType.Toad:         Name = "Toad Costume"; Hue = 268; break;
+				case HalloweenCostumeType.Elemental:    Name = "Elemental Costume"; Hue = 1159; break;
+				case HalloweenCostumeType.Centaur:      Name = "Centaur Costume"; Hue = 505; break;
+				case HalloweenCostumeType.Succubus:     Name = "Succubus Costume"; Hue = 617; break;
+				case HalloweenCostumeType.Werewolf:     Name = "Werewolf Costume"; Hue = 2312; break;
+				case HalloweenCostumeType.Ape:          Name = "Ape Costume"; Hue = 903; break;
+				case HalloweenCostumeType.Nightmare:    Name = "Nightmare Costume"; Hue = 0x386; break;
+				case HalloweenCostumeType.Treant:       Name = "Treant Costume"; Hue = 345; break;
+				case HalloweenCostumeType.Minotaur:     Name = "Minotaur Costume"; Hue = 537; break;
+				case HalloweenCostumeType.Frankenstein: Name = "Frankenstein Costume"; Hue = 446; break;
+				case HalloweenCostumeType.SwampThing:   Name = "Swamp Thing Costume"; Hue = 752; break;
+				case HalloweenCostumeType.BlackKnight:  Name = "Black Knight Costume"; Hue = 1; break;
+				case HalloweenCostumeType.Dragon:       Name = "Dragon Costume"; Hue = 38; break;
+				default:
+					ApplyCostumeType((HalloweenCostumeType)Utility.RandomMinMax(0, 25));
+					break;
+			}
+		}
+
+		[Constructable]
+		public HalloweenCostume()
+		{
+			InitBaseProperties();
+			ApplyCostumeType((HalloweenCostumeType)Utility.RandomMinMax(0, 25));
+		}
+
+		[Constructable]
+		public HalloweenCostume(HalloweenCostumeType type)
+		{
+			InitBaseProperties();
+			ApplyCostumeType(type);
+		}
+
+		public override void OnRemoved(object parent)
+		{
 			Mobile owner = parent as Mobile;
-	
+
 			if (owner != null)
 			{
 				owner.HueMod = -1;
-            	owner.BodyMod = 0;
+				owner.BodyMod = 0;
 				owner.RaceBody();
 				owner.NameMod = null;
-			}						
-      		
-		}		
-	
-		public override bool CanEquip( Mobile mob )
+			}
+		}
+
+		public override bool CanEquip(Mobile mob)
 		{
-			if ( mob.BodyMod > 0 )
+			if (mob.BodyMod > 0)
 			{
-				mob.PublicOverheadMessage( MessageType.Regular, 0x44, false, "This costume will not fit in this form" );
+				mob.PublicOverheadMessage(MessageType.Regular, 0x44, false, "This costume will not fit in this form");
 				return false;
 			}
 
-			return base.CanEquip( mob );
+			return base.CanEquip(mob);
 		}
 
-		public override bool OnEquip( Mobile mob )
+		public override bool OnEquip(Mobile mob)
 		{
-			if ( !base.OnEquip( mob ) )
+			if (!base.OnEquip(mob))
 				return false;
 
 			if (this.Name == "Ghost Costume")
@@ -164,7 +211,7 @@ namespace Server.Items
 			}
 			else if (this.Name == "Elemental Costume")
 			{
-				switch ( Utility.RandomMinMax( 0, 3 ) )
+				switch (Utility.RandomMinMax(0, 3))
 				{
 					case 0: mob.BodyMod = 14; break;
 					case 1: mob.BodyMod = 13; break;
@@ -242,31 +289,33 @@ namespace Server.Items
 			}
 
 			Mobiles.IMount mt = mob.Mount;
-			if ( mt != null )
+			if (mt != null)
 			{
-				Server.Mobiles.EtherealMount.EthyDismount( mob );
+				Server.Mobiles.EtherealMount.EthyDismount(mob);
 				mt.Rider = null;
 			}
 
 			return true;
 		}
 
-		public HalloweenCostume( Serial serial ) : base( serial )
+		public HalloweenCostume(Serial serial) : base(serial)
 		{
 		}
 
-		public override void Serialize( GenericWriter writer )
+		public override void Serialize(GenericWriter writer)
 		{
-			base.Serialize( writer );
-			writer.Write( (int) 0 ); // version
+			base.Serialize(writer);
+			writer.Write((int)0); // version
 		}
 
-		public override void Deserialize( GenericReader reader )
+		public override void Deserialize(GenericReader reader)
 		{
-			base.Deserialize( reader );
+			base.Deserialize(reader);
 			int version = reader.ReadInt();
 		}
 	}
+
+
 	public class ChocolateMonster : Item
 	{
 		[Constructable]
