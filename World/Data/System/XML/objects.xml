@@ -1903,6 +1903,12 @@
 			</category>
 			<category title="Animals">
 				<object type="Server.Mobiles.Alligator" gfx="8497" />
+				<object type="Server.Mobiles.Ape" />
+				<object type="Server.Mobiles.Bat" />
+				<object type="Server.Mobiles.BloodSnake" />
+				<object type="Server.Mobiles.CaveLizard" />
+				<object type="Server.Mobiles.CragCat" />
+				<object type="Server.Mobiles.DarkHound" />
 			</category>
 			<category title="Champions">
 				<object type="Server.Mobiles.Barracoon" gfx="8454" hue="1004" />
@@ -1918,6 +1924,13 @@
 				<object type="Server.Mobiles.Daemon" gfx="9604" />
 				<object type="Server.Mobiles.SummonedDaemon" gfx="9604" />
 				<object type="Server.Mobiles.AbysmalDaemon" gfx="9606" />
+				<object type="Server.Mobiles.BlackGateDemon"  gfx="9606" />
+				<object type="Server.Mobiles.ClassicBalron"  gfx="9606" />
+				<object type="Server.Mobiles.Daemonic" gfx="9606" />
+				<object type="Server.Mobiles.DaemonTemplate" gfx="9606" />
+				<object type="Server.Mobiles.DeathKnightDemon" gfx="9606" />
+				<object type="Server.Mobiles.DeepSeaDevil" gfx="9606" />
+				<object type="Server.Mobiles.DemonOfTheSea" gfx="9606" />
 			</category>
 			<category title="Dragons &amp; Wyrms">
 				<object type="Server.Mobiles.AncientWyrm" gfx="8406" />
@@ -1926,6 +1939,11 @@
 				<object type="Server.Mobiles.SkeletalDragon" gfx="8406" />
 				<object type="Server.Mobiles.AbysmalDrake" gfx="8406" />
 				<object type="Server.Mobiles.AncientDrake" gfx="8406" />
+				<object type="Server.Mobiles.AshDragon" gfx="8406" />
+				<object type="Server.Mobiles.BabyDragon" gfx="8406" />
+				<object type="Server.Mobiles.BottleDragon" gfx="8406" />
+				<object type="Server.Mobiles.CaddelliteDragon" gfx="8406" />
+				<object type="Server.Mobiles.CrystalDragon" gfx="8406" />
 			</category>
 			<category title="Elementals">
 				<object type="Server.Mobiles.AgapiteElemental" gfx="8407" hue="2425" />
@@ -1949,12 +1967,18 @@
 				<object type="Server.Mobiles.VeriteElemental"  gfx="8407" hue="2207" />
 				<object type="Server.Mobiles.WaterElemental" gfx="8459" hue="2877"  />
 				<object type="Server.Mobiles.SummonedAirElemental" gfx="8429"  />
+				<object type="Server.Mobiles.AnyElemental"  />
+				<object type="Server.Mobiles.AnyGemElemental"  />
+				<object type="Server.Mobiles.CaddelliteElemental"  />
+				<object type="Server.Mobiles.CinderElemental"  />
+				<object type="Server.Mobiles.DeepWaterElemental"  />
 			</category>
 			<category title="Gargoyles">
 				<object type="Server.Mobiles.FireGargoyle" gfx="9613" />
 				<object type="Server.Mobiles.Gargoyle" gfx="8409" />
 				<object type="Server.Mobiles.StoneGargoyle" gfx="9614" />
 				<object type="Server.Mobiles.AncientGargoyle" gfx="8409"  />
+				<object type="Server.Mobiles.CosmicGargoyle" gfx="8409" />
 			</category>
 			<category title="Harpies">
 				<object type="Server.Mobiles.Harpy" gfx="8412" />
@@ -1971,6 +1995,19 @@
 				<object type="Server.Mobiles.SavageRider" gfx="8455" />
 				<object type="Server.Mobiles.SavageShaman" gfx="8454" />
 				<object type="Server.Mobiles.AITester" gfx="8455" />
+				<object type="Server.Mobiles.Archmage" gfx="8455" />
+				<object type="Server.Mobiles.Bandit" gfx="8454" />
+				<object type="Server.Mobiles.BaneOfAnarchy" gfx="8454" />
+				<object type="Server.Mobiles.BaneOfInsanity" gfx="8454" />
+				<object type="Server.Mobiles.BaneOfWantoness" gfx="8454" />
+				<object type="Server.Mobiles.BaseSailor" gfx="8454" />
+				<object type="Server.Mobiles.BlackKnight" gfx="8454" />
+				<object type="Server.Mobiles.BloodAssassin" gfx="8454" />
+				<object type="Server.Mobiles.BoatPirateArcher" gfx="8454" />
+				<object type="Server.Mobiles.BoatPirateBard" gfx="8454" />
+				<object type="Server.Mobiles.BoatPirateMage" gfx="8454" />
+				<object type="Server.Mobiles.DeadKnight" gfx="8454" />
+				<object type="Server.Mobiles.DeadWizard" gfx="8454" />
 			</category>
 			<category title="Lizards">
 				<object type="Server.Mobiles.LavaLizard" gfx="8497" hue="1643" />
@@ -1996,6 +2033,7 @@
 				<object type="Server.Mobiles.Troll" gfx="8425" />
 				<object type="Server.Mobiles.AbysmalOgre" gfx="8415" />
 				<object type="Server.Mobiles.AncientEttin" gfx="8408" />
+				<object type="Server.Mobiles.ArcticEttin" gfx="8408" />
 			</category>
 			<category title="Ophidians">
 				<object type="Server.Mobiles.OphidianArchmage" gfx="9643" />
@@ -2016,6 +2054,7 @@
 				<object type="Server.Mobiles.BogThing" gfx="9736" />
 				<object type="Server.Mobiles.FrostOoze" gfx="8424" />
 				<object type="Server.Mobiles.Slime" gfx="8424" hue="2212" />
+				<object type="Server.Mobiles.BloodSpawn" />
 			</category>
 			<category title="Plants">
 				<object type="Server.Mobiles.Corpser" gfx="9602" />
@@ -2024,6 +2063,8 @@
 				<object type="Server.Mobiles.SwampTentacle" gfx="9672" />
 				<object type="Server.Mobiles.WhippingVine" gfx="9602" hue="2129" />
 				<object type="Server.Mobiles.AncientReaper" gfx="8442" />
+				<object type="Server.Mobiles.DarkReaper"  />
+				<object type="Server.Mobiles.DeadReaper"  />
 			</category>
 			<category title="Ratmen">
 				<object type="Server.Mobiles.Ratman" gfx="9655" />
@@ -2083,6 +2124,37 @@
 				<object type="Server.Mobiles.AlienSpider"  />
 				<object type="Server.Mobiles.AncientCyclops"  />
 				<object type="Server.Mobiles.AncientFleshGolem"  />
+				<object type="Server.Mobiles.AncientSphinx"  />
+				<object type="Server.Mobiles.Anhkheg"  />
+				<object type="Server.Mobiles.AnimatedRocks"  />
+				<object type="Server.Mobiles.AntaurKing"  />
+				<object type="Server.Mobiles.AntaurProgenitor"  />
+				<object type="Server.Mobiles.AntaurSoldier"  />
+				<object type="Server.Mobiles.AntaurWorker"  />
+				<object type="Server.Mobiles.AnyStatue"  />
+				<object type="Server.Mobiles.AquaticGhoul"  />
+				<object type="Server.Mobiles.Arachnar"  />
+				<object type="Server.Mobiles.Archfiend"  />
+				<object type="Server.Mobiles.BaronAlmric"  />
+				<object type="Server.Mobiles.Basilosaurus"  />
+				<object type="Server.Mobiles.BattleDroid"  />
+				<object type="Server.Mobiles.BlackPudding"  />
+				<object type="Server.Mobiles.BloodGodTentacles"  />
+				<object type="Server.Mobiles.Bodak"  />
+				<object type="Server.Mobiles.Bugbear"  />
+				<object type="Server.Mobiles.CaddelliteGolem"  />
+				<object type="Server.Mobiles.Calamari"  />
+				<object type="Server.Mobiles.CarcassWorm"  />
+				<object type="Server.Mobiles.CaveFisher"  />
+				<object type="Server.Mobiles.Chimera"  />
+				<object type="Server.Mobiles.CloudGiant"  />
+				<object type="Server.Mobiles.CombatDroid"  />
+				<object type="Server.Mobiles.CorruptCentaur"  />
+				<object type="Server.Mobiles.Cronosaurus"  />
+				<object type="Server.Mobiles.CrystalGoliath"  />
+				<object type="Server.Mobiles.Dagon"  />
+				<object type="Server.Mobiles.DeadlyScorpion"  />
+				<object type="Server.Mobiles.DeepSeaGiant"  />
 			</category>
 			<category title="Undead">
 				<object type="Server.Mobiles.AncientLich" gfx="9637" />
@@ -2100,11 +2172,16 @@
 				<object type="Server.Mobiles.Spectre" gfx="9671" />
 				<object type="Server.Mobiles.Wraith" gfx="9671" />
 				<object type="Server.Mobiles.Zombie" gfx="9656" />
+				<object type="Server.Mobiles.BoneSailor" gfx="9660" />
+				<object type="Server.Mobiles.BoneSlasher" gfx="9660" />
+				<object type="Server.Mobiles.DeathBear"  />
+				<object type="Server.Mobiles.DeathWolf"  />
 			</category>
 			<category title="Vortexes &amp; Blade Spirits">
 				<object type="Server.Mobiles.BladeSpirits" gfx="1" />
 				<object type="Server.Mobiles.EnergyVortex" gfx="8429" />
 				<object type="Server.Mobiles.SandVortex" gfx="9750" />
+				<object type="Server.Mobiles.DeathVortex" />
 			</category>
 		</category>
 		<category title="Good">
@@ -2116,6 +2193,13 @@
 			<object type="Server.Mobiles.AdventurerEast" gfx="8455" />
 			<object type="Server.Mobiles.Adventurers" gfx="8454" />
 			<object type="Server.Mobiles.AncientEnt" />
+			<object type="Server.Mobiles.Angel" />
+			<object type="Server.Mobiles.Archangel" />
+			<object type="Server.Mobiles.AsianDragon" />
+			<object type="Server.Mobiles.BasePerson" />
+			<object type="Server.Mobiles.BoatPirateMage" />
+			<object type="Server.Mobiles.BoatSailorBard" />
+			<object type="Server.Mobiles.BoatSailorMage" />
 		</category>
 		<category title="Mounts">
 			<object type="Server.Mobiles.Beetle" gfx="9743" />
@@ -2137,6 +2221,11 @@
 			<object type="Server.Mobiles.SwampDragon" gfx="9753" hue="2129" />
 			<object type="Server.Mobiles.Unicorn" gfx="9678" />
 			<object type="Server.Mobiles.AncientNightmareRiding"  />
+			<object type="Server.Mobiles.AxeBeakRiding" />
+			<object type="Server.Mobiles.BasiliskRiding"  />
+			<object type="Server.Mobiles.BullradonRiding" />
+			<object type="Server.Mobiles.CaveBearRiding" />
+			<object type="Server.Mobiles.DarkUnicornRiding" />
 		</category>
 		<category title="Neutral">
 			<category title="Animals">
@@ -2176,6 +2265,13 @@
 				<object type="Server.Mobiles.Walrus" gfx="8447" />
 				<object type="Server.Mobiles.WhiteWolf" gfx="9682" />
 				<object type="Server.Mobiles.TropicalBird" gfx="8474" hue="2105" />
+				<object type="Server.Mobiles.Antelope"  />
+				<object type="Server.Mobiles.BlackCat" />
+				<object type="Server.Mobiles.BlackWolf" />
+				<object type="Server.Mobiles.Bobcat" />
+				<object type="Server.Mobiles.Brontosaur" />
+				<object type="Server.Mobiles.Cheetah" />
+				<object type="Server.Mobiles.Crane" />
 			</category>
 			<category title="Guildmasters">
 				<object type="Server.Mobiles.BardGuildmaster" gfx="8454" />
@@ -2191,6 +2287,10 @@
 				<object type="Server.Mobiles.TinkerGuildmaster" gfx="8454"  />
 				<object type="Server.Mobiles.WarriorGuildmaster" gfx="8455"  />
 				<object type="Server.Mobiles.AlchemistGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.ArcherGuildmaster" gfx="8454" />
+				<object type="Server.Mobiles.AssassinGuildmaster" gfx="8454" />
+				<object type="Server.Mobiles.CarpenterGuildmaster" gfx="8454" />
+				<object type="Server.Mobiles.CulinaryGuildmaster" gfx="8454" />
 			</category>
 			<category title="Healers">
 				<object type="Server.Mobiles.EvilHealer" gfx="8455"  />
@@ -2257,9 +2357,10 @@
 				<object type="Server.Mobiles.AdventurerNorth" gfx="8454" />
 				<object type="Server.Mobiles.AdventurerSouth" gfx="8455" />
 				<object type="Server.Mobiles.AdventurerWest" gfx="8454" />
+				<object type="Server.Mobiles.BaseNPC" gfx="8454" />
+				<object type="Server.Mobiles.BritainGuildmasterSmithGuy" gfx="8454" />
 			</category>
 			<category title="Uncategorized">
-				<object type="Server.Mobiles.Crane" />
 				<object type="Server.Mobiles.AerialServant" />
 				<object type="Server.Mobiles.Afreet" />
 				<object type="Server.Mobiles.AlbinoBat" />

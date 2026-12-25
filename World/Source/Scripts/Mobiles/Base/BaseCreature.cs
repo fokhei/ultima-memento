@@ -2292,7 +2292,14 @@ namespace Server.Mobiles
 
 		public override void OnAfterSpawn()
 		{
-			m_Swimmer = CanSwim;
+
+
+			//Console.WriteLine("------ OnAfterSpawn");
+			//Console.WriteLine(Serial);
+			//Console.WriteLine(Name);
+   //         Console.WriteLine(Location);
+
+            m_Swimmer = CanSwim;
 			m_NoWalker = CantWalk;
 
 			if ( !IsCitizen() && MySettings.S_LineOfSight && WhisperHue != 999 && WhisperHue != 666 && !CanHearGhosts && !Controlled && (this.Region is DungeonRegion || this.Region is DeadRegion || this.Region is CaveRegion || this.Region is BardDungeonRegion || this.Region is OutDoorBadRegion) )
@@ -6740,7 +6747,14 @@ namespace Server.Mobiles
 
 		public override void OnAfterDelete()
 		{
-			if ( m_AI != null )
+
+
+			//Console.WriteLine("----- OnAfterDelete");
+   //         Console.WriteLine(Serial);
+   //         Console.WriteLine(Name);
+   //         Console.WriteLine(Location);
+
+            if ( m_AI != null )
 			{
 				if ( m_AI.m_Timer != null )
 					m_AI.m_Timer.Stop();
@@ -9944,7 +9958,10 @@ namespace Server.Mobiles
 		}
 
 
-       
+ 
+
+
+
         #region Jako Taming
         private uint m_level = 1;
         protected virtual TimeSpan NextMateDelay(uint atLevel) { return (atLevel == AbsMaxLevel ? TimeSpan.FromDays(14) : TimeSpan.FromDays(7)); }
