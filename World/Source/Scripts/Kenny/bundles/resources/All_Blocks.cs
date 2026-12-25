@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Blocks : Bag
+    public class All_Blocks : ResourceBundle
     {
         private bool m_Opened;
 

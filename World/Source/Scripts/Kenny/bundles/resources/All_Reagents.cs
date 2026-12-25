@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Items
 {
-    public class All_Reagents : Bag
+    public class All_Reagents : ResourceBundle
     {
         private bool m_Opened;
 
