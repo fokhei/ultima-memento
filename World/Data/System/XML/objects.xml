@@ -45,6 +45,7 @@
 			<object type="Server.Items.All_Books" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Cartographys" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Containers" gfx="3702" hue="2913" />
+			<object type="Server.Items.All_Cools" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Dyes" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_EtherealMounts" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Furnitures" gfx="3702" hue="2913" />
@@ -54,7 +55,6 @@
 			<object type="Server.Items.All_HighPotions" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Horrors" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Houses" gfx="3702" hue="2913" />
-			<object type="Server.Items.All_Junks" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Lights" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Makeups" gfx="3702" hue="2913" />
 			<object type="Server.Items.All_Miscs" gfx="3702" hue="2913" />
@@ -515,6 +515,55 @@
 				<object type="Server.Items.TrainingDummyEastDeed" gfx="5360" />
 				<object type="Server.Items.TrainingDummySouthDeed" gfx="5360" />
 			</category>
+		</category>
+		<category title="Cools">
+			<object type="Server.Items.ArtifactManual" gfx="3845" />
+			<object type="Server.Items.BagOfSending" gfx="3702" hue="2213" />
+			<object type="Server.Items.BallOfSummoning" gfx="3630" />
+			<object type="Server.Items.Chainsaw" gfx="21512" />
+			<object type="Server.Items.ConsecratedBowString" gfx="21562" hue="2419" />
+			<object type="Server.Items.ConsecratedSharpeningStone" gfx="7956" hue="2419" />
+			<object type="Server.Items.ConsecratedWeightingStone" gfx="7956" hue="2419" />
+			<object type="Server.Items.DenseBowString" gfx="21562" hue="908" />
+			<object type="Server.Items.DenseSharpeningStone" gfx="7956" hue="908" />
+			<object type="Server.Items.DenseWeightingStone" gfx="7956" hue="908" />
+			<object type="Server.Items.DungeonMastersGuide" gfx="12358" />
+			<object type="Server.Items.ElementalBowString" gfx="21562" hue="1283" />
+			<object type="Server.Items.ElementalSharpeningStone" gfx="7956" hue="1283" />
+			<object type="Server.Items.ElementalWeightingStone" gfx="7956" hue="1283" />
+			<object type="Server.Items.GemOfSeeing" gfx="16504" />
+			<object type="Server.Items.GlassblowingBook" gfx="4084" />
+			<object type="Server.Items.HeavyBowString" gfx="21562" hue="908" />
+			<object type="Server.Items.HeavySharpeningStone" gfx="7956"  hue="908"/>
+			<object type="Server.Items.HeavyWeightingStone" gfx="7956"  hue="908"/>
+			<object type="Server.Items.MagicSkeltonsKey" gfx="22353" />
+			<object type="Server.Items.MalletStake" gfx="25821" />
+			<object type="Server.Items.MasonryBook" gfx="4084" />
+			<object type="Server.Items.MasterSkeletonsKey" gfx="16651" />
+			<object type="Server.Items.MonsterManual" gfx="12318" />
+			<object type="Server.Items.MoonStone" gfx="3979" />
+			<object type="Server.Items.PandorasBox" gfx="10276" />
+			<object type="Server.Items.PlayersHandbook" gfx="12319" />
+			<object type="Server.Items.PortableSmelter" gfx="21514" />
+			<object type="Server.Items.PowderOfTemperament" gfx="4102" />
+			<object type="Server.Items.PowderOfTranslocation" gfx="9912" />
+			<object type="Server.Items.RoughBowString" gfx="21562" hue="908" />
+			<object type="Server.Items.RoughSharpeningStone" gfx="7956" hue="908"  />
+			<object type="Server.Items.RoughWeightingStone" gfx="7956" hue="908" />
+			<object type="Server.Items.SandMiningBook" gfx="4084" />
+			<object type="Server.Items.SkeletonsKey" gfx="16650" />
+			<object type="Server.Items.SlaversNet" gfx="15759" hue="2937"/>
+			<object type="Server.Items.SlayerDeed" gfx="16395" />
+			<object type="Server.Items.StoneMiningBook" gfx="4084" />
+			<object type="Server.Items.WeaponEngravingTool" gfx="13048"/>
+			<object type="Server.Items.CrystallineJar" gfx="10280" />
+			<object type="Server.Items.LuckyHorseShoes" gfx="4022" />
+			<object type="Server.Items.MountingBase" gfx="26037" />
+			<object type="Server.Items.TrophyBase" gfx="14658" />
+			<object type="Server.Items.ArboristTool" gfx="11396" />
+			<object type="Server.Items.FirstAidKit" gfx="10237" />
+			<object type="Server.Items.DuctTape" gfx="13370" />
+			<object type="Server.Items.WeaponRenamingTool" gfx="13048" hue="38" />
 		</category>
 		<category title="Equipments">
 			<category title="Armor">
@@ -1163,6 +1212,7 @@
 					<object type="Server.Items.Bardiche" gfx="3917" />
 					<object type="Server.Items.Halberd" gfx="5182" />
 					<object type="Server.Items.Scythe" gfx="9914" />
+					<object type="Server.Items.RubyPickaxe" gfx="3718" hue="2778" />
 				</category>
 			</category>
 			<category title="Shields">
@@ -1196,6 +1246,184 @@
 				<object type="Server.Items.HalloweenCostume" gfx="9902" />
 				<object type="Server.Items.LordBlackthorneSuit" gfx="8259" />
 				<object type="Server.Items.LordBritishSuit" gfx="8258" />
+			</category>
+		</category>
+		<category title="Gachapon">
+			<object type="Server.Items.ColoredAnvil" gfx="4015" hue="1082" />
+			<object type="Server.Items.DecoStatueDeed" gfx="7152" />
+			<object type="Server.Items.DragonOrbStatue" />
+			<object type="Server.Items.DynamicBook" gfx="10172" hue="1384" />
+			<object type="Server.Items.EasterEggs" gfx="2485" hue="58" />
+			<object type="Server.Items.GiftBoxAngel" gfx="18087" hue="2127" />
+			<object type="Server.Items.GiftBoxRectangle" gfx="18085" hue="1195" />
+			<object type="Server.Items.GiftCandle" gfx="2600"  />
+			<object type="Server.Items.HalloweenPack" gfx="18083" hue="1504" />
+			<object type="Server.Items.HenchmanArcherItem" gfx="3920" />
+			<object type="Server.Items.HenchmanFighterItem" gfx="5145" />
+			<object type="Server.Items.HenchmanMonsterItem" gfx="7947" />
+			<object type="Server.Items.HenchmanWizardItem" gfx="3629" />
+			<object type="Server.Items.HighSeasRelic" gfx="5363" hue="2952" />
+			<object type="Server.Items.HolidayBells" gfx="7186" hue="26" />
+			<object type="Server.Items.HorseArmor"  />
+			<object type="Server.Items.MagicalDyes" gfx="3965" hue="1690" />
+			<object type="Server.Items.MagicalWand" gfx="19694" />
+			<object type="Server.Items.MapRanger" gfx="5356" />
+			<object type="Server.Items.MonsterStatueDeed" gfx="5360" />
+			<object type="Server.Items.MyCircusTentEastAddonDeed" gfx="2648" hue="1310" />
+			<object type="Server.Items.MyCircusTentSouthAddonDeed" gfx="2649" hue="1181" />
+			<object type="Server.Items.MyTentEastAddonDeed" gfx="2648" hue="2653" />
+			<object type="Server.Items.MyTentSouthAddonDeed" gfx="2649" hue="1875" />
+			<object type="Server.Items.OrientalItems" gfx="10303" />
+			<object type="Server.Items.OrigamiPaper" gfx="10288" />
+			<object type="Server.Items.Pillows" gfx="5015" hue="2004" />
+			<object type="Server.Items.RewardCake" gfx="2537" hue="46" />
+			<object type="Server.Items.RustyJunk" gfx="7107" hue="2870" />
+			<object type="Server.Items.SeahorseStatuette" gfx="9658" />
+			<object type="Server.Items.SeaShell" gfx="4036" />
+			<object type="Server.Items.SomeRandomNote" gfx="5357" />
+			<object type="Server.Items.SoulstoneFragment" gfx="10921"  />
+			<object type="Server.Items.SpecialJars" gfx="25979"  />
+			<object type="Server.Items.SummonPrison" gfx="20438" hue="2621" />
+			<object type="Server.Items.TrinketCandle" gfx="2600" hue="1909" />
+			<object type="Server.Items.TrinketLantern" gfx="2584"  hue="566" />
+			<object type="Server.Items.TrinketTalisman" gfx="11393" hue="1237" />
+			<object type="Server.Items.UnusualDyes" gfx="10287" hue="2087" />
+			<object type="Server.Items.WinterGiftPackage2003" gfx="9002" hue="824" />
+			<object type="Server.Items.WizardsStatue" />
+			<object type="Server.Items.WreathDeed" gfx="5360" hue="2127" />
+			<object type="Server.Items.WritingBook" gfx="20448" hue="1489" />
+		</category>
+		<category title="Misc">
+			<category title="Books">
+				<object type="Server.Items.AlchemicalElixirs" gfx="4081"  />
+				<object type="Server.Items.BookBottleCity" gfx="4081"  />
+				<object type="Server.Items.BookDruidBrewing" gfx="4081"  />
+				<object type="Server.Items.BookGuideToAdventure" gfx="4081"  />
+				<object type="Server.Items.BookofDeadClue" gfx="4081"  />
+				<object type="Server.Items.BookOfPoisons" gfx="4081"  />
+				<object type="Server.Items.BookWitchBrewing" gfx="4081"  />
+				<object type="Server.Items.CBookElvesandOrks" gfx="4081"  />
+				<object type="Server.Items.CBookTheLostTribeofSosaria" gfx="4081"  />
+				<object type="Server.Items.CBookTombofDurmas" gfx="4081"  />
+				<object type="Server.Items.GoldenRangers" gfx="4081"  />
+				<object type="Server.Items.GolemManual" gfx="4081"  />
+				<object type="Server.Items.LearnGraniteBook" gfx="4081"  />
+				<object type="Server.Items.LearnLeatherBook" gfx="4081"  />
+				<object type="Server.Items.LearnMetalBook" gfx="4081"  />
+				<object type="Server.Items.LearnMiscBook" gfx="4081"  />
+				<object type="Server.Items.LearnReagentsBook" gfx="4081"  />
+				<object type="Server.Items.LearnScalesBook" gfx="4081"  />
+				<object type="Server.Items.LearnStealingBook" gfx="4081"  />
+				<object type="Server.Items.LearnTailorBook" gfx="4081"  />
+				<object type="Server.Items.LearnTitles" gfx="4081"  />
+				<object type="Server.Items.LearnTraps" gfx="4081"  />
+				<object type="Server.Items.LearnWoodBook" gfx="4081"  />
+				<object type="Server.Items.LillyBook" gfx="4081"  />
+				<object type="Server.Items.LoreBook" gfx="4081"  />
+				<object type="Server.Items.MagestykcClueBook" gfx="4081"  />
+				<object type="Server.Items.MuseumBook" gfx="4081"  />
+				<object type="Server.Items.RuneJournal" gfx="4081"  />
+				<object type="Server.Items.ScrollClue" gfx="4081"  />
+				<object type="Server.Items.SwordsAndShackles" gfx="4081"  />
+				<object type="Server.Items.WeaponAbilityBook" gfx="4081"  />
+				<object type="Server.Items.WorkShoppes" gfx="4081"  />
+			</category>
+			<category title="Uncategorized">
+				<object type="Server.Engines.Plants.Seed" gfx="3535" hue="2213" />
+				<object type="Server.Items.ArcaneGem" gfx="7847" />
+				<object type="Server.Items.BarkeepContract" gfx="5360" />
+				<object type="Server.Items.BarkFragment" gfx="12687" />
+				<object type="Server.Items.Beeswax" gfx="5154" />
+				<object type="Server.Items.Bola" gfx="9900" />
+				<object type="Server.Items.BolaBall" gfx="3699" hue="2220" />
+				<object type="Server.Items.BonePile" gfx="6926" />
+				<object type="Server.Items.BooksFaceDownArtifact" gfx="7713" />
+				<object type="Server.Items.BooksNorthArtifact" gfx="7716" />
+				<object type="Server.Items.BooksWestArtifact" gfx="7717" />
+				<object type="Server.Items.BottleArtifact" gfx="3624" />
+				<object type="Server.Items.BowlFlour" gfx="2590" />
+				<object type="Server.Items.BroadcastCrystal" gfx="7888" />
+				<object type="Server.Items.BulletinBoard" gfx="7774" />
+				<object type="Server.Items.ChiselsNorth" gfx="4134" />
+				<object type="Server.Items.ChiselsWest" gfx="4135" />
+				<object type="Server.Items.CommodityDeed" gfx="5360" hue="71" />
+				<object type="Server.Items.ContractOfEmployment" gfx="5360" />
+				<object type="Server.Items.DamagedBooksArtifact" gfx="3094" />
+				<object type="Server.Items.Dough" gfx="4157" />
+				<object type="Server.Items.Dressform" gfx="3782" />
+				<object type="Server.Items.Eggshells" gfx="2484" />
+				<object type="Server.Items.EmptyBentoBox" gfx="10292" />
+				<object type="Server.Items.EmptyPewterBowl" gfx="5629" />
+				<object type="Server.Items.EmptyPewterTub" gfx="5635" />
+				<object type="Server.Items.EmptyWoodenBowl" gfx="5624" />
+				<object type="Server.Items.EmptyWoodenTub" gfx="5637" />
+				<object type="Server.Items.FabledFishingNet" gfx="3530" hue="1153" />
+				<object type="Server.Items.FertileDirt" gfx="3969" />
+				<object type="Server.Items.FireHorn" gfx="4039" hue="1126" />
+				<object type="Server.Items.FishingPole" gfx="3520" />
+				<object type="Server.Items.ForgedMetal" gfx="4024" />
+				<object type="Server.Items.Fukiya" gfx="10154" />
+				<object type="Server.Items.FukiyaDarts" gfx="10246" />
+				<object type="Server.Items.GhostShipAnchor" gfx="5367" hue="1150" />
+				<object type="Server.Items.GlassblowingBook" gfx="4084" />
+				<object type="Server.Items.GoldBricks" gfx="7147" />
+				<object type="Server.Items.GreenTeaBasket" gfx="10315" />
+				<object type="Server.Items.GreenThorns" gfx="3906" hue="66" />
+				<object type="Server.Items.GuildDeed" gfx="5360" />
+				<object type="Server.Items.GuildTeleporter" gfx="6249" />
+				<object type="Server.Items.HorseShoes" gfx="4022" />
+				<object type="Server.Items.JarHoney" gfx="2540" />
+				<object type="Server.Items.Key" gfx="4112" />
+				<object type="Server.Items.KeyRing" gfx="4113" />
+				<object type="Server.Items.Kindling" gfx="3553" />
+				<object type="Server.Items.LeatherTunicArtifact" gfx="5066" />
+				<object type="Server.Items.OilCloth" gfx="5981" hue="2001" />
+				<object type="Server.Items.OrangePetals" gfx="4129" hue="43" />
+				<object type="Server.Items.OrigamiButterfly" gfx="10296" />
+				<object type="Server.Items.OrigamiFish" gfx="10301" />
+				<object type="Server.Items.OrigamiFrog" gfx="10298" />
+				<object type="Server.Items.OrigamiPaper" gfx="10288" />
+				<object type="Server.Items.OrigamiShape" gfx="10299" />
+				<object type="Server.Items.OrigamiSongbird" gfx="10300" />
+				<object type="Server.Items.OrigamiSwan" gfx="10297" />
+				<object type="Server.Items.PenAndInk" gfx="4031" />
+				<object type="Server.Items.Plate" gfx="2519" />
+				<object type="Server.Items.PlayerBBEast" gfx="8978" />
+				<object type="Server.Items.PlayerBBSouth" gfx="8977" />
+				<object type="Server.Items.PotionKeg" gfx="6464" />
+				<object type="Server.Items.PowerCrystal" gfx="7964" />
+				<object type="Server.Items.RecallRune" gfx="7956" />
+				<object type="Server.Items.ReceiverCrystal" gfx="7888" />
+				<object type="Server.Items.RedLeaves" gfx="7813" hue="33" />
+				<object type="Server.Items.RepairDeed" gfx="5360" hue="444" />
+				<object type="Server.Items.RewardCake" gfx="2537" hue="205" />
+				<object type="Server.Items.RibCage" gfx="6935" />
+				<object type="Server.Items.RuinedPaintingArtifact" gfx="3116" />
+				<object type="Server.Items.SackFlour" gfx="4153" />
+				<object type="Server.Items.SaddleArtifact" gfx="3896" />
+				<object type="Server.Items.SandMiningBook" gfx="4084" />
+				<object type="Server.Items.SheafOfHay" gfx="3894" />
+				<object type="Server.Items.ShipModelOfTheHMSCape" gfx="5363" hue="891" />
+				<object type="Server.Items.SHTeleComponent" gfx="6005" hue="1" />
+				<object type="Server.Items.SmallTowerSculpture" gfx="9242" />
+				<object type="Server.Items.SmallUrn" gfx="9244" />
+				<object type="Server.Items.SpecialFishingNet" gfx="3530" hue="2208" />
+				<object type="Server.Items.SpecialHairDye" gfx="3622" />
+				<object type="Server.Items.Spyglass" gfx="5365" />
+				<object type="Server.Items.StoneMiningBook" gfx="4030" />
+				<object type="Server.Items.StretchedHideArtifact" gfx="4203" />
+				<object type="Server.Items.StuddedLeggingsArtifact" gfx="5080" />
+				<object type="Server.Items.StuddedTunicArtifact" gfx="5081" />
+				<object type="Server.Items.SweetDough" gfx="4157" hue="150" />
+				<object type="Server.Items.TapestryOfSosaria" gfx="9038" />
+				<object type="Server.Items.TarotCardsArtifact" gfx="4773" />
+				<object type="Server.Items.ThrowingDagger" gfx="3922" />
+				<object type="Server.Items.VendorRentalContract" gfx="5360" hue="1650" />
+				<object type="Server.Items.Vines" gfx="3307" />
+				<object type="Server.Items.Wasabi" gfx="9448" />
+				<object type="Server.Items.WheatSheaf" gfx="7869" />
+				<object type="Server.Items.WoodenBowl" gfx="5624" />
+				<object type="Server.Items.WreathDeed" gfx="5360" hue="491" />
 			</category>
 		</category>
 		<category title="Resources">
@@ -1614,144 +1842,53 @@
 				<object type="Server.Items.DeadSkins" gfx="4225" hue="2890" />
 			</category>
 		</category>
-		<category title="Misc">
-			<category title="Books">
-				<object type="Server.Items.AlchemicalElixirs" gfx="4081"  />
-				<object type="Server.Items.BookBottleCity" gfx="4081"  />
-				<object type="Server.Items.BookDruidBrewing" gfx="4081"  />
-				<object type="Server.Items.BookGuideToAdventure" gfx="4081"  />
-				<object type="Server.Items.BookofDeadClue" gfx="4081"  />
-				<object type="Server.Items.BookOfPoisons" gfx="4081"  />
-				<object type="Server.Items.BookWitchBrewing" gfx="4081"  />
-				<object type="Server.Items.CBookElvesandOrks" gfx="4081"  />
-				<object type="Server.Items.CBookTheLostTribeofSosaria" gfx="4081"  />
-				<object type="Server.Items.CBookTombofDurmas" gfx="4081"  />
-				<object type="Server.Items.GoldenRangers" gfx="4081"  />
-				<object type="Server.Items.GolemManual" gfx="4081"  />
-				<object type="Server.Items.LearnGraniteBook" gfx="4081"  />
-				<object type="Server.Items.LearnLeatherBook" gfx="4081"  />
-				<object type="Server.Items.LearnMetalBook" gfx="4081"  />
-				<object type="Server.Items.LearnMiscBook" gfx="4081"  />
-				<object type="Server.Items.LearnReagentsBook" gfx="4081"  />
-				<object type="Server.Items.LearnScalesBook" gfx="4081"  />
-				<object type="Server.Items.LearnStealingBook" gfx="4081"  />
-				<object type="Server.Items.LearnTailorBook" gfx="4081"  />
-				<object type="Server.Items.LearnTitles" gfx="4081"  />
-				<object type="Server.Items.LearnTraps" gfx="4081"  />
-				<object type="Server.Items.LearnWoodBook" gfx="4081"  />
-				<object type="Server.Items.LillyBook" gfx="4081"  />
-				<object type="Server.Items.LoreBook" gfx="4081"  />
-				<object type="Server.Items.MagestykcClueBook" gfx="4081"  />
-				<object type="Server.Items.MuseumBook" gfx="4081"  />
-				<object type="Server.Items.RuneJournal" gfx="4081"  />
-				<object type="Server.Items.ScrollClue" gfx="4081"  />
-				<object type="Server.Items.SwordsAndShackles" gfx="4081"  />
-				<object type="Server.Items.WeaponAbilityBook" gfx="4081"  />
-				<object type="Server.Items.WorkShoppes" gfx="4081"  />
-			</category>
-			<category title="Cools">
-				<object type="Server.Items.BagOfSending" gfx="3702" hue="2213" />
-				<object type="Server.Items.BallOfSummoning" gfx="3630" />
-
-			</category>
-			<category title="Uncategorized">
-				<object type="Server.Engines.Plants.Seed" gfx="3535" hue="2213" />
-				<object type="Server.Items.ArcaneGem" gfx="7847" />
-				
-				<object type="Server.Items.BarkeepContract" gfx="5360" />
-				<object type="Server.Items.BarkFragment" gfx="12687" />
-				<object type="Server.Items.Beeswax" gfx="5154" />
-				<object type="Server.Items.Bola" gfx="9900" />
-				<object type="Server.Items.BolaBall" gfx="3699" hue="2220" />
-				<object type="Server.Items.BonePile" gfx="6926" />
-				<object type="Server.Items.BooksFaceDownArtifact" gfx="7713" />
-				<object type="Server.Items.BooksNorthArtifact" gfx="7716" />
-				<object type="Server.Items.BooksWestArtifact" gfx="7717" />
-				<object type="Server.Items.BottleArtifact" gfx="3624" />
-				<object type="Server.Items.BowlFlour" gfx="2590" />
-				<object type="Server.Items.BroadcastCrystal" gfx="7888" />
-				<object type="Server.Items.BulletinBoard" gfx="7774" />
-				<object type="Server.Items.ChiselsNorth" gfx="4134" />
-				<object type="Server.Items.ChiselsWest" gfx="4135" />
-				<object type="Server.Items.CommodityDeed" gfx="5360" hue="71" />
-				<object type="Server.Items.ContractOfEmployment" gfx="5360" />
-				<object type="Server.Items.DamagedBooksArtifact" gfx="3094" />
-				<object type="Server.Items.Dough" gfx="4157" />
-				<object type="Server.Items.Dressform" gfx="3782" />
-				<object type="Server.Items.Eggshells" gfx="2484" />
-				<object type="Server.Items.EmptyBentoBox" gfx="10292" />
-				<object type="Server.Items.EmptyPewterBowl" gfx="5629" />
-				<object type="Server.Items.EmptyPewterTub" gfx="5635" />
-				<object type="Server.Items.EmptyWoodenBowl" gfx="5624" />
-				<object type="Server.Items.EmptyWoodenTub" gfx="5637" />
-				<object type="Server.Items.FabledFishingNet" gfx="3530" hue="1153" />
-				<object type="Server.Items.FertileDirt" gfx="3969" />
-				<object type="Server.Items.FireHorn" gfx="4039" hue="1126" />
-				<object type="Server.Items.FishingPole" gfx="3520" />
-				<object type="Server.Items.ForgedMetal" gfx="4024" />
-				<object type="Server.Items.Fukiya" gfx="10154" />
-				<object type="Server.Items.FukiyaDarts" gfx="10246" />
-				<object type="Server.Items.GhostShipAnchor" gfx="5367" hue="1150" />
-				<object type="Server.Items.GlassblowingBook" gfx="4084" />
-				<object type="Server.Items.GoldBricks" gfx="7147" />
-				<object type="Server.Items.GreenTeaBasket" gfx="10315" />
-				<object type="Server.Items.GreenThorns" gfx="3906" hue="66" />
-				<object type="Server.Items.GuildDeed" gfx="5360" />
-				<object type="Server.Items.GuildTeleporter" gfx="6249" />
-				<object type="Server.Items.HorseShoes" gfx="4022" />
-				<object type="Server.Items.JarHoney" gfx="2540" />
-				<object type="Server.Items.Key" gfx="4112" />
-				<object type="Server.Items.KeyRing" gfx="4113" />
-				<object type="Server.Items.Kindling" gfx="3553" />
-				<object type="Server.Items.LeatherTunicArtifact" gfx="5066" />
-				<object type="Server.Items.OilCloth" gfx="5981" hue="2001" />
-				<object type="Server.Items.OrangePetals" gfx="4129" hue="43" />
-				<object type="Server.Items.OrigamiButterfly" gfx="10296" />
-				<object type="Server.Items.OrigamiFish" gfx="10301" />
-				<object type="Server.Items.OrigamiFrog" gfx="10298" />
-				<object type="Server.Items.OrigamiPaper" gfx="10288" />
-				<object type="Server.Items.OrigamiShape" gfx="10299" />
-				<object type="Server.Items.OrigamiSongbird" gfx="10300" />
-				<object type="Server.Items.OrigamiSwan" gfx="10297" />
-				<object type="Server.Items.PenAndInk" gfx="4031" />
-				<object type="Server.Items.Plate" gfx="2519" />
-				<object type="Server.Items.PlayerBBEast" gfx="8978" />
-				<object type="Server.Items.PlayerBBSouth" gfx="8977" />
-				<object type="Server.Items.PotionKeg" gfx="6464" />
-				<object type="Server.Items.PowerCrystal" gfx="7964" />
-				<object type="Server.Items.RecallRune" gfx="7956" />
-				<object type="Server.Items.ReceiverCrystal" gfx="7888" />
-				<object type="Server.Items.RedLeaves" gfx="7813" hue="33" />
-				<object type="Server.Items.RepairDeed" gfx="5360" hue="444" />
-				<object type="Server.Items.RewardCake" gfx="2537" hue="205" />
-				<object type="Server.Items.RibCage" gfx="6935" />
-				<object type="Server.Items.RuinedPaintingArtifact" gfx="3116" />
-				<object type="Server.Items.SackFlour" gfx="4153" />
-				<object type="Server.Items.SaddleArtifact" gfx="3896" />
-				<object type="Server.Items.SandMiningBook" gfx="4084" />
-				<object type="Server.Items.SheafOfHay" gfx="3894" />
-				<object type="Server.Items.ShipModelOfTheHMSCape" gfx="5363" hue="891" />
-				<object type="Server.Items.SHTeleComponent" gfx="6005" hue="1" />
-				<object type="Server.Items.SmallTowerSculpture" gfx="9242" />
-				<object type="Server.Items.SmallUrn" gfx="9244" />
-				<object type="Server.Items.SpecialFishingNet" gfx="3530" hue="2208" />
-				<object type="Server.Items.SpecialHairDye" gfx="3622" />
-				<object type="Server.Items.Spyglass" gfx="5365" />
-				<object type="Server.Items.StoneMiningBook" gfx="4030" />
-				<object type="Server.Items.StretchedHideArtifact" gfx="4203" />
-				<object type="Server.Items.StuddedLeggingsArtifact" gfx="5080" />
-				<object type="Server.Items.StuddedTunicArtifact" gfx="5081" />
-				<object type="Server.Items.SweetDough" gfx="4157" hue="150" />
-				<object type="Server.Items.TapestryOfSosaria" gfx="9038" />
-				<object type="Server.Items.TarotCardsArtifact" gfx="4773" />
-				<object type="Server.Items.ThrowingDagger" gfx="3922" />
-				<object type="Server.Items.VendorRentalContract" gfx="5360" hue="1650" />
-				<object type="Server.Items.Vines" gfx="3307" />
-				<object type="Server.Items.Wasabi" gfx="9448" />
-				<object type="Server.Items.WheatSheaf" gfx="7869" />
-				<object type="Server.Items.WoodenBowl" gfx="5624" />
-				<object type="Server.Items.WreathDeed" gfx="5360" hue="491" />
-			</category>
+		<category title="Tools">
+			<object type="Server.Items.Arrow" gfx="3903" />
+			<object type="Server.Items.Bandage" gfx="3617" />
+			<object type="Server.Items.Bedroll" gfx="2648" />
+			<object type="Server.Items.Blowpipe" gfx="11128" />
+			<object type="Server.Items.Board" gfx="7127" />
+			<object type="Server.Items.Bolt" gfx="7163" />
+			<object type="Server.Items.CampersTent" gfx="2649" />
+			<object type="Server.Items.CarpenterTools" gfx="20306" />
+			<object type="Server.Items.CulinarySet" gfx="26364" />
+			<object type="Server.Items.DruidCauldron" gfx="25610" />
+			<object type="Server.Items.FishingPole" gfx="26118" />
+			<object type="Server.Items.FletcherTools" gfx="26361" />
+			<object type="Server.Items.GraveSpade" gfx="26120" />
+			<object type="Server.Items.Hatchet" gfx="3907" />
+			<object type="Server.Items.IronIngot" gfx="7154" />
+			<object type="Server.Items.Kindling" gfx="3553" />
+			<object type="Server.Items.LeatherworkingTools" gfx="26362" hue="2913"  />
+			<object type="Server.Items.Lockpick" gfx="5372" />
+			<object type="Server.Items.MalletAndChisel" gfx="12656" />
+			<object type="Server.Items.MapmakersPen" gfx="12654" />
+			<object type="Server.Items.Monocle" gfx="12655" />
+			<object type="Server.Items.MortarPestle" gfx="26374" />
+			<object type="Server.Items.Pickaxe" gfx="3718" />
+			<object type="Server.Items.PolishBoneBrush" gfx="4977" />
+			<object type="Server.Items.ProspectorsTool" gfx="4020" />
+			<object type="Server.Items.RecallRune" gfx="7956" />
+			<object type="Server.Items.RepairDeed" gfx="5360" hue="444" />
+			<object type="Server.Items.Runebook" gfx="3901" />
+			<object type="Server.Items.ScalingTools" gfx="26372" />
+			<object type="Server.Items.Scissors" gfx="3999" />
+			<object type="Server.Items.ScribesPen" gfx="12653" />
+			<object type="Server.Items.SewingKit" gfx="19585" />
+			<object type="Server.Items.SkinningKnifeTool" gfx="3780" />
+			<object type="Server.Items.SmallTent" gfx="6420" hue="2418"/>
+			<object type="Server.Items.SmithHammer" gfx="4020" />
+			<object type="Server.Items.SmokeBomb" gfx="10248" />
+			<object type="Server.Items.Spade" gfx="3897" />
+			<object type="Server.Items.Spyglass" gfx="5365" />
+			<object type="Server.Items.TenFootPole" gfx="3722" />
+			<object type="Server.Items.TinkerTools" gfx="26376" />
+			<object type="Server.Items.TrapKit" gfx="7867" />
+			<object type="Server.Items.UndertakerKit" gfx="26139" />
+			<object type="Server.Items.WaxingPot" gfx="5163" hude="1651"/>
+			<object type="Server.Items.WitchCauldron" gfx="25611" />
+			<object type="Server.Items.WoodworkingTools" gfx="20851" />
+			<object type="Server.Items.TomeOfWands" gfx="11127" />
 		</category>
 	</category>
 	<category title="Mobiles">
@@ -1763,6 +1900,9 @@
 				<object type="Server.Mobiles.HordeMinion" gfx="9745" />
 				<object type="Server.Mobiles.VampireBat" gfx="9777" />
 				<object type="Server.Mobiles.WailingBanshee" gfx="9770" />
+			</category>
+			<category title="Animals">
+				<object type="Server.Mobiles.Alligator" gfx="8497" />
 			</category>
 			<category title="Champions">
 				<object type="Server.Mobiles.Barracoon" gfx="8454" hue="1004" />
@@ -1776,47 +1916,61 @@
 			<category title="Daemons">
 				<object type="Server.Mobiles.Balron" gfx="9606" />
 				<object type="Server.Mobiles.Daemon" gfx="9604" />
+				<object type="Server.Mobiles.SummonedDaemon" gfx="9604" />
+				<object type="Server.Mobiles.AbysmalDaemon" gfx="9606" />
 			</category>
 			<category title="Dragons &amp; Wyrms">
 				<object type="Server.Mobiles.AncientWyrm" gfx="8406" />
 				<object type="Server.Mobiles.Drake" gfx="8406" />
-				<object type="Server.Mobiles.SerpentineDragon" gfx="8406" />
 				<object type="Server.Mobiles.ShadowWyrm" gfx="8406" />
 				<object type="Server.Mobiles.SkeletalDragon" gfx="8406" />
+				<object type="Server.Mobiles.AbysmalDrake" gfx="8406" />
+				<object type="Server.Mobiles.AncientDrake" gfx="8406" />
 			</category>
 			<category title="Elementals">
-				<object type="Server.Mobiles.AgapiteElemental" gfx="8407" />
-				<object type="Server.Mobiles.AirElemental" gfx="9687" />
-				<object type="Server.Mobiles.BloodElemental" gfx="9688" />
-				<object type="Server.Mobiles.BronzeElemental" gfx="8407" />
-				<object type="Server.Mobiles.CopperElemental" gfx="8407" />
-				<object type="Server.Mobiles.DullCopperElemental" gfx="8407" />
-				<object type="Server.Mobiles.EarthElemental" gfx="8407" />
-				<object type="Server.Mobiles.FireElemental" gfx="9689" />
-				<object type="Server.Mobiles.GoldenElemental" gfx="8407" />
-				<object type="Server.Mobiles.IceElemental" gfx="9690" />
-				<object type="Server.Mobiles.PoisonElemental" gfx="9691" />
-				<object type="Server.Mobiles.ShadowIronElemental" gfx="8407" />
-				<object type="Server.Mobiles.SnowElemental" gfx="9692" />
-				<object type="Server.Mobiles.ToxicElemental" gfx="9686" />
-				<object type="Server.Mobiles.ValoriteElemental" gfx="8407" />
-				<object type="Server.Mobiles.VeriteElemental" gfx="8407" />
-				<object type="Server.Mobiles.WaterElemental" gfx="9693" />
+				<object type="Server.Mobiles.AgapiteElemental" gfx="8407" hue="2425" />
+				<object type="Server.Mobiles.AirElemental" gfx="8429" />
+				<object type="Server.Mobiles.BloodElemental" gfx="8459" hue="2466"/>
+				<object type="Server.Mobiles.BronzeElemental" gfx="8407" hue="2418"/>
+				<object type="Server.Mobiles.CopperElemental" gfx="8407" hue="1358"/>
+				<object type="Server.Mobiles.DullCopperElemental" gfx="8407" hue="2419" />
+				<object type="Server.Mobiles.EarthElemental" gfx="8407" hue="2913" />
+				<object type="Server.Mobiles.FireElemental" gfx="8435" />
+				<object type="Server.Mobiles.GoldenElemental" gfx="8407"  hue="2213"/>
+				<object type="Server.Mobiles.IceElemental" gfx="8407" hue="2803" />
+				<object type="Server.Mobiles.PoisonElemental" gfx="8429" hue="67" />
+				<object type="Server.Mobiles.ShadowIronElemental" gfx="8407" hue="2406" />
+				<object type="Server.Mobiles.SnowElemental" gfx="8407" hue="2819" />
+				<object type="Server.Mobiles.SummonedEarthElemental" gfx="8407" hue="2913" />
+				<object type="Server.Mobiles.SummonedFireElemental" gfx="8435" />
+				<object type="Server.Mobiles.SummonedWaterElemental" gfx="8459" />
+				<object type="Server.Mobiles.ToxicElemental" gfx="8459" hue="2897" />
+				<object type="Server.Mobiles.ValoriteElemental" gfx="8407" hue="2219" />
+				<object type="Server.Mobiles.VeriteElemental"  gfx="8407" hue="2207" />
+				<object type="Server.Mobiles.WaterElemental" gfx="8459" hue="2877"  />
+				<object type="Server.Mobiles.SummonedAirElemental" gfx="8429"  />
 			</category>
 			<category title="Gargoyles">
 				<object type="Server.Mobiles.FireGargoyle" gfx="9613" />
 				<object type="Server.Mobiles.Gargoyle" gfx="8409" />
 				<object type="Server.Mobiles.StoneGargoyle" gfx="9614" />
+				<object type="Server.Mobiles.AncientGargoyle" gfx="8409"  />
 			</category>
 			<category title="Harpies">
 				<object type="Server.Mobiles.Harpy" gfx="8412" />
 				<object type="Server.Mobiles.StoneHarpy" gfx="9620" />
 			</category>
 			<category title="Humans">
-				<object type="Server.Mobiles.Brigand" gfx="8454" hue="1021" />
+				<object type="Server.Mobiles.Brigand" gfx="8454" />
 				<object type="Server.Mobiles.EvilMage" gfx="9610" />
-				<object type="Server.Mobiles.EvilMageLord" gfx="9611" />
-				<object type="Server.Mobiles.Executioner" gfx="8455" hue="1042" />
+				<object type="Server.Mobiles.EvilMageLord" gfx="9610" />
+				<object type="Server.Mobiles.Executioner" gfx="8455"  />
+				<object type="Server.Mobiles.GolemController" gfx="8454" />
+				<object type="Server.Mobiles.RestlessSoul" gfx="8455"  />
+				<object type="Server.Mobiles.Savage" gfx="8454" />
+				<object type="Server.Mobiles.SavageRider" gfx="8455" />
+				<object type="Server.Mobiles.SavageShaman" gfx="8454" />
+				<object type="Server.Mobiles.AITester" gfx="8455" />
 			</category>
 			<category title="Lizards">
 				<object type="Server.Mobiles.LavaLizard" gfx="8497" hue="1643" />
@@ -1840,6 +1994,8 @@
 				<object type="Server.Mobiles.OgreLord" gfx="9640" />
 				<object type="Server.Mobiles.Titan" gfx="9677" />
 				<object type="Server.Mobiles.Troll" gfx="8425" />
+				<object type="Server.Mobiles.AbysmalOgre" gfx="8415" />
+				<object type="Server.Mobiles.AncientEttin" gfx="8408" />
 			</category>
 			<category title="Ophidians">
 				<object type="Server.Mobiles.OphidianArchmage" gfx="9643" />
@@ -1867,6 +2023,7 @@
 				<object type="Server.Mobiles.Reaper" gfx="8442" />
 				<object type="Server.Mobiles.SwampTentacle" gfx="9672" />
 				<object type="Server.Mobiles.WhippingVine" gfx="9602" hue="2129" />
+				<object type="Server.Mobiles.AncientReaper" gfx="8442" />
 			</category>
 			<category title="Ratmen">
 				<object type="Server.Mobiles.Ratman" gfx="9655" />
@@ -1894,39 +2051,38 @@
 				<object type="Server.Mobiles.TerathanWarrior" gfx="9676" />
 			</category>
 			<category title="Uncategorized">
-				<object type="Server.Mobiles.Actor" gfx="8455" hue="1049" />
 				<object type="Server.Mobiles.AntLion" gfx="9743" />
-				<object type="Server.Mobiles.Crane" gfx="10084" />
 				<object type="Server.Mobiles.DarkWisp" gfx="8448" />
 				<object type="Server.Mobiles.DeathwatchBeetle" gfx="10085" />
 				<object type="Server.Mobiles.DeathwatchBeetleHatchling" gfx="10085" />
-				<object type="Server.Mobiles.Efreet" gfx="9616" />
-				<object type="Server.Mobiles.ElderGazer" gfx="9615" />
-				<object type="Server.Mobiles.Gazer" gfx="9615" />
+				<object type="Server.Mobiles.Efreet" gfx="8429" hue="1654" />
+				<object type="Server.Mobiles.ElderGazer" gfx="8436" />
+				<object type="Server.Mobiles.Gazer" gfx="8436" />
 				<object type="Server.Mobiles.GiantBlackWidow" gfx="9667" />
 				<object type="Server.Mobiles.GiantIceWorm" gfx="9664" />
 				<object type="Server.Mobiles.Golem" gfx="9744" />
-				<object type="Server.Mobiles.GolemController" gfx="8454" hue="1109" />
 				<object type="Server.Mobiles.Kraken" gfx="9634" />
 				<object type="Server.Mobiles.Leviathan" gfx="9634" hue="1153" />
-				<object type="Server.Mobiles.Phoenix" gfx="8477" hue="1652" />
-				<object type="Server.Mobiles.RestlessSoul" gfx="8454" hue="1107" />
+				<object type="Server.Mobiles.Phoenix" gfx="8434" hue="2931" />
 				<object type="Server.Mobiles.RevenantLion" gfx="10094" />
 				<object type="Server.Mobiles.RuneBeetle" gfx="10095" />
-				<object type="Server.Mobiles.Savage" gfx="8455" />
-				<object type="Server.Mobiles.SavageRider" gfx="8454" />
-				<object type="Server.Mobiles.SavageShaman" gfx="8454" />
 				<object type="Server.Mobiles.Scorpion" gfx="9657" />
 				<object type="Server.Mobiles.ShadowFiend" gfx="9631" />
 				<object type="Server.Mobiles.ShadowWisp" gfx="8448" />
 				<object type="Server.Mobiles.Succubus" gfx="1" />
-				<object type="Server.Mobiles.SummonedAirElemental" gfx="9687" />
-				<object type="Server.Mobiles.SummonedDaemon" gfx="9604" />
-				<object type="Server.Mobiles.SummonedEarthElemental" gfx="8407" />
-				<object type="Server.Mobiles.SummonedFireElemental" gfx="9689" />
-				<object type="Server.Mobiles.SummonedWaterElemental" gfx="9693" />
-				<object type="Server.Mobiles.TropicalBird" gfx="8474" hue="2105" />
 				<object type="Server.Mobiles.VorpalBunny" gfx="8485" hue="1152" />
+				<object type="Server.Mobiles.AbrozChieftain"  />
+				<object type="Server.Mobiles.AbrozShaman"  />
+				<object type="Server.Mobiles.AbrozWarrior"  />
+				<object type="Server.Mobiles.AbyssCrawler"  />
+				<object type="Server.Mobiles.AbyssGiant"  />
+				<object type="Server.Mobiles.AbysmalOgre"  />
+				<object type="Server.Mobiles.AcidPuddle"  />
+				<object type="Server.Mobiles.Alien"  />
+				<object type="Server.Mobiles.AlienSmall"  />
+				<object type="Server.Mobiles.AlienSpider"  />
+				<object type="Server.Mobiles.AncientCyclops"  />
+				<object type="Server.Mobiles.AncientFleshGolem"  />
 			</category>
 			<category title="Undead">
 				<object type="Server.Mobiles.AncientLich" gfx="9637" />
@@ -1956,10 +2112,34 @@
 			<object type="Server.Mobiles.EtherealWarrior" gfx="9609" />
 			<object type="Server.Mobiles.Pixie" gfx="9654" />
 			<object type="Server.Mobiles.Wisp" gfx="8448" />
+			<object type="Server.Mobiles.SerpentineDragon" gfx="8406" />
+			<object type="Server.Mobiles.AdventurerEast" gfx="8455" />
+			<object type="Server.Mobiles.Adventurers" gfx="8454" />
+			<object type="Server.Mobiles.AncientEnt" />
+		</category>
+		<category title="Mounts">
+			<object type="Server.Mobiles.Beetle" gfx="9743" />
+			<object type="Server.Mobiles.DesertOstard" gfx="9650" />
+			<object type="Server.Mobiles.FireBeetle" gfx="10268" hue="1161" />
+			<object type="Server.Mobiles.FireSteed" gfx="8689" />
+			<object type="Server.Mobiles.ForestOstard" gfx="9652" hue="2214" />
+			<object type="Server.Mobiles.FrenziedOstard" gfx="9651" hue="1109" />
+			<object type="Server.Mobiles.HellSteed" gfx="9751" />
+			<object type="Server.Mobiles.Horse" gfx="9626" />
+			<object type="Server.Mobiles.Kirin" gfx="9632" />
+			<object type="Server.Mobiles.Nightmare" gfx="9628" />
+			<object type="Server.Mobiles.RidableLlama" gfx="8438" />
+			<object type="Server.Mobiles.Ridgeback" gfx="9749" />
+			<object type="Server.Mobiles.SavageRidgeback" gfx="9749" />
+			<object type="Server.Mobiles.SeaHorse" gfx="9658" />
+			<object type="Server.Mobiles.SilverSteed" gfx="9629" />
+			<object type="Server.Mobiles.SkeletalMount" gfx="9751" />
+			<object type="Server.Mobiles.SwampDragon" gfx="9753" hue="2129" />
+			<object type="Server.Mobiles.Unicorn" gfx="9678" />
+			<object type="Server.Mobiles.AncientNightmareRiding"  />
 		</category>
 		<category title="Neutral">
 			<category title="Animals">
-				<object type="Server.Mobiles.Alligator" gfx="8497" />
 				<object type="Server.Mobiles.Bird" gfx="8474" hue="2103" />
 				<object type="Server.Mobiles.BlackBear" gfx="8472" />
 				<object type="Server.Mobiles.Boar" gfx="8449" />
@@ -1995,49 +2175,31 @@
 				<object type="Server.Mobiles.TimberWolf" gfx="9683" />
 				<object type="Server.Mobiles.Walrus" gfx="8447" />
 				<object type="Server.Mobiles.WhiteWolf" gfx="9682" />
+				<object type="Server.Mobiles.TropicalBird" gfx="8474" hue="2105" />
 			</category>
 			<category title="Guildmasters">
-				<object type="Server.Mobiles.BardGuildmaster" gfx="8454" hue="1027" />
-				<object type="Server.Mobiles.BlacksmithGuildmaster" gfx="8455" hue="1019" />
-				<object type="Server.Mobiles.FisherGuildmaster" gfx="8455" hue="1015" />
-				<object type="Server.Mobiles.HealerGuildmaster" gfx="8455" hue="1015" />
-				<object type="Server.Mobiles.MageGuildmaster" gfx="8455" hue="1030" />
-				<object type="Server.Mobiles.MerchantGuildmaster" gfx="8454" hue="1048" />
-				<object type="Server.Mobiles.MinerGuildmaster" gfx="8454" hue="1055" />
-				<object type="Server.Mobiles.RangerGuildmaster" gfx="8455" hue="1003" />
-				<object type="Server.Mobiles.TailorGuildmaster" gfx="8454" hue="1042" />
-				<object type="Server.Mobiles.ThiefGuildmaster" gfx="8454" hue="1049" />
-				<object type="Server.Mobiles.TinkerGuildmaster" gfx="8455" hue="1006" />
-				<object type="Server.Mobiles.WarriorGuildmaster" gfx="8454" hue="1003" />
+				<object type="Server.Mobiles.BardGuildmaster" gfx="8454" />
+				<object type="Server.Mobiles.BlacksmithGuildmaster" gfx="8455"  />
+				<object type="Server.Mobiles.FisherGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.HealerGuildmaster" gfx="8455"  />
+				<object type="Server.Mobiles.MageGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.MerchantGuildmaster" gfx="8455"/>
+				<object type="Server.Mobiles.MinerGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.RangerGuildmaster" gfx="8455"  />
+				<object type="Server.Mobiles.TailorGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.ThiefGuildmaster" gfx="8455"  />
+				<object type="Server.Mobiles.TinkerGuildmaster" gfx="8454"  />
+				<object type="Server.Mobiles.WarriorGuildmaster" gfx="8455"  />
+				<object type="Server.Mobiles.AlchemistGuildmaster" gfx="8454"  />
 			</category>
 			<category title="Healers">
-				<object type="Server.Mobiles.EvilHealer" gfx="8455" hue="1027" />
-				<object type="Server.Mobiles.Healer" gfx="8455" hue="1004" />
-				<object type="Server.Mobiles.WanderingHealer" gfx="8455" hue="1011" />
+				<object type="Server.Mobiles.EvilHealer" gfx="8455"  />
+				<object type="Server.Mobiles.Healer" gfx="8454"  />
+				<object type="Server.Mobiles.WanderingHealer" gfx="8455"  />
 			</category>
-			<category title="Llamas &amp; Pack Animals">
+			<category title="Pack Animals">
 				<object type="Server.Mobiles.PackHorse" gfx="8486" />
 				<object type="Server.Mobiles.PackLlama" gfx="8487" />
-			</category>
-			<category title="Mounts">
-				<object type="Server.Mobiles.Beetle" gfx="9743" />
-				<object type="Server.Mobiles.DesertOstard" gfx="9650" />
-				<object type="Server.Mobiles.FireBeetle" gfx="10268" hue="1161" />
-				<object type="Server.Mobiles.FireSteed" gfx="8689" />
-				<object type="Server.Mobiles.ForestOstard" gfx="9652" hue="2214" />
-				<object type="Server.Mobiles.FrenziedOstard" gfx="9651" hue="1109" />
-				<object type="Server.Mobiles.HellSteed" gfx="9751" />
-				<object type="Server.Mobiles.Horse" gfx="9626" />
-				<object type="Server.Mobiles.Kirin" gfx="9632" />
-				<object type="Server.Mobiles.Nightmare" gfx="9628" />
-				<object type="Server.Mobiles.RidableLlama" gfx="8438" />
-				<object type="Server.Mobiles.Ridgeback" gfx="9749" />
-				<object type="Server.Mobiles.SavageRidgeback" gfx="9749" />
-				<object type="Server.Mobiles.SeaHorse" gfx="9658" />
-				<object type="Server.Mobiles.SilverSteed" gfx="9629" />
-				<object type="Server.Mobiles.SkeletalMount" gfx="9751" />
-				<object type="Server.Mobiles.SwampDragon" gfx="9753" hue="2129" />
-				<object type="Server.Mobiles.Unicorn" gfx="9678" />
 			</category>
 			<category title="Vendors">
 				<object type="Server.Mobiles.Alchemist" gfx="8454" hue="1038" />
@@ -2089,6 +2251,18 @@
 				<object type="Server.Mobiles.Waiter" gfx="8455" hue="1017" />
 				<object type="Server.Mobiles.Weaponsmith" gfx="8455" hue="1038" />
 				<object type="Server.Mobiles.Weaver" gfx="8455" hue="1023" />
+			</category>
+			<category title="Human">
+				<object type="Server.Mobiles.Actor" gfx="8454" />
+				<object type="Server.Mobiles.AdventurerNorth" gfx="8454" />
+				<object type="Server.Mobiles.AdventurerSouth" gfx="8455" />
+				<object type="Server.Mobiles.AdventurerWest" gfx="8454" />
+			</category>
+			<category title="Uncategorized">
+				<object type="Server.Mobiles.Crane" />
+				<object type="Server.Mobiles.AerialServant" />
+				<object type="Server.Mobiles.Afreet" />
+				<object type="Server.Mobiles.AlbinoBat" />
 			</category>
 		</category>
 	</category>

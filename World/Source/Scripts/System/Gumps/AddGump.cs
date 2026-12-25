@@ -19,9 +19,15 @@ namespace Server.Gumps
 		private const int PreviewEvenX = 315;
 		private const int PreviewOddX = 370;
 
+		// 自行開關搜尋範圍
+		private static bool enableItem = true;
+		private static bool enableMobile = true;
+
 		private string m_SearchString;
 		private Type[] m_SearchResults;
 		private int m_Page;
+		private bool m_EnableItem;
+		private bool m_EnableMobile;
 
 		public static void Initialize()
 		{
@@ -47,17 +53,24 @@ namespace Server.Gumps
 			}
 			else
 			{
-				types = Match( val ).ToArray();
+				types = Match( val, enableItem, enableMobile ).ToArray();
 				explicitSearch = true;
 			}
 
-			e.Mobile.SendGump( new AddGump( e.Mobile, val, 0, types, explicitSearch ) );
+			e.Mobile.SendGump( new AddGump( e.Mobile, val, 0, types, explicitSearch, enableItem, enableMobile ) );
 		}
 
-		public AddGump( Mobile from, string searchString, int page, Type[] searchResults, bool explicitSearch ) : base( 50, 50 )
+		public AddGump( Mobile from, string searchString, int page, Type[] searchResults, bool explicitSearch )
+			: this( from, searchString, page, searchResults, explicitSearch, enableItem, enableMobile )
+		{
+		}
+
+		public AddGump( Mobile from, string searchString, int page, Type[] searchResults, bool explicitSearch, bool useItem, bool useMobile ) : base( 50, 50 )
 		{
 			m_SearchString = searchString;
 			m_SearchResults = searchResults;
+			m_EnableItem = useItem;
+			m_EnableMobile = useMobile;
 
 			int totalResults = searchResults != null ? searchResults.Length : 0;
 			int totalPages = Math.Max( 1, (totalResults + EntriesPerPage - 1) / EntriesPerPage );
@@ -221,9 +234,10 @@ namespace Server.Gumps
 						}
 						else
 						{
-							itemID = ShrinkTable.Lookup( temp );
-							if ( itemID <= 1 )
-								itemID = 0x20CD; // 查無對應縮小圖示時的備用圖示
+							// itemID = ShrinkTable.Lookup( temp );
+							// if ( itemID <= 1 )
+							// 	itemID = 0x20CD; // 查無對應縮小圖示時的備用圖示
+							
 						}
 
 						return itemID > 1;
@@ -245,9 +259,9 @@ namespace Server.Gumps
 
 		private static Type typeofItem = typeof( Item ), typeofMobile = typeof( Mobile );
 
-		private static void Match( string match, Type[] types, List<Type> results )
+		private static void Match( string match, Type[] types, List<Type> results, bool useItem, bool useMobile )
 		{
-			if ( match.Length == 0 )
+			if ( match.Length == 0 || ( !useItem && !useMobile ) )
 				return;
 
 			match = match.ToLower();
@@ -256,7 +270,9 @@ namespace Server.Gumps
 			{
 				Type t = types[i];
 
-				if ( (typeofMobile.IsAssignableFrom( t ) || typeofItem.IsAssignableFrom( t )) && t.Name.ToLower().IndexOf( match ) >= 0 && !results.Contains( t ) )
+				bool isAllowedType = ( useMobile && typeofMobile.IsAssignableFrom( t ) ) || ( useItem && typeofItem.IsAssignableFrom( t ) );
+
+				if ( isAllowedType && t.Name.ToLower().IndexOf( match ) >= 0 && !results.Contains( t ) )
 				{
 					ConstructorInfo[] ctors = t.GetConstructors();
 
@@ -274,6 +290,11 @@ namespace Server.Gumps
 
 		public static List<Type> Match( string match )
 		{
+			return Match( match, enableItem, enableMobile );
+		}
+
+		public static List<Type> Match( string match, bool useItem, bool useMobile )
+		{
 			List<Type> results = new List<Type>();
 			Type[] types;
 
@@ -282,11 +303,11 @@ namespace Server.Gumps
 			for ( int i = 0; i < asms.Length; ++i )
 			{
 				types = ScriptCompiler.GetTypeCache( asms[i] ).Types;
-				Match( match, types, results );
+				Match( match, types, results, useItem, useMobile );
 			}
 
 			types = ScriptCompiler.GetTypeCache( Core.Assembly ).Types;
-			Match( match, types, results );
+			Match( match, types, results, useItem, useMobile );
 
 			results.Sort( new TypeNameComparer() );
 
@@ -307,13 +328,17 @@ namespace Server.Gumps
 			private Type[] m_SearchResults;
 			private string m_SearchString;
 			private int m_Page;
+			private bool m_EnableItem;
+			private bool m_EnableMobile;
 
-			public InternalTarget( Type type, Type[] searchResults, string searchString, int page ) : base( -1, true, TargetFlags.None )
+			public InternalTarget( Type type, Type[] searchResults, string searchString, int page, bool useItem, bool useMobile ) : base( -1, true, TargetFlags.None )
 			{
 				m_Type = type;
 				m_SearchResults = searchResults;
 				m_SearchString = searchString;
 				m_Page = page;
+				m_EnableItem = useItem;
+				m_EnableMobile = useMobile;
 			}
 
 			protected override void OnTarget( Mobile from, object o )
@@ -329,14 +354,14 @@ namespace Server.Gumps
 
 					Server.Commands.Add.Invoke( from, new Point3D( p ), new Point3D( p ), new string[]{ m_Type.Name } );
 
-					from.Target = new InternalTarget( m_Type, m_SearchResults, m_SearchString, m_Page );
+					from.Target = new InternalTarget( m_Type, m_SearchResults, m_SearchString, m_Page, m_EnableItem, m_EnableMobile );
 				}
 			}
 
 			protected override void OnTargetCancel( Mobile from, TargetCancelType cancelType )
 			{
 				if ( cancelType == TargetCancelType.Canceled )
-					from.SendGump( new AddGump( from, m_SearchString, m_Page, m_SearchResults, true ) );
+					from.SendGump( new AddGump( from, m_SearchString, m_Page, m_SearchResults, true, m_EnableItem, m_EnableMobile ) );
 			}
 		}
 
@@ -354,11 +379,11 @@ namespace Server.Gumps
 					if ( match.Length < keywordMinLength )
 					{
 						from.SendMessage( "Invalid search string." );
-						from.SendGump( new AddGump( from, match, m_Page, m_SearchResults, false ) );
+						from.SendGump( new AddGump( from, match, m_Page, m_SearchResults, false, m_EnableItem, m_EnableMobile ) );
 					}
 					else
 					{
-						from.SendGump( new AddGump( from, match, 0, Match( match ).ToArray(), true ) );
+						from.SendGump( new AddGump( from, match, 0, Match( match, enableItem, enableMobile ).ToArray(), true, enableItem, enableMobile ) );
 					}
 
 					break;
@@ -366,14 +391,14 @@ namespace Server.Gumps
 				case 2: // Previous page
 				{
 					if ( m_Page > 0 )
-						from.SendGump( new AddGump( from, m_SearchString, m_Page - 1, m_SearchResults, true ) );
+						from.SendGump( new AddGump( from, m_SearchString, m_Page - 1, m_SearchResults, true, m_EnableItem, m_EnableMobile ) );
 
 					break;
 				}
 				case 3: // Next page
 				{
 					if ( ((m_Page + 1) * EntriesPerPage) < m_SearchResults.Length )
-						from.SendGump( new AddGump( from, m_SearchString, m_Page + 1, m_SearchResults, true ) );
+						from.SendGump( new AddGump( from, m_SearchString, m_Page + 1, m_SearchResults, true, m_EnableItem, m_EnableMobile ) );
 
 					break;
 				}
@@ -384,7 +409,7 @@ namespace Server.Gumps
 					if ( index >= 0 && index < m_SearchResults.Length )
 					{
 						from.SendMessage( "Where do you wish to place this object? <ESC> to cancel." );
-						from.Target = new InternalTarget( m_SearchResults[index], m_SearchResults, m_SearchString, m_Page );
+						from.Target = new InternalTarget( m_SearchResults[index], m_SearchResults, m_SearchString, m_Page, m_EnableItem, m_EnableMobile );
 					}
 
 					break;

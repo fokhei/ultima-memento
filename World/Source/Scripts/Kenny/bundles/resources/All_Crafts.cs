@@ -50,6 +50,7 @@ namespace Server.Items
                 DropItem(new SpoolOfThread(amount));
                 DropItem(new Wool{ Amount = amount });
                 DropItem(new Cotton{ Amount = amount });
+                DropItem(new Flax{ Amount = amount });
 
 
 

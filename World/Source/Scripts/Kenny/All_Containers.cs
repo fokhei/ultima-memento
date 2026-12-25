@@ -276,7 +276,6 @@ namespace Server.Items
                 DropItem(new TallCabinet());
                 DropItem(new TavernCrate());
                 DropItem(new TinkerCrate());
-                DropItem(new TrashBarrel());
                 DropItem(new TreasureCrate());
                 DropItem(new VirtueStoneChest());
                 DropItem(new WitchPouch());

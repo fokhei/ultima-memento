@@ -75,6 +75,8 @@ namespace Server.Items
                 DropItem(new SkinnedDeerArtifact());
                 DropItem(new SkinnedGoatArtifact());
                 DropItem(new Torso());
+                DropItem(new halloween_shackles());
+                DropItem(new TormentedChains());
 
                 m_Opened = true;
             }

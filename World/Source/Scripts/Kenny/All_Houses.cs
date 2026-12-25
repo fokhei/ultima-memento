@@ -53,6 +53,7 @@ namespace Server.Items
 
                 DropItem(new BarkeepContract());
 
+
                 m_Opened = true;
             }
 

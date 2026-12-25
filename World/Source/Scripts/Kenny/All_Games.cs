@@ -55,6 +55,7 @@ namespace Server.Items
                 DropItem(new tarotpoker());
                 DropItem(new EverlastingLoaf());
                 DropItem(new EverlastingBottle());
+                DropItem(new LiarsDice());
                 m_Opened = true;
             }
 

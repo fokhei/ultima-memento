@@ -74,7 +74,7 @@ namespace Server.Items
                 }
 
               
-            
+                DropItem(new SmallStatueDragon());
 
                 m_Opened = true;
             }

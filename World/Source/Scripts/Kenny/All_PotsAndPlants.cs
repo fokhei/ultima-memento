@@ -71,7 +71,6 @@ namespace Server.Items
                 DropItem(new SmallEmptyPot());
                 DropItem(new Vines());
                 DropItem(new WhitePoinsettia());
-                DropItem(new WhitePoinsettia());
                 DropItem(new WreathAddon());
 
                 DropItem(new RockArtifact());

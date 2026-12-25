@@ -116,7 +116,11 @@ namespace Server.Mobiles
 
 		public override void OnThink()
 		{
-			if ( !CantWalk && Combatant == null && !Hidden ) // DIVE UNDER GROUND AND WAIT FOR VICTIM
+
+			this.avoidNoHome();
+
+
+            if ( !CantWalk && Combatant == null && !Hidden ) // DIVE UNDER GROUND AND WAIT FOR VICTIM
 			{
 				bool dive = true;
 

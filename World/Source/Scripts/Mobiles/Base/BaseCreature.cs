@@ -1853,6 +1853,12 @@ namespace Server.Mobiles
 				if ( m.Z < 0 ) // JUMP NEAR A BOAT
 				{
 					Point3D loc = Server.Misc.Worlds.GetBoatWater( m.X, m.Y, m.Z, m.Map, 4 );
+					
+					// Console.WriteLine("change location case 1----------");
+					// Console.WriteLine(Serial);
+					// Console.WriteLine(Name);
+					// Console.WriteLine(loc);
+					
 					this.Location = loc;
 					this.PlaySound( 0x026 );
 					Effects.SendLocationEffect( loc, this.Map, 0x23B2, 16 );
@@ -4058,6 +4064,12 @@ namespace Server.Mobiles
 				this.Home = this.Location; // SO THEY KNOW WHERE TO GO BACK TO
 				from.PlaySound( 0x026 );
 				Effects.SendLocationEffect( from.Location, from.Map, 0x23B2, 16 );
+
+				// Console.WriteLine("change location case 2----------");
+				// Console.WriteLine(Serial);
+				// Console.WriteLine(Name);
+				// Console.WriteLine(from.Location);
+
 				this.Location = from.Location;
 				this.Warmode = true;
 				this.Combatant = from;
@@ -9367,6 +9379,15 @@ namespace Server.Mobiles
 			if ( GetMaster() is PlayerMobile && NameHue > 0 && !( this is HenchmanMonster || this is HenchmanFighter || this is HenchmanWizard || this is HenchmanArcher ) ){ NameHue = -1; }
 		}
 
+
+		public void avoidNoHome()
+		{
+            if (this.Home == Point3D.Zero && this.Location != Point3D.Zero)
+            {
+                this.Home = this.Location;
+            }
+        }
+
 		public virtual void OnThink()
 		{
 			if ( EmoteHue > 10000 )
@@ -9491,12 +9512,14 @@ namespace Server.Mobiles
 				}
 			}
 
+			//Console.WriteLine("----- onThink");
+			//Console.WriteLine(Serial);
+			//Console.WriteLine(Name);
+			//Console.WriteLine(Location);
+			//Console.WriteLine(Home);
+			//Console.WriteLine(this.Home == Point3D.Zero);
 
-
-			if (this.Home == Point3D.Zero && this.Location!= Point3D.Zero)
-			{
-				this.Home = this.Location;
-            }
+			this.avoidNoHome();
 
             if ((this is TownGuards || (this is BaseVendor && this.WhisperHue != 999 && !((this.GetType()).IsAssignableFrom(typeof(PlayerVendor))) && !(this is PlayerBarkeeper))) // GUARDS/MERCHANTS SHOULD MOVE BACK TO THEIR POST
 				&&
@@ -9506,6 +9529,12 @@ namespace Server.Mobiles
 				&&
 				this.Title != "the wandering healer")
 			{
+				
+				// Console.WriteLine("change location case 3----------");
+				// Console.WriteLine(Serial);
+				// Console.WriteLine(Name);
+				// Console.WriteLine(this.Home);
+
 				this.Location = this.Home;
 			}
             else if ( WhisperHue == 999 && CanSwim && !(CanOnlyMoveOnSea()) && !CantWalk && Combatant == null && !Hidden && !Server.Mobiles.BasePirate.IsSailor( this ) ) // DIVE UNDER WATER AND WAIT FOR VICTIM
@@ -9528,12 +9557,24 @@ namespace Server.Mobiles
 
 					if ( loc.X == 0 && loc.Y == 0 && loc.Z == 0 )
 					{
+						// Console.WriteLine("change location case 4----------");
+						// Console.WriteLine(Serial);
+						// Console.WriteLine(Name);
+						// Console.WriteLine(this.Home);
+
 						this.Location = this.Home;
 						Effects.SendLocationParticles( EffectItem.Create( this.Location, this.Map, EffectItem.DefaultDuration ), 0x3728, 10, 10, 2023 );
 						this.PlaySound( 0x1FE );
 					}
 					else
 					{
+
+
+						// Console.WriteLine("change location case 5----------");
+						// Console.WriteLine(Serial);
+						// Console.WriteLine(Name);
+						// Console.WriteLine(loc);
+
 						this.Location = loc;
 						this.PlaySound( 0x026 );
 						Effects.SendLocationEffect( this.Location, this.Map, 0x23B2, 16 );
@@ -9595,6 +9636,13 @@ namespace Server.Mobiles
 					if ( escape )
 					{
 						Server.Items.DemonGate.MakeDemonGate( this );
+
+						// Console.WriteLine("change location case 6----------");
+						// Console.WriteLine(Serial);
+						// Console.WriteLine(Name);
+						// Console.WriteLine(this.Home);
+
+
 						this.Location = this.Home;
 						this.Warmode = false;
 						this.CantWalk = true;
@@ -9895,6 +9943,8 @@ namespace Server.Mobiles
 			}
 		}
 
+
+       
         #region Jako Taming
         private uint m_level = 1;
         protected virtual TimeSpan NextMateDelay(uint atLevel) { return (atLevel == AbsMaxLevel ? TimeSpan.FromDays(14) : TimeSpan.FromDays(7)); }
@@ -10307,4 +10357,5 @@ namespace Server.Mobiles
             }
 		}
 	}
+
 }

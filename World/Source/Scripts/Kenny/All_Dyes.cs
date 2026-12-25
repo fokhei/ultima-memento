@@ -48,6 +48,8 @@ namespace Server.Items
                 DropItem(new SpecialDyeTub());
                 DropItem(new StatuetteDyeTub());
                 DropItem(new WhiteDyeTub());
+                DropItem(new HueVacuumTube());
+                DropItem(new WandOfColors());
 
                 // random dyes source 
                 for (var i = 0; i < 3; i++)

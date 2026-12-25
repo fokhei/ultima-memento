@@ -105,6 +105,8 @@ namespace Server.Items
                 DropItem(new Whips());
                 DropItem(new WildStaff());
                 DropItem(new WizardWand());
+
+                DropItem(new RubyPickaxe());
                 m_Opened = true;
             }
 

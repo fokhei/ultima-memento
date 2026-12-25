@@ -28,25 +28,22 @@ namespace Server.Items
             {
 
                 int amount = 20;
+                
+                DropItem(new Arrow(amount));
                 DropItem(new Bandage(amount));
                 DropItem(new Bedroll());
                 DropItem(new Blowpipe());
+                DropItem(new Board{Amount = amount});
+                DropItem(new Bolt(amount));
                 DropItem(new CampersTent());
                 DropItem(new CarpenterTools());
-                DropItem(new Chainsaw());
                 DropItem(new CulinarySet());
                 DropItem(new DruidCauldron());
-                DropItem(new DungeonMastersGuide());
-                DropItem(new Dyes());
-                DropItem(new DyeTub());
-                DropItem(new FishingPole());
                 DropItem(new FishingPole());
                 DropItem(new FletcherTools());
-                DropItem(new GlassblowingBook());
                 DropItem(new GraveSpade());
                 DropItem(new Hatchet());
-                DropItem(new HousePlacementTool());
-                DropItem(new InteriorDecorator());
+                DropItem(new IronIngot(amount));
                 DropItem(new Kindling(amount));
                 DropItem(new LeatherworkingTools());
                 DropItem(new Lockpick(amount));
@@ -54,14 +51,10 @@ namespace Server.Items
                 DropItem(new MapmakersPen());
                 DropItem(new MasonryBook());
                 DropItem(new Monocle());
-                DropItem(new MonsterManual());
                 DropItem(new MortarPestle());
                 DropItem(new Pickaxe());
-                DropItem(new PlayersHandbook());
                 DropItem(new PolishBoneBrush());
-                DropItem(new PortableSmelter());
                 DropItem(new ProspectorsTool());
-                DropItem(new SandMiningBook());
                 DropItem(new ScalingTools());
                 DropItem(new Scissors());
                 DropItem(new ScribesPen());
@@ -69,22 +62,17 @@ namespace Server.Items
                 DropItem(new SkinningKnifeTool());
                 DropItem(new SmallTent());
                 DropItem(new SmithHammer());
+                DropItem(new SmokeBomb{Amount = amount});
                 DropItem(new Spade());
                 DropItem(new Spyglass());
-                DropItem(new StoneMiningBook());
                 DropItem(new TenFootPole());
                 DropItem(new TinkerTools());
                 DropItem(new TrapKit());
                 DropItem(new UndertakerKit());
                 DropItem(new WaxingPot());
-                DropItem(new WeaponEngravingTool());
                 DropItem(new WitchCauldron());
                 DropItem(new WoodworkingTools());
-                DropItem(new ArtifactManual());
-                DropItem(new PandorasBox());
-                DropItem(new SlaversNet());
-                
-                DropItem(new TaxidermyKit());
+                DropItem(new TomeOfWands());
 
 
                 m_Opened = true;

@@ -43,6 +43,7 @@ namespace Server.Items
                 DropItem(new GrizzledMareStatuette());
                 DropItem(new PaladinWarhorse());
                 DropItem(new Warhorse());
+                DropItem(new RideablePolarBear());
 
                 m_Opened = true;
             }

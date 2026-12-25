@@ -44,7 +44,9 @@ namespace Server.Items
                 DropItem(new MagicalShortbow());
                 DropItem(new MagicQuiver());
                 DropItem(new ManyArrows100());
+                DropItem(new ManyArrows1000());
                 DropItem(new ManyBolts100());
+                DropItem(new ManyBolts1000());
                 DropItem(new RepeatingCrossbow());
                 DropItem(new Shuriken());
                 DropItem(new ThrowingGloves());
