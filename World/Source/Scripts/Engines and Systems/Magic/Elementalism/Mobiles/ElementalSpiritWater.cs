@@ -6,7 +6,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a spirit corpse" )]
-	public class ElementalSpiritWater : BaseCreature
+	public class ElementalSpiritWater : ElementalismSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 

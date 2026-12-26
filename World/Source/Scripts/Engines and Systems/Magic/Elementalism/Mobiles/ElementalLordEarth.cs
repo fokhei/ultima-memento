@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an earth elemental corpse" )]
-	public class ElementalLordEarth : BaseCreature
+	public class ElementalLordEarth : ElementalismSummoned
 	{
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 45.0; } }

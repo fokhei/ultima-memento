@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fiend corpse" )]
-	public class ElementalFiendFire : BaseCreature
+	public class ElementalFiendFire : ElementalismSummoned
 	{
 		public override bool DeleteCorpseOnDeath{ get{ return true; } }
 		public override bool IsHouseSummonable { get { return true; } }

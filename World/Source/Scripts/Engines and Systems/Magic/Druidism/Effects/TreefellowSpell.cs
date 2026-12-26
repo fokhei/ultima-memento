@@ -106,7 +106,7 @@ namespace Server.Spells.Herbalist
 namespace Server.Mobiles
 {
 	[CorpseName( "a treant corpse" )]
-	public class SummonedTreefellow : BaseCreature
+	public class SummonedTreefellow : DruidSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return Summoned; } }
 		public override bool AlwaysAttackable{ get{ return true; } }

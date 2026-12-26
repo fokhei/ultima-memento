@@ -3,7 +3,7 @@ using Server.Mobiles;
 
 namespace Server.Mobiles
 {
-	public class ElementalSteed : BaseMount
+	public class ElementalSteed : NeturalMountable
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 		public override bool DeleteOnRelease{ get{ return true; } }

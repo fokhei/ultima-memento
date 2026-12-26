@@ -101,7 +101,7 @@ namespace Server.Spells.Magical
 namespace Server.Mobiles
 {
 	[CorpseName( "a serpent corpse" )]
-	public class SummonSnakes : BaseCreature
+	public class SummonSnakes : MiscSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return Summoned; } }
 		public override double DispelDifficulty { get { return 900.0; } }

@@ -1,6 +1,6 @@
 namespace Server.Mobiles
 {
-	public class Silvani : BaseCreature
+	public class Silvani : BaseGood
 	{
 		[Constructable]
 		public Silvani() : base(AIType.AI_Mage, FightMode.Evil, 18, 1, 0.1, 0.2)

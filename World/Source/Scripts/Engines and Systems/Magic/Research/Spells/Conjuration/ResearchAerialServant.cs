@@ -73,7 +73,7 @@ namespace Server.Spells.Research
 namespace Server.Mobiles 
 {
 	[CorpseName( "an elemental corpse" )] 
-	public class AerialServant : BaseCreature
+	public class AerialServant : ResearchSummoned
 	{
 		private DateTime m_NextTalking;
 		public DateTime NextTalking{ get{ return m_NextTalking; } set{ m_NextTalking = value; } }

@@ -6,7 +6,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a devil corpse" )]
-	public class DevilPact : BaseCreature
+	public class DevilPact : DeathKnightSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return Summoned; } }
 

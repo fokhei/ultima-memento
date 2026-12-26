@@ -57,7 +57,7 @@ namespace Server.Spells.Herbalist
 namespace Server.Mobiles
 {
 	[CorpseName( "a fairy corpse" )]
-	public class DruidFairy : BaseCreature
+	public class DruidFairy : DruidSummoned
 	{
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 45.0; } }
