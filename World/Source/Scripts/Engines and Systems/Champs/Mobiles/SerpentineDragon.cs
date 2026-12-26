@@ -1,7 +1,7 @@
 namespace Server.Mobiles
 {
 	[CorpseName("a dragon corpse")]
-	public class SerpentineDragon : BaseCreature
+	public class SerpentineDragon : BaseGood
 	{
 		[Constructable]
 		public SerpentineDragon() : base(AIType.AI_Mage, FightMode.Evil, 10, 1, 0.2, 0.4)

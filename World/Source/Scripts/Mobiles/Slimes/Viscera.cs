@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of viscera" )]
-	public class Viscera : BaseCreature
-	{
+	public class Viscera : EvilSlimy
+    {
 		[Constructable]
 		public Viscera () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{
