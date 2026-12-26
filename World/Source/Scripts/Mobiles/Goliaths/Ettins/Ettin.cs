@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ettin corpse" )]
-	public class Ettin : BaseCreature
-	{
+	public class Ettin : EvilGoliath
+    {
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

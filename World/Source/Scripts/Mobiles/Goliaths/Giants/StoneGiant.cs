@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a giant corpse" )]
-	public class StoneGiant : BaseCreature
-	{
+	public class StoneGiant : EvilGoliath
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.Dismount;
