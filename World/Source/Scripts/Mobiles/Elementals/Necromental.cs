@@ -9,8 +9,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of rocks" )]
-	public class Necromental : BaseCreature
-	{
+	public class Necromental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 120.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 

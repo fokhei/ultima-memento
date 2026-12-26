@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elemental corpse" )]
-	public class QuartzElemental : BaseCreature
-	{
+	public class QuartzElemental : EvilElemental
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

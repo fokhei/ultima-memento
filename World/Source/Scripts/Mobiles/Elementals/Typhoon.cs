@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dissipated typhoon" )]
-	public class Typhoon : BaseCreature
-	{
+	public class Typhoon : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 125.5; } }
 		public override double DispelFocus{ get{ return 40.0; } }
 

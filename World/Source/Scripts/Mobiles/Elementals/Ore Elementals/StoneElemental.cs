@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elemental corpse" )]
-	public class StoneElemental : BaseCreature
-	{
+	public class StoneElemental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 

@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Vulcrum's corpse" )]
-	public class Vulcrum : BaseCreature
-	{
+	public class Vulcrum : EvilElemental
+    {
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override bool HasBreath{ get{ return true; } }
 		public override void BreathDealDamage( Mobile target, int form ){ base.BreathDealDamage( target, 9 ); }

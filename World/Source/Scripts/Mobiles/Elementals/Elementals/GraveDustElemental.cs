@@ -6,8 +6,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of dust" )]
-	public class GraveDustElemental : BaseCreature
-	{
+	public class GraveDustElemental : EvilElemental
+    {
 		[Constructable]
 		public GraveDustElemental () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -6,8 +6,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a colossus corpse" )]
-	public class IceColossus : BaseCreature
-	{
+	public class IceColossus : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 120.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 

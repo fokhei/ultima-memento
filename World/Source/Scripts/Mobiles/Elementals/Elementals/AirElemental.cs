@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elemental corpse" )]
-	public class AirElemental : BaseCreature
-	{
+	public class AirElemental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 45.0; } }
 		public override int BreathPhysicalDamage{ get{ return 100; } }
