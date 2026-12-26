@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a troll corpse" )]
-	public class Troll : BaseCreature
-	{
+	public class Troll : EvilGoliath
+    {
 		[Constructable]
 		public Troll () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{
