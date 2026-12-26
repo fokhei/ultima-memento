@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gargoyle corpse" )]
-	public class MutantGargoyle : BaseCreature
-	{
+	public class MutantGargoyle : EvilGargoyle
+    {
 		[Constructable]
 		public MutantGargoyle() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{
