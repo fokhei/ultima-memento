@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Xurtzar's corpse" )]
-	public class Xurtzar : BaseCreature
-	{
+	public class Xurtzar : EvilDemon
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

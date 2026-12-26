@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a demon corpse" )]
-	public class Demon : BaseCreature
-	{
+	public class Demon : EvilDemon
+    {
 		public override double DispelDifficulty{ get{ return 110.0; } }
 		public override double DispelFocus{ get{ return 55.0; } }
 

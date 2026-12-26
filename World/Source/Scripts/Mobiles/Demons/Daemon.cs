@@ -12,8 +12,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "a daemon corpse" )]
-	public class Daemon : BaseCreature
-	{
+	public class Daemon : EvilDemon
+    {
 		public override double DispelDifficulty{ get{ return 125.0; } }
 		public override double DispelFocus{ get{ return 45.0; } }
 

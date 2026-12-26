@@ -8,7 +8,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a daemon corpse" )]
-	public class AbysmalDaemon : BaseCreature
+	public class AbysmalDaemon : EvilDemon
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{
