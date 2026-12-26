@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a cerberus corpse" )]
-	public class Cerberus : BaseCreature
+	public class Cerberus : EvilAnimal
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
