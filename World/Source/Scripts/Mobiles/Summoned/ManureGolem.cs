@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of manure" )]
-	public class ManureGolem : BaseCreature
+	public class ManureGolem : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath{ get{ return true; } }
 

@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a swarm of bugs" )]
-	public class Swarm : BaseCreature
+	public class Swarm : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath{ get{ return true; } }
 		public override double DispelDifficulty{ get{ return 125.5; } }

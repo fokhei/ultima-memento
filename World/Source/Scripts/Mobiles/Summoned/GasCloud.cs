@@ -6,7 +6,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a strange mist" )]
-	public class GasCloud : BaseCreature
+	public class GasCloud : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 		public override double DispelDifficulty{ get{ return 100.0; } }

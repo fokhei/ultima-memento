@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a feline corpse" )]
-	public class SummonedTiger : BaseCreature
+	public class SummonedTiger : EvilSummoned
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

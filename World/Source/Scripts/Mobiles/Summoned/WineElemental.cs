@@ -8,7 +8,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wine elemental corpse" )]
-	public class WineElemental : BaseCreature
+	public class WineElemental : EvilSummoned
 	{
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 45.0; } }
