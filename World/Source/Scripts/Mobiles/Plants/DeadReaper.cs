@@ -9,8 +9,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fallen tree" )]
-	public class DeadReaper : BaseCreature
-	{
+	public class DeadReaper : EvilPlant
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

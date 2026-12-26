@@ -7,8 +7,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a corpser corpse" )]
-	public class Corpser : BaseCreature
-	{
+	public class Corpser : EvilPlant
+    {
 		[Constructable]
 		public Corpser() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -5,8 +5,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a plant corpse" )]
-	public class SwampTentacle : BaseCreature
-	{
+	public class SwampTentacle : EvilPlant
+    {
 		[Constructable]
 		public SwampTentacle() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -7,7 +7,7 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fallen tree" )]
-	public class AncientEnt : BaseCreature
+	public class AncientEnt : BaseGood
 	{
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }

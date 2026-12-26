@@ -6,8 +6,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a plant corpse" )]
-	public class BogThing : BaseCreature
-	{
+	public class BogThing : EvilPlant
+    {
 		[Constructable]
 		public BogThing() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.6, 1.2 )
 		{

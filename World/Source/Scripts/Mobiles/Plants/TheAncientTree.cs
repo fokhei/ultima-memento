@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fallen tree" )]
-	public class TheAncientTree : BaseCreature
-	{
+	public class TheAncientTree : EvilPlant
+    {
 		[Constructable]
 		public TheAncientTree() : base( AIType.AI_Mage, FightMode.Closest, 15, 1, 0.2, 0.4 )
 		{

@@ -5,7 +5,7 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a plant corpse" )]
-	public class Bogling : BaseCreature
+	public class Bogling : EvilPlant
 	{
 		[Constructable]
 		public Bogling() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
