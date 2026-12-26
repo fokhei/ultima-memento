@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wisp corpse" )]
-	public class Wisp : BaseCreature
+	public class Wisp : BaseNetural
 	{
 		public override InhumanSpeech SpeechType{ get{ return InhumanSpeech.Wisp; } }
 

@@ -5,7 +5,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ice steed corpse" )]
-	public class IceSteed : BaseMount
+	public class IceSteed : EvilMountable
 	{
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }

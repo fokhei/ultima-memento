@@ -6,7 +6,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pegasus corpse" )]
-	public class Pegasus : BaseCreature
+	public class Pegasus : BaseGood
 	{
 		public override int BreathPhysicalDamage{ get{ return 20; } }
 		public override int BreathFireDamage{ get{ return 20; } }

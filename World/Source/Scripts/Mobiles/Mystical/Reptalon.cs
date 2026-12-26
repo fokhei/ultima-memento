@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dragon corpse" )]
-	public class Reptalon : BaseMount
+	public class Reptalon : EvilMountable
 	{
 		[Constructable]
 		public Reptalon() : base( "a dragon", 0x114, 384, AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.35 )

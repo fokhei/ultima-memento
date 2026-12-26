@@ -6,7 +6,7 @@ using Server.Gumps;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "an ethereal warrior corpse" )] 
-	public class EtherealWarrior : BaseCreature 
+	public class EtherealWarrior : BaseGood 
 	{ 
 		public override bool InitialInnocent{ get{ return true; } }
 

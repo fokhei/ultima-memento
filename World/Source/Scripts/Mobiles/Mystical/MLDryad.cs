@@ -4,7 +4,7 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dryad's corpse" )]
-	public class MLDryad : BaseCreature
+	public class MLDryad : BaseGood
 	{
 		public override bool InitialInnocent { get { return true; } }
 

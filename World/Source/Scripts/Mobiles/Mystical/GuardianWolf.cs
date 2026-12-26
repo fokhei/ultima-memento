@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wolf corpse" )]
-	public class GuardianWolf : BaseCreature
+	public class GuardianWolf : EvilMystical
 	{
 		[Constructable]
 		public GuardianWolf()

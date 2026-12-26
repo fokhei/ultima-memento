@@ -6,7 +6,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "smoldering ashes" )]
 	[Server.Engines.Craft.Forge]
-	public class Phoenix : BaseMount
+	public class Phoenix : EvilMountable
 	{
 		[Constructable]
 		public Phoenix() : base( "a phoenix", 243, 0x3E94, AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
