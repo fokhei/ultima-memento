@@ -1,8 +1,4 @@
-﻿using System;
-using Server;
-using Server.Items;
-
-namespace Server.Items
+﻿namespace Server.Items
 {
     public class All_MagicRunes : BaseBundle
     {
