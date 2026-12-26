@@ -12,8 +12,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dragon corpse" )]
-	public class Wyrms : BaseCreature
-	{
+	public class Wyrms : EvilDragon
+    {
 		[Constructable]
 		public Wyrms () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -4,7 +4,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wyvern corpse" )]
-	public class Wyverns : BaseMount
+	public class Wyverns : EvilMountable
 	{
 		[Constructable]
 		public Wyverns() : this( "a wyvern" )
