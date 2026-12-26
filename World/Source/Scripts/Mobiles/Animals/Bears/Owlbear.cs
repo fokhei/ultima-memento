@@ -6,8 +6,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "an owlbear corpse" )]
-	public class Owlbear : BaseCreature
-	{
+	public class Owlbear : EvilAnimal
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

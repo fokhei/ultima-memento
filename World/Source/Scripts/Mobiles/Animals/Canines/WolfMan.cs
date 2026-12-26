@@ -9,7 +9,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wolf man corpse" )]
-	public class WolfMan : BaseCreature
+	public class WolfMan : BaseEvil
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

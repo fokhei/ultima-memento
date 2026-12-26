@@ -7,7 +7,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a wolf corpse" )]
 	[TypeAlias( "Server.Mobiles.Whitewolf" )]
-	public class WhiteWolf : BaseMount
+	public class WhiteWolf : NeturalMountable
 	{
 		[Constructable]
 		public WhiteWolf() : this( "a white wolf" )

@@ -5,8 +5,8 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a horse corpse" )]
-	public class PackHorse : BaseCreature
-	{
+	public class PackHorse : NeturalPackAnimal
+    {
 		[Constructable]
 		public PackHorse() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )
 		{

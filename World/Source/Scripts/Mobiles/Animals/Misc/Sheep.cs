@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a sheep corpse" )]
-	public class Sheep : BaseCreature, ICarvable
+	public class Sheep : NeturalAnimal, ICarvable
 	{
 		private DateTime m_NextWoolTime;
 

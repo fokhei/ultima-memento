@@ -11,7 +11,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ramadon corpse" )]
-	public class Ramadon : BaseMount
+	public class Ramadon : NeturalMountable
 	{
 		[Constructable]
 		public Ramadon() : this( "a ramadon" )

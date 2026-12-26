@@ -8,7 +8,7 @@ using Server.Regions;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "a lycanthrope corpse" )] 
-	public class WereWolf : BaseCreature 
+	public class WereWolf : BaseEvil 
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

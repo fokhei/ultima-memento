@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an infected corpse" )]
-	public class Infected : BaseCreature
+	public class Infected : EvilAnimal
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

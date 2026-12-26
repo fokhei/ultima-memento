@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ape corpse" )]
-	public class Gorakong : BaseCreature
+	public class Gorakong : EvilAnimal
 	{
 		[Constructable]
 		public Gorakong () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

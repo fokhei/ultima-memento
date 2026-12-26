@@ -6,7 +6,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a dire wolf corpse" )]
 	[TypeAlias( "Server.Mobiles.Direwolf" )]
-	public class WolfDire : BaseMount
+	public class WolfDire : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

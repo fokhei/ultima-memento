@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a lion corpse" )]
-	public class PredatorHellCatRiding : BaseMount
+	public class PredatorHellCatRiding : EvilMountable
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
