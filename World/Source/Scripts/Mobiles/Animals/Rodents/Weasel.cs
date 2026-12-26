@@ -5,7 +5,7 @@ using Server.Engines.Quests;
 namespace Server.Mobiles
 {
 	[CorpseName( "a weasel corpse" )]
-	public class Weasel : BaseCreature
+	public class Weasel : NeturalAnimal
 	{
 		[Constructable]
 		public Weasel() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

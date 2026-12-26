@@ -5,7 +5,7 @@ using Server.Engines.Quests;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ferret corpse" )]
-	public class Ferret : BaseCreature
+	public class Ferret : NeturalAnimal
 	{
 		[Constructable]
 		public Ferret() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

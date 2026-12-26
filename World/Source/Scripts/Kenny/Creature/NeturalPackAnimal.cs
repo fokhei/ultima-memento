@@ -1,6 +1,6 @@
 namespace Server.Mobiles
 {
-    public abstract class NeturalPackAnimal : NeturalAnimal
+    public abstract class NeturalPackAnimal : BaseNetural
     {
 
         public NeturalPackAnimal( 
