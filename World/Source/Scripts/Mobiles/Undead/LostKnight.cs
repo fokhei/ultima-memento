@@ -9,8 +9,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly essence" )]
-	public class LostKnight : BaseCreature
-	{
+	public class LostKnight : EvilUndead
+    {
 		[Constructable]
 		public LostKnight() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

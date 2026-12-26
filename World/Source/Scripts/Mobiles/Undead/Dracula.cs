@@ -10,8 +10,8 @@ using Server.Mobiles;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "Dracula's corpse" )] 
-	public class Dracula : BaseCreature 
-	{ 
+	public class Dracula : EvilUndead
+    { 
 		private bool m_TrueForm;
 
 		public override WeaponAbility GetWeaponAbility()

@@ -7,8 +7,8 @@ using System.Collections;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "a vampire corpse" )] 
-	public class VampireLord : BaseCreature 
-	{
+	public class VampireLord : EvilUndead
+    {
 		private bool m_TrueForm;
 
 		public override WeaponAbility GetWeaponAbility()

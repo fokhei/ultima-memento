@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Surtaz's corpse" )]
-	public class Surtaz : BaseCreature
-	{
+	public class Surtaz : EvilUndead
+    {
 		[Constructable]
 		public Surtaz() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

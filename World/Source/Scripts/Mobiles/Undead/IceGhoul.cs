@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly corpse" )]
-	public class IceGhoul : BaseCreature
-	{
+	public class IceGhoul : EvilUndead
+    {
 		private bool m_Stunning;
 
 		public override WeaponAbility GetWeaponAbility()

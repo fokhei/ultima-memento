@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rotting corpse" )]
-	public class Bodak : BaseCreature
-	{
+	public class Bodak : EvilUndead
+    {
 		[Constructable]
 		public Bodak() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

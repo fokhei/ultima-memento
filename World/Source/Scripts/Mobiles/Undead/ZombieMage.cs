@@ -7,8 +7,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rotting corpse" )]
-	public class ZombieMage : BaseCreature
-	{
+	public class ZombieMage : EvilUndead
+    {
 		[Constructable]
 		public ZombieMage() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

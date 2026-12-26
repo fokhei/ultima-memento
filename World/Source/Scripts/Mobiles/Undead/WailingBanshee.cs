@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wailing banshee corpse" )]
-	public class WailingBanshee : BaseCreature
-	{
+	public class WailingBanshee : EvilUndead
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.MortalStrike;

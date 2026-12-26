@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a skeletal corpse" )]
-	public class SkeletonArcher : BaseCreature
-	{
+	public class SkeletonArcher : EvilUndead
+    {
 		[Constructable]
 		public SkeletonArcher() : base( AIType.AI_Archer, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

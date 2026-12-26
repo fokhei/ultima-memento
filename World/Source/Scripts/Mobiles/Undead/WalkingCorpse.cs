@@ -9,8 +9,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rotting corpse" )]
-	public class WalkingCorpse : BaseCreature
-	{
+	public class WalkingCorpse : EvilUndead
+    {
 		[Constructable]
 		public WalkingCorpse() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

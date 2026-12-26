@@ -5,7 +5,7 @@ using Server.Targeting;
 
 namespace Server.Mobiles
 {
-	public class Revenant : BaseCreature
+	public class Revenant : EvilUndead
 	{
 		private Mobile m_Target;
 		private DateTime m_ExpireTime;

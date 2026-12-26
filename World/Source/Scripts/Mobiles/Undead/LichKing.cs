@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a liche's corpse" )]
-	public class LichKing : BaseCreature
-	{
+	public class LichKing : EvilUndead
+    {
 		[Constructable]
 		public LichKing() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{
