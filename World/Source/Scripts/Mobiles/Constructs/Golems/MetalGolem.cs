@@ -6,7 +6,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class MetalGolem : EvilGolem
+	public class MetalGolem : EvilConstruct
     {
 		private bool m_Stunning;
 

@@ -6,7 +6,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class MechanicalScorpion : EvilGolem
+	public class MechanicalScorpion : EvilConstruct
     {
 		private bool m_FieldActive;
 		public bool FieldActive{ get{ return m_FieldActive; } }

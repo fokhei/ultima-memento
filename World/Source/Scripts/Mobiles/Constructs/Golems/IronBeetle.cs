@@ -6,7 +6,7 @@ using Server.Spells;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class IronBeetle : EvilGolem
+	public class IronBeetle : EvilConstruct
     {
 		public override WeaponAbility GetWeaponAbility()
 		{

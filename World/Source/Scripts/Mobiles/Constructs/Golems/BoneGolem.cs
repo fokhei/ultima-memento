@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of bones" )]
-	public class BoneGolem : EvilGolem
+	public class BoneGolem : EvilConstruct
     {
 		private bool m_Stunning;
 

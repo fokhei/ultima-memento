@@ -9,7 +9,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class ExcavationDroid : EvilDroid
+	public class ExcavationDroid : EvilConstruct
     {
 		public override int BreathPhysicalDamage{ get{ return 30; } }
 		public override int BreathFireDamage{ get{ return 30; } }

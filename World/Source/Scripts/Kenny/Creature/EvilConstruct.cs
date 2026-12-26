@@ -1,9 +1,9 @@
 namespace Server.Mobiles
 {
-    public abstract class EvilDroid : BaseEvil
+    public abstract class EvilConstruct : BaseEvil
     {
 
-        public EvilDroid( 
+        public EvilConstruct( 
             AIType aiType, 
             FightMode fightMode,
             int rangePerception,
@@ -14,7 +14,7 @@ namespace Server.Mobiles
        
         }
 
-        public EvilDroid(Serial serial) : base(serial)
+        public EvilConstruct(Serial serial) : base(serial)
         {
         }
 

@@ -9,7 +9,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a flesh golem corpse" )]
-	public class AncientFleshGolem : EvilGolem
+	public class AncientFleshGolem : EvilConstruct
     {
 		private bool m_Stunning;
 

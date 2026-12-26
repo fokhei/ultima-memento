@@ -7,7 +7,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken golem" )]
-	public class RunicGolem : EvilGolem
+	public class RunicGolem : EvilConstruct
     {
 		private bool m_Stunning;
 
