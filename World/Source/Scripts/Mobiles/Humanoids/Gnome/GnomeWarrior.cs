@@ -7,8 +7,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gnome corpse" )]
-	public class GnomeWarrior : BaseCreature
-	{
+	public class GnomeWarrior : EvilHumanoid
+    {
 		[Constructable]
 		public GnomeWarrior() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

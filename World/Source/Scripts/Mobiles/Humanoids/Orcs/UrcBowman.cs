@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a urcish corpse" )]
-	public class UrcBowman : BaseCreature
-	{
+	public class UrcBowman : EvilHumanoid
+    {
 		[Constructable]
 		public UrcBowman() : base( AIType.AI_Archer, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

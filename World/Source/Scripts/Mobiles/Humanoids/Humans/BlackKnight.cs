@@ -9,8 +9,8 @@ using Server.Mobiles;
 
 namespace Server.Mobiles 
 {
-	public class BlackKnight : BaseCreature 
-	{
+	public class BlackKnight : EvilHuman
+    {
 		[Constructable] 
 		public BlackKnight() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{

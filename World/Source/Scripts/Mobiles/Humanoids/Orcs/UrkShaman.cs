@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "an orcish corpse" )] 
-	public class UrkShaman : BaseCreature 
-	{ 
+	public class UrkShaman : EvilHumanoid
+    { 
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ if ( YellHue < 2 ){ return 100; } else { return 0; } } }
 		public override int BreathColdDamage{ get{ if ( YellHue == 3 ){ return 100; } else { return 0; } } }

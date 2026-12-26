@@ -9,7 +9,7 @@ using Server.Mobiles;
 
 namespace Server.Mobiles 
 {
-	public class BombWorshipper : BaseCreature 
+	public class BombWorshipper : EvilHuman 
 	{
 		public override int BreathPhysicalDamage{ get{ return 30; } }
 		public override int BreathFireDamage{ get{ return 30; } }

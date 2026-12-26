@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a minotaur corpse" )]
-	public class MinotaurCaptain : BaseCreature
-	{
+	public class MinotaurCaptain : EvilHumanoid
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.ParalyzingBlow;

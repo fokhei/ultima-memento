@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a grathek corpse" )]
-	public class Grathek : BaseCreature
-	{
+	public class Grathek : EvilHumanoid
+    {
 		public override InhumanSpeech SpeechType
 		{
 			get

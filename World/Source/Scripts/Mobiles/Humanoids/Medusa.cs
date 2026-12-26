@@ -7,7 +7,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a medusan corpse" )]
-	public class Medusa : BaseCreature
+	public class Medusa : EvilHumanoid
 	{
 		[Constructable]
 		public Medusa () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

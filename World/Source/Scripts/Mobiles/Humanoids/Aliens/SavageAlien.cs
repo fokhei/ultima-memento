@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a savage corpse" )]
-	public class SavageAlien : BaseCreature
+	public class SavageAlien : EvilHuman
 	{
 		[Constructable]
 		public SavageAlien() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

@@ -7,8 +7,8 @@ using Server.Network;
 
 namespace Server.Mobiles 
 {
-	public class ElfMonks : BaseCreature 
-	{
+	public class ElfMonks : EvilHuman
+    {
 		[Constructable] 
 		public ElfMonks() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{

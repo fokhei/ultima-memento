@@ -6,8 +6,8 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a giant crab corpse" )]
-	public class Lobstran : BaseCreature
-	{
+	public class Lobstran : EvilHumanoid
+    {
 		[Constructable]
 		public Lobstran() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

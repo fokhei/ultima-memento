@@ -9,7 +9,7 @@ using Server.Multis;
 
 namespace Server.Mobiles 
 {
-	public class BasePirate : BaseCreature 
+	public  class BasePirate : BaseCreature 
 	{
         public BaseBoat ship;
         public bool boatspawn;

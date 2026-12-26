@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ambroz corpse" )]
-	public class AbrozWarrior : BaseCreature
-	{
+	public class AbrozWarrior : EvilHumanoid
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.DoubleStrike;

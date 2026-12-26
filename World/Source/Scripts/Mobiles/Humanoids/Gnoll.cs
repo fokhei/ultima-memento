@@ -9,7 +9,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gnoll corpse" )]
-	public class Gnoll : BaseCreature
+	public class Gnoll : EvilHumanoid
 	{
 		[Constructable]
 		public Gnoll() : base( AIType.AI_Melee,FightMode.Closest, 10, 1, 0.2, 0.4 )

@@ -10,8 +10,8 @@ using Server.Mobiles;
 namespace Server.Mobiles 
 {
 	[CorpseName( "an orcish corpse" )] 
-	public class Urk : BaseCreature 
-	{
+	public class Urk : EvilHumanoid
+    {
 		[Constructable] 
 		public Urk() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{

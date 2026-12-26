@@ -5,7 +5,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName("a naga corpse")]
-	public class FireNaga : BaseCreature
+	public class FireNaga : EvilHumanoid
 	{
 		[Constructable]
 		public FireNaga() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )

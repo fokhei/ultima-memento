@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a morlock corpse" )]
-	public class Morlock : BaseCreature
-	{
+	public class Morlock : EvilHumanoid
+    {
 		[Constructable]
 		public Morlock() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

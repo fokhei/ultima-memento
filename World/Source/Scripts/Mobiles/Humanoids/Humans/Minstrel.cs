@@ -9,8 +9,8 @@ using System.Collections.Generic;
 
 namespace Server.Mobiles
 {
-	public class Minstrel : BaseCreature
-	{
+	public class Minstrel : EvilHuman
+    {
 		[Constructable]
 		public Minstrel() : base( AIType.AI_Archer, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

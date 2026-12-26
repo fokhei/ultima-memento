@@ -6,8 +6,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "an ophidian corpse" )]
 	[TypeAlias( "Server.Mobiles.OphidianShaman" )]
-	public class OphidianMage : BaseCreature
-	{
+	public class OphidianMage : EvilHumanoid
+    {
 		private static string[] m_Names = new string[]
 			{
 				"an ophidian apprentice mage",
