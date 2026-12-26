@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken sculpture" )]
-	public class AnyStatue : BaseCreature
-	{
+	public class AnyStatue : Evilstatue
+    {
 		private bool m_Stunning;
 
 		public string RealName;

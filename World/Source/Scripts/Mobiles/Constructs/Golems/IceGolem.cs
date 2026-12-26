@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles 
 {
 	[CorpseName( "a golem corpse" )] 
-	public class IceGolem : BaseCreature 
-	{
+	public class IceGolem : EvilGolem
+    {
 		[Constructable] 
 		public IceGolem() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{ 

@@ -11,8 +11,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class RustGolem : BaseCreature
-	{
+	public class RustGolem : EvilGolem
+    {
 		[Constructable]
 		public RustGolem() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

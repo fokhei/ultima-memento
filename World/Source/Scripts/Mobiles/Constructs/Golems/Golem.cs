@@ -5,8 +5,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class Golem : BaseCreature
-	{
+	public class Golem : EvilGolem
+    {
 		private bool m_Stunning;
 
 		public override bool IsBondable{ get{ return false; } }

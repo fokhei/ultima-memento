@@ -6,8 +6,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class MechanicalScorpion : BaseCreature
-	{
+	public class MechanicalScorpion : EvilGolem
+    {
 		private bool m_FieldActive;
 		public bool FieldActive{ get{ return m_FieldActive; } }
 		public bool CanUseField{ get{ return Hits >= HitsMax * 9 / 10; } } // TODO: an OSI bug prevents to verify this

@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a flesh golem corpse" )]
-	public class SkinGolem : BaseCreature
-	{
+	public class SkinGolem : EvilGolem
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;
