@@ -4,7 +4,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "an animal corpse" )]
-	public class EvilMount : BaseMount
+	public class EvilMount : EvilMountable
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 

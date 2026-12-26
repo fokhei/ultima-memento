@@ -4,7 +4,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ostard corpse" )]
-	public class DesertOstard : BaseMount
+	public class DesertOstard : NeturalMountable
 	{
 		[Constructable]
 		public DesertOstard() : this( "a desert ostard" )

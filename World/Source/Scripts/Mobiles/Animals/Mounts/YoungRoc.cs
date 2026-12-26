@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a roc corpse" )]
-	public class YoungRoc : BaseMount
+	public class YoungRoc : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{
