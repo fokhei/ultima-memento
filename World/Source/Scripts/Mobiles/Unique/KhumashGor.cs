@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a skeletal corpse" )]
-	public class KhumashGor : BaseCreature
-	{
+	public class KhumashGor : EvilUnique
+    {
 		[Constructable]
 		public KhumashGor () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

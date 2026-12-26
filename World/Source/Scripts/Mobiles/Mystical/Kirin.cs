@@ -5,7 +5,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a kirin corpse" )]
-	public class Kirin : NeturalMountable
+	public class Kirin : GoodMountable
 	{
 		public override bool AllowFemaleRider{ get{ return true; } }
 		public override bool AllowFemaleTamer{ get{ return true; } }

@@ -58,7 +58,9 @@ World/Data/Data.ref
 World/docs
 World/Crash*.log
 World/Packets.log
+World/objects.log
 World/area.txt
 
 World/Roslyn
 World/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+

@@ -5,8 +5,8 @@ using Server.Misc;
 
 namespace Server.Mobiles
 {
-	public class RuneGuardian : BaseCreature
-	{
+	public class RuneGuardian : EvilUnique
+    {
 		public int gBrthPhys;
 		public int gBrthCold;
 		public int gBrthFire;

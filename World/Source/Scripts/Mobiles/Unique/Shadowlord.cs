@@ -9,8 +9,8 @@ using Server.Engines.PartySystem;
 namespace Server.Mobiles
 {
 	[CorpseName( "an evil essence" )]
-	public class Shadowlord : BaseCreature
-	{
+	public class Shadowlord : EvilUnique
+    {
 		[Constructable]
 		public Shadowlord() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

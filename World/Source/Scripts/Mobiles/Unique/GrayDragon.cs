@@ -11,8 +11,8 @@ using Server.Commands.Generic;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dragon corpse" )]
-	public class GrayDragon : BaseCreature
-	{
+	public class GrayDragon : EvilUnique
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

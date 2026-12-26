@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a unicorn corpse" )]
-	public class Unicorn : NeturalMountable
-	{
+	public class Unicorn : GoodMountable
+    {
 		public override int BreathPhysicalDamage{ get{ return 20; } }
 		public override int BreathFireDamage{ get{ return 20; } }
 		public override int BreathColdDamage{ get{ return 20; } }

@@ -5,8 +5,8 @@ using Server.Misc;
 
 namespace Server.Mobiles
 {
-	public class CodexGargoyleA : BaseCreature
-	{
+	public class CodexGargoyleA : EvilUnique
+    {
 		[Constructable]
 		public CodexGargoyleA () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

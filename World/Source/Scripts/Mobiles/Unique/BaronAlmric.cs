@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Baron Almric's corpse" )]
-	public class BaronAlmric : BaseCreature
-	{
+	public class BaronAlmric : EvilUnique
+    {
 		[Constructable]
 		public BaronAlmric () : base( AIType.AI_Melee,FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

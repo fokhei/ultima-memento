@@ -12,8 +12,8 @@ using Server.Commands.Generic;
 namespace Server.Mobiles
 {
 	[CorpseName( "Mangar's corpse" )]
-	public class Mangar : BaseCreature
-	{
+	public class Mangar : EvilUnique
+    {
 		private Point3D m_MoonDest;
 		private int m_MoonTime;
 		private InternalTimer m_MoonTimer;

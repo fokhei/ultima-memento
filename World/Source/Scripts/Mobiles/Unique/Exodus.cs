@@ -9,8 +9,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of metal" )]
-	public class Exodus : BaseCreature
-	{
+	public class Exodus : EvilUnique
+    {
 		private bool m_FieldActive;
 		public bool FieldActive{ get{ return m_FieldActive; } }
 		public bool CanUseField{ get{ return Hits >= HitsMax * 9 / 10; } } // TODO: an OSI bug prevents to verify this

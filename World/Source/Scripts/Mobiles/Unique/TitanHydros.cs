@@ -9,8 +9,8 @@ using Server.Engines.PartySystem;
 namespace Server.Mobiles
 {
 	[CorpseName( "a titan corpse" )]
-	public class TitanHydros : BaseCreature
-	{
+	public class TitanHydros : EvilUnique
+    {
 		public override int BreathPhysicalDamage{ get{ return 50; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 50; } }
