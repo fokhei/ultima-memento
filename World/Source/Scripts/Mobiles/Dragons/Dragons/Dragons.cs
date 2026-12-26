@@ -12,8 +12,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dragon corpse" )]
-	public class Dragons : BaseCreature
-	{
+	public class Dragons : EvilDragon
+    {
 		[Constructable]
 		public Dragons() : this( 59, 0 )
 		{

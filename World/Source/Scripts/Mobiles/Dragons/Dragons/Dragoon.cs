@@ -13,7 +13,7 @@ namespace Server.Mobiles
 {
 
 	[CorpseName( "a dragoon corpse" )]
-	public class Dragoon : BaseMount
+	public class Dragoon : EvilMountable
 	{
 		[Constructable]
 		public Dragoon() : this( "a dragoon", 59, 0 )

@@ -11,7 +11,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a dragyn corpse" )]
 	[TypeAlias( "Server.Mobiles.GemDragon" )]
-	public class GemDragon : BaseMount
+	public class GemDragon : EvilMountable
 	{
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override bool HasBreath{ get{ return true; } }
