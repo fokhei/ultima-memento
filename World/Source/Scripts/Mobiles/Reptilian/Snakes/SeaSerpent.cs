@@ -6,8 +6,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a sea serpents corpse" )]
 	[TypeAlias( "Server.Mobiles.Seaserpant" )]
-	public class SeaSerpent : BaseCreature
-	{
+	public class SeaSerpent : EvilReptillian
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fire toad corpse" )]
-	public class FireToad : BaseCreature
-	{
+	public class FireToad : EvilReptillian
+    {
 		private Timer m_Timer;
 
 		[Constructable]

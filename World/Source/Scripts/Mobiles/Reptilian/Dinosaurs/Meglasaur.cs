@@ -8,8 +8,8 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dinosaur corpse" )]
-	public class Meglasaur : BaseCreature
-	{
+	public class Meglasaur : EvilReptillian
+    {
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

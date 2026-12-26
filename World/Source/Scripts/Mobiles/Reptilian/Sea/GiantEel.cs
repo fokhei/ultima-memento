@@ -6,8 +6,8 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "an eel corpse" )]
-	public class GiantEel : BaseCreature
-	{
+	public class GiantEel : EvilReptillian
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

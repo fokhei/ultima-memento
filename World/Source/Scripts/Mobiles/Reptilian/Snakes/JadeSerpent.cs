@@ -5,8 +5,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a giant snake corpse" )]
-	public class JadeSerpent : BaseCreature
-	{
+	public class JadeSerpent : NeturalAnimal
+    {
 		[Constructable]
 		public JadeSerpent() : base( AIType.AI_Mage, FightMode.Aggressor, 10, 1, 0.2, 0.4 )
 		{

@@ -5,7 +5,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a swamp lizard corpse" )]
-	public class SwampDragon : BaseMount
+	public class SwampDragon : NeturalMountable
 	{
 		private bool m_BardingExceptional;
 		private Mobile m_BardingCrafter;

@@ -8,7 +8,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a styguana corpse" )]
-	public class Styguana : BaseCreature
+	public class Styguana : NeturalAnimal
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }

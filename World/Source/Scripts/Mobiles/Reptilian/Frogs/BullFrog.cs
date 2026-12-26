@@ -5,8 +5,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a bull frog corpse" )]
 	[TypeAlias( "Server.Mobiles.Bullfrog" )]
-	public class BullFrog : BaseCreature
-	{
+	public class BullFrog : EvilReptillian
+    {
 		private Timer m_Timer;
 
 		[Constructable]

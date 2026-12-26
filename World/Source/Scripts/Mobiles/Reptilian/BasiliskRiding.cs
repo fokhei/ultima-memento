@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a basilisk corpse" )]
-	public class BasiliskRiding : BaseMount
+	public class BasiliskRiding : EvilMountable
 	{
 		[Constructable]
 		public BasiliskRiding() : this( "a basilisk" )

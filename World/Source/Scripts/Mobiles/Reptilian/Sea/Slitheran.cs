@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a slitheran corpse" )]
-	public class Slitheran : BaseCreature
-	{
+	public class Slitheran : EvilReptillian
+    {
 		[Constructable]
 		public Slitheran() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

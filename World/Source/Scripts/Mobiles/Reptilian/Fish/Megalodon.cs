@@ -6,7 +6,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a shark corpse" )]
-	public class Megalodon : BaseCreature
+	public class Megalodon : EvilAnimal
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{
