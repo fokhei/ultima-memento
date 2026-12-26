@@ -8,8 +8,8 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a hell beast corpse" )]
-	public class HellBeast : EvilAnimal
-	{
+	public class HellBeast : EvilHellish
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

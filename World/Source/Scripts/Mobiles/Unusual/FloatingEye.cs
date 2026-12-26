@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a floating eye corpse" )]
-	public class FloatingEye : BaseCreature
-	{
+	public class FloatingEye : EvilUnusal
+    {
 		[Constructable]
 		public FloatingEye () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

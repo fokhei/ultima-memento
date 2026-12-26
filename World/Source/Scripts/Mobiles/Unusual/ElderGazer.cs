@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elder gazer corpse" )]
-	public class ElderGazer : BaseCreature
-	{
+	public class ElderGazer : EvilUnusal
+    {
 		[Constructable]
 		public ElderGazer () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

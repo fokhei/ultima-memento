@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a hook horror corpse" )]
-	public class HookHorror : BaseCreature
-	{
+	public class HookHorror : EvilUnusal
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

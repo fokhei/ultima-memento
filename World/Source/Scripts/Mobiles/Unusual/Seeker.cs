@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a seeker corpse" )]
-	public class Seeker : BaseCreature
-	{
+	public class Seeker : EvilUnusal
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return BeholderEye( this.VirtualArmor, 1 ); } }
 		public override int BreathColdDamage{ get{ return BeholderEye( this.VirtualArmor, 2 ); } }

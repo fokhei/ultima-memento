@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gorgon corpse" )]
-	public class GorgonRiding : BaseMount
-	{
+	public class GorgonRiding : EvilMountable
+    {
 		[Constructable]
 		public GorgonRiding() : this( "a gorgon" )
 		{

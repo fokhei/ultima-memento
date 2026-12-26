@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a beholder corpse" )]
-	public class Beholder : BaseCreature
-	{
+	public class Beholder : EvilUnusal
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return BeholderEye( this.VirtualArmor, 1 ); } }
 		public override int BreathColdDamage{ get{ return BeholderEye( this.VirtualArmor, 2 ); } }

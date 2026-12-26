@@ -6,8 +6,8 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a soul sucker corpse" )]
-	public class SoulSucker : BaseCreature
-	{
+	public class SoulSucker : EvilUnusal
+    {
 		[Constructable]
 		public SoulSucker () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

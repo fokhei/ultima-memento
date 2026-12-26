@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a tentacles corpse" )]
-	public class BloodGodTentacles : BaseCreature
-	{
+	public class BloodGodTentacles : EvilUnusal
+    {
 		private Mobile m_Harrower;
 
 		private DrainTimer m_Timer;
