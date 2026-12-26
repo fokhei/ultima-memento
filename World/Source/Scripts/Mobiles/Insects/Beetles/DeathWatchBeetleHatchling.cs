@@ -6,8 +6,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "an insect corpse" )]
 	[TypeAlias( "Server.Mobiles.DeathWatchBeetleHatchling" )]
-	public class DeathwatchBeetleHatchling : BaseCreature
-	{
+	public class DeathwatchBeetleHatchling : EvilInsect
+    {
 		[Constructable]
 		public DeathwatchBeetleHatchling() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

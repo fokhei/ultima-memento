@@ -6,8 +6,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "an antaur corpse" )]
-	public class AntaurProgenitor : BaseCreature
-	{
+	public class AntaurProgenitor : EvilInsect
+    {
 		[Constructable]
 		public AntaurProgenitor() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

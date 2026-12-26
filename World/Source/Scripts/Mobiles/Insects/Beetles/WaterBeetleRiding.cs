@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a beetle corpse" )]
-	public class WaterBeetleRiding : BaseMount
-	{
+	public class WaterBeetleRiding : EvilMountable
+    {
 		[Constructable]
 		public WaterBeetleRiding() : this( "a water beetle" )
 		{

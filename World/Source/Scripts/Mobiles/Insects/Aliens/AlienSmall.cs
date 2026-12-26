@@ -6,8 +6,8 @@ using Server.Spells;
 namespace Server.Mobiles
 {
 	[CorpseName( "an alien corpse" )]
-	public class AlienSmall : BaseCreature
-	{
+	public class AlienSmall : EvilInsect
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;
