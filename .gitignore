@@ -42,6 +42,8 @@ bld/
 # Compiled scripts
 World/Data/Data.bin
 World/Data/Data.hash
+World/Data/Data.2.bin
+
 
 # Custom
 Backups/
@@ -50,3 +52,15 @@ World/Scripts/Obsolete
 World.exe
 World.exe.config
 src/World.exe - Shortcut
+World/Data/Files
+World/Saves
+World/Data/Data.ref
+World/docs
+World/Crash*.log
+World/Packets.log
+World/objects.log
+World/area.txt
+
+World/Roslyn
+World/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+
