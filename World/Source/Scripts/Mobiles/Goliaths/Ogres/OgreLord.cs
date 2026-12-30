@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ogre lords corpse" )]
-	public class OgreLord : BaseCreature
-	{
+	public class OgreLord : EvilGoliath
+    {
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

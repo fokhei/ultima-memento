@@ -3,15 +3,14 @@ using Server;
 using Server.Items;
 using Server.Mobiles;
 using Server.Prompts;
-using Server.Multis;
 using Server.Network;
 using Server.Misc;
 
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of rocks" )]
-	public class Necromental : BaseCreature
-	{
+	public class Necromental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 120.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 
@@ -151,9 +150,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please enter a new name for this grave stone.");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -169,9 +165,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The grave stone has been changed."); 
 			}

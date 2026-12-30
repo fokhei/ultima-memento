@@ -8,7 +8,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dinosaur corpse" )]
-	public class PackStegosaurus : BaseCreature
+	public class PackStegosaurus : NeturalAnimal
 	{
 		[Constructable]
 		public PackStegosaurus() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

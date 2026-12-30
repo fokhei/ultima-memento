@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class CombatDroid : BaseCreature
-	{
+	public class CombatDroid : EvilConstruct
+    {
 		public override int BreathPhysicalDamage{ get{ return 30; } }
 		public override int BreathFireDamage{ get{ return 30; } }
 		public override int BreathColdDamage{ get{ return 0; } }

@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a worm corpse" )]
-	public class CarcassWorm : BaseCreature
-	{
+	public class CarcassWorm : EvilSlimy
+    {
 		[Constructable]
 		public CarcassWorm () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

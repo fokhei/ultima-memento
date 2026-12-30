@@ -11,7 +11,7 @@ using Server.Mobiles;
 
 namespace Server.Mobiles 
 { 
-	public class Jedi : BaseCreature 
+	public class Jedi : BaseGood 
 	{
 		public int actionCount;
 		[CommandProperty(AccessLevel.Owner)]

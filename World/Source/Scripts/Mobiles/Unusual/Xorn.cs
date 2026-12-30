@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a xorn's corpse" )]
-	public class Xorn : BaseCreature
-	{
+	public class Xorn : EvilUnusal
+    {
 		[Constructable]
 		public Xorn( ) : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

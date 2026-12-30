@@ -6,8 +6,8 @@ namespace Server.Mobiles
 {
 	[CorpseName("a giant snake corpse")]
 	[TypeAlias( "Server.Mobiles.Silverserpant" )]
-	public class GoldenSerpent : BaseCreature
-	{
+	public class GoldenSerpent : EvilReptillian
+    {
 		[Constructable]
 		public GoldenSerpent() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

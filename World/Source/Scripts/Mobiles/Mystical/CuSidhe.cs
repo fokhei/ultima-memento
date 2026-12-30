@@ -6,7 +6,7 @@ using Server.Gumps;
 namespace Server.Mobiles
 {
 	[CorpseName( "a Cu Sidhe corpse" )]
-	public class CuSidhe : BaseMount
+	public class CuSidhe : NeturalMountable
 	{
 		[Constructable]
 		public CuSidhe() : this( "a Cu Sidhe" )

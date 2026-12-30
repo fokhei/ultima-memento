@@ -4,7 +4,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rodent corpse" )]
-	public class Mouse : BaseCreature
+	public class Mouse : NeturalAnimal
 	{
 		[Constructable]
 		public Mouse() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of mud" )]
-	public class MudMan : BaseCreature
-	{
+	public class MudMan : EvilElemental
+    {
 		[Constructable]
 		public MudMan( ) : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

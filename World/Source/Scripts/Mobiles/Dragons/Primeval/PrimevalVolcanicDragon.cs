@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dragon corpse" )]
-	public class PrimevalVolcanicDragon : BaseCreature
-	{
+	public class PrimevalVolcanicDragon : EvilDragon
+    {
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override bool HasBreath{ get{ return true; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

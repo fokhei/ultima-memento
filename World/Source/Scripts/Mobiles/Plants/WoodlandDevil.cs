@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of wood" )]
-	public class WoodlandDevil : BaseCreature
-	{
+	public class WoodlandDevil : EvilPlant
+    {
 		[Constructable]
 		public WoodlandDevil() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

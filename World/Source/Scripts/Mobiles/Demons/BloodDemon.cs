@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a demon corpse" )]
-	public class BloodDemon : BaseCreature
-	{
+	public class BloodDemon : EvilDemon
+    {
 		public override double DispelDifficulty{ get{ return 150.0; } }
 		public override double DispelFocus{ get{ return 25.0; } }
 

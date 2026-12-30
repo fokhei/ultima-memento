@@ -7,8 +7,8 @@ using Server.Network;
 
 namespace Server.Mobiles
 {
-	public class PirateLand : BaseCreature
-	{
+	public class PirateLand : EvilHuman
+    {
 		public override bool ClickTitle{ get{ return false; } }
 
 		[Constructable]

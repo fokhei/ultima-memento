@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an undead corpse" )]
-	public class SummonedCorpse : BaseCreature
+	public class SummonedCorpse : EvilSummoned
 	{
 		public int BCPoison;
 		public int BCImmune;

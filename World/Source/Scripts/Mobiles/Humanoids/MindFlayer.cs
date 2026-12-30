@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "a mind flayer corpse" )] 
-	public class MindFlayer : BaseCreature 
-	{ 
+	public class MindFlayer : EvilHumanoid
+    { 
 		[Constructable] 
 		public MindFlayer() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{ 

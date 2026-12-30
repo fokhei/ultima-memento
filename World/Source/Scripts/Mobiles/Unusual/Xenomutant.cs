@@ -5,8 +5,8 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "an alien corpse" )]
-	public class Xenomutant : BaseCreature
-	{
+	public class Xenomutant : EvilUnusal
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

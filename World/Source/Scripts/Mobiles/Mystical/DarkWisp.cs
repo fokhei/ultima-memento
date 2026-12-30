@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wisp corpse" )]
-	public class DarkWisp : BaseCreature
+	public class DarkWisp : EvilMystical
 	{
 		public override InhumanSpeech SpeechType{ get{ return InhumanSpeech.Wisp; } }
 		public override TimeSpan ReacquireDelay { get { return TimeSpan.FromSeconds( 1.0 ); } }

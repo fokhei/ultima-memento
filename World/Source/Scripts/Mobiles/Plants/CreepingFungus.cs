@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile goo" )]
-	public class CreepingFungus : BaseCreature
-	{
+	public class CreepingFungus : EvilPlant
+    {
 		[Constructable]
 		public CreepingFungus () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

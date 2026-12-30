@@ -8,7 +8,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a zuluu corpse" )]
-	public class ZuluuArcher : BaseCreature
+	public class ZuluuArcher : EvilHuman
 	{
 		[Constructable]
 		public ZuluuArcher() : base( AIType.AI_Archer, FightMode.Closest, 10, 1, 0.2, 0.4 )

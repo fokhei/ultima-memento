@@ -1,5 +1,9 @@
 # Kenny's Change Logs
 
+
+- [feature] CategorizedAddGump: mobile section improvement
+    - re-design the mobiles catagery
+
 - [feature] CategorizedAddGump: items section improvement
     - re-design the items catagery
 

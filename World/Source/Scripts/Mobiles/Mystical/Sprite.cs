@@ -7,7 +7,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a sprite corpse" )]
-	public class Sprite : BaseCreature
+	public class Sprite : EvilMystical
 	{
 		public override int BreathPhysicalDamage{ get{ return 20; } }
 		public override int BreathFireDamage{ get{ return 20; } }

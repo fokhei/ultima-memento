@@ -5,7 +5,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a feline corpse" )]
 	[TypeAlias( "Server.Mobiles.Snowleopard" )]
-	public class SnowLeopard : BaseCreature
+	public class SnowLeopard : NeturalAnimal
 	{
 		[Constructable]
 		public SnowLeopard() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

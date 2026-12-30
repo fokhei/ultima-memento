@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of ash" )]
-	public class AshDragon : BaseCreature
+	public class AshDragon : EvilDragon
 	{
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override bool HasBreath{ get{ return true; } }

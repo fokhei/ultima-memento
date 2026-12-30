@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elemental corpse" )]
-	public class DullCopperElemental : BaseCreature
-	{
+	public class DullCopperElemental : EvilElemental
+    {
 		private int m_RocksAmount = 0;
 
 		public override double DispelDifficulty{ get{ return 120.5; } }

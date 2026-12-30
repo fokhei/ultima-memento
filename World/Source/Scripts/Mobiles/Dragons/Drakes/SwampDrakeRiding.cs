@@ -6,7 +6,7 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a swamp drake corpse" )]
-	public class SwampDrakeRiding : BaseMount
+	public class SwampDrakeRiding : EvilMountable
 	{
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }

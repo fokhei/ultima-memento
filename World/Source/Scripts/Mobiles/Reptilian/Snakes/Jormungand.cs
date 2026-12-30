@@ -12,9 +12,10 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "a sea serpents corpse" )]
-	public class Jormungandr : BaseCreature
-	{
+	public class Jormungandr : EvilReptillian
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
+	
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }
 		public override int BreathPoisonDamage{ get{ return 100; } }

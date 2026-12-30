@@ -11,8 +11,8 @@ using Server.Commands.Generic;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly corpse" )]
-	public class Spectres : BaseCreature
-	{
+	public class Spectres : EvilUnique
+    {
 		[Constructable]
 		public Spectres() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

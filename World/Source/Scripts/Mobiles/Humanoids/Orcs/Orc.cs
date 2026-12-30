@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an orc corpse" )]
-	public class Orc : BaseCreature
-	{
+	public class Orc : EvilHumanoid
+    {
 		public override InhumanSpeech SpeechType{ get{ return InhumanSpeech.Orc; } }
 
 		[Constructable]

@@ -9,7 +9,7 @@ using System.Collections.Generic;
 namespace Server.Mobiles
 {
 	[CorpseName( "a satyr's corpse" )]
-	public class Satyr : BaseCreature
+	public class Satyr : BaseGood
 	{
 		[Constructable]
 		public Satyr() : base( AIType.AI_Animal, FightMode.Evil, 10, 1, 0.2, 0.4 )

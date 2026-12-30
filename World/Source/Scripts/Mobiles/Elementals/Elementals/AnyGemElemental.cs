@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an elemental corpse" )]
-	public class AnyGemElemental : BaseCreature
-	{
+	public class AnyGemElemental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 120.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 		public override int BreathPhysicalDamage{ get{ return 0; } }

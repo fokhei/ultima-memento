@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ethereal corpse" )]
-	public class SerpentOfChaos : BaseCreature
-	{
+	public class SerpentOfChaos : EvilUnique
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

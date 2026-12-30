@@ -4,8 +4,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gargoyle corpse" )]
-	public class CosmicGargoyle : BaseCreature
-	{
+	public class CosmicGargoyle : EvilGargoyle
+    {
 		public override int BreathPhysicalDamage{ get{ return 30; } }
 		public override int BreathFireDamage{ get{ return 30; } }
 		public override int BreathColdDamage{ get{ return 0; } }

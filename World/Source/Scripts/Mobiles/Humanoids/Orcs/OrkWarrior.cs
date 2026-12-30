@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles 
 {
 	[CorpseName( "an orcish corpse" )] 
-	public class OrkWarrior : BaseCreature 
-	{
+	public class OrkWarrior : EvilHumanoid
+    {
 		[Constructable] 
 		public OrkWarrior() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{

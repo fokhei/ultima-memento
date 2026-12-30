@@ -6,8 +6,8 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a spider corpse" )]
-	public class LargeSpider : BaseCreature
-	{
+	public class LargeSpider : EvilInsect
+    {
 		[Constructable]
 		public LargeSpider() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

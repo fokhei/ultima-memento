@@ -5,7 +5,7 @@ using Server.Items;
 
 namespace Server.Mobiles
 {
-	public class BoatPirateArcher : BaseSailor
+	public class BoatPirateArcher : EvilSailor
 	{
 		[Constructable]
 		public BoatPirateArcher()
@@ -53,7 +53,7 @@ namespace Server.Mobiles
 		}
 	}
 
-	public class BoatPirateBard : BaseSailor
+	public class BoatPirateBard : EvilSailor
 	{
 		[Constructable]
 		public BoatPirateBard()
@@ -111,7 +111,7 @@ namespace Server.Mobiles
 		}
 	}
 
-	public class BoatPirateMage : BaseSailor
+	public class BoatPirateMage : EvilSailor
 	{
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ if ( YellHue < 2 ){ return 100; } else { return 0; } } }
@@ -172,7 +172,7 @@ namespace Server.Mobiles
 		}
 	}
 
-	public class ElfBoatPirateArcher : BaseSailor
+	public class ElfBoatPirateArcher : EvilSailor
 	{
 		[Constructable]
 		public ElfBoatPirateArcher()
@@ -230,7 +230,7 @@ namespace Server.Mobiles
 		}
 	}
 
-	public class ElfBoatPirateBard : BaseSailor
+	public class ElfBoatPirateBard : EvilSailor
 	{
 		[Constructable]
 		public ElfBoatPirateBard()
@@ -298,7 +298,7 @@ namespace Server.Mobiles
 		}
 	}
 
-	public class ElfBoatPirateMage : BaseSailor
+	public class ElfBoatPirateMage : EvilSailor
 	{
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ if ( YellHue < 2 ){ return 100; } else { return 0; } } }

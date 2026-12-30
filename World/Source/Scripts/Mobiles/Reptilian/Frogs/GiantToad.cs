@@ -6,7 +6,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a giant toad corpse" )]
 	[TypeAlias( "Server.Mobiles.Gianttoad" )]
-	public class GiantToad : BaseCreature
+	public class GiantToad : EvilAnimal
 	{
 		private Timer m_Timer;
 

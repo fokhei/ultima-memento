@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a baby wyrm corpse" )]
-	public class FireWyrmling : BaseCreature
-	{
+	public class FireWyrmling : EvilDragon
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

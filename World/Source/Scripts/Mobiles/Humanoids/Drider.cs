@@ -6,7 +6,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a drider corpse" )]
-	public class Drider : BaseCreature
+	public class Drider : EvilHumanoid
 	{
 		public override int BreathPhysicalDamage{ get{ return 50; } }
 		public override int BreathFireDamage{ get{ return 0; } }

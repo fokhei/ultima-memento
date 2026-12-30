@@ -7,7 +7,7 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a gorceratops corpse" )]
-	public class GorceratopsRiding : BaseMount
+	public class GorceratopsRiding : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

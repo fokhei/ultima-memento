@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an efreet corpse" )]
-	public class Efreet : BaseCreature
-	{
+	public class Efreet : EvilElemental
+    {
 		[Constructable]
 		public Efreet () : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

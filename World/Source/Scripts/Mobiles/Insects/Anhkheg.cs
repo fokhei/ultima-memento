@@ -6,7 +6,7 @@ using Server.Spells;
 namespace Server.Mobiles
 {
 	[CorpseName( "a anhkheg corpse" )]
-	public class Anhkheg : BaseCreature
+	public class Anhkheg : EvilInsect
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

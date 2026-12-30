@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly essence" )]
-	public class GhostWarrior : BaseCreature
-	{
+	public class GhostWarrior : EvilUndead
+    {
 		[Constructable]
 		public GhostWarrior() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

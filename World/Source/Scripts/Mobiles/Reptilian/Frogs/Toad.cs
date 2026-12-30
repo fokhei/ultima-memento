@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a toad corpse" )]
-	public class Toad : BaseCreature
+	public class Toad : NeturalAnimal
 	{
 		private Timer m_Timer;
 

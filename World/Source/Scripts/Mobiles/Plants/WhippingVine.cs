@@ -4,8 +4,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a whipping vine corpse" )]
-	public class WhippingVine : BaseCreature
-	{
+	public class WhippingVine : EvilPlant
+    {
 		[Constructable]
 		public WhippingVine() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -9,7 +9,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a beetle corpse" )]
-	public class Beetle : BaseMount
+	public class Beetle : EvilMountable
 	{
 		public virtual double BoostedSpeed{ get{ return 0.1; } }
 

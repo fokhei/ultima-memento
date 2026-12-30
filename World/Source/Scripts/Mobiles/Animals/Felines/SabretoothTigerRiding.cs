@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a tiger corpse" )]
-	public class SabretoothTigerRiding : BaseMount
+	public class SabretoothTigerRiding : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

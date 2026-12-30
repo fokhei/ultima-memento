@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a serpentaur corpse" )]
-	public class Serpentaur : BaseCreature
+	public class Serpentaur : EvilReptillian
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

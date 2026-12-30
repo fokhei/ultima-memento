@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Mobiles 
 { 
-	public class Psionicist : BaseCreature 
+	public class Psionicist : EvilHuman 
 	{ 
 		public override int BreathPhysicalDamage{ get{ return 50; } }
 		public override int BreathFireDamage{ get{ return 0; } }

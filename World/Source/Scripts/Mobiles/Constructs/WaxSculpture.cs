@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of wax" )]
-	public class WaxSculpture : BaseCreature
+	public class WaxSculpture : EvilConstruct
 	{
 		[Constructable]
 		public WaxSculpture() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

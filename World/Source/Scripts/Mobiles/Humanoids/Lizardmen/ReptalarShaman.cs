@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a reptalar corpse" )]
-	public class ReptalarShaman : BaseCreature
-	{
+	public class ReptalarShaman : EvilHumanoid
+    {
 		public override InhumanSpeech SpeechType { get { return InhumanSpeech.Lizardman; } }
 
 		public override int BreathPhysicalDamage{ get{ return 0; } }

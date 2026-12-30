@@ -5,7 +5,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dinosaur corpse" )]
-	public class RavenousRiding : BaseMount
+	public class RavenousRiding : EvilMountable
 	{
 		[Constructable]
 		public RavenousRiding() : this( "a ravenous" )

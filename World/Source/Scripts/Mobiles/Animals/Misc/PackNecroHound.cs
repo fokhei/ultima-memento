@@ -8,8 +8,8 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rotting corpse" )]
-	public class PackNecroHound : BaseCreature
-	{
+	public class PackNecroHound : NeturalPackAnimal
+    {
 		[Constructable]
 		public PackNecroHound() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )
 		{

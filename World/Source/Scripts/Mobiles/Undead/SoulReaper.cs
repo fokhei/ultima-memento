@@ -10,8 +10,8 @@ using Server.Mobiles;
 namespace Server.Mobiles 
 {
 	[CorpseName( "a deathly corpse" )]
-	public class SoulReaper : BaseCreature 
-	{
+	public class SoulReaper : EvilUndead
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

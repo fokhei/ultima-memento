@@ -7,7 +7,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a tortuga corpse" )]
-	public class Tortuga : BaseCreature
+	public class Tortuga : EvilReptillian
 	{
 		[Constructable]
 		public Tortuga() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

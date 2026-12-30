@@ -7,8 +7,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a sand vortex corpse" )]
-	public class SandVortex : BaseCreature
-	{
+	public class SandVortex : EvilElemental
+    {
 		public override int BreathPhysicalDamage{ get{ return 50; } }
 		public override int BreathFireDamage{ get{ return 50; } }
 		public override int BreathColdDamage{ get{ return 0; } }

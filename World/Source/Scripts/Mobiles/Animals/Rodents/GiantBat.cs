@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a bat corpse" )]
-	public class GiantBat : BaseCreature
+	public class GiantBat : EvilAnimal
 	{
 		[Constructable]
 		public GiantBat() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

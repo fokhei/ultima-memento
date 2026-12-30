@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a goblin corpse" )]
-	public class Goblin : BaseCreature
-	{
+	public class Goblin : EvilHumanoid
+    {
 		[Constructable]
 		public Goblin() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

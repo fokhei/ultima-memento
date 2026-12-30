@@ -11,7 +11,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a grum corpse" )]
-	public class Grum : BaseCreature
+	public class Grum : NeturalAnimal
 	{
 		[Constructable]
 		public Grum() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

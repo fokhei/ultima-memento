@@ -9,7 +9,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a pirate corpse" )] 
 
-	public class ElfPirateCaptain : BaseCreature 
+	public class ElfPirateCaptain : EvilHuman 
 	{
 		[Constructable] 
 		public ElfPirateCaptain() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 

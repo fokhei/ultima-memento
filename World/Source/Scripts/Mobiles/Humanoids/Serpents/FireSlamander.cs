@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a salamander corpse" )]
-	public class FireSalamander : BaseCreature
-	{
+	public class FireSalamander : EvilHumanoid
+    {
 		[Constructable]
 		public FireSalamander() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

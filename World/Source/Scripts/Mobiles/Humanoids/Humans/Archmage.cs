@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles 
 { 
 	[CorpseName( "an archmage corpse" )] 
-	public class Archmage : BaseCreature 
+	public class Archmage : EvilHuman 
 	{ 
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ if ( YellHue < 2 ){ return 100; } else { return 0; } } }

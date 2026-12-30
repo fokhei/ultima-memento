@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a lesser elemental corpse" )]
-	public class BloodSpawn : BaseCreature
-	{
+	public class BloodSpawn : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 60.5; } }
 		public override double DispelFocus{ get{ return 20.0; } }
 

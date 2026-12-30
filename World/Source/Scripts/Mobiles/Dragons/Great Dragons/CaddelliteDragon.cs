@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Vordinax's corpse" )]
-	public class CaddelliteDragon : BaseCreature
-	{
+	public class CaddelliteDragon : EvilDragon
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }
@@ -171,12 +171,6 @@ namespace Server.Items
 		{
 			if ( from.InRange( this.GetWorldLocation(), 2 ) )
 			{
-				if ( from is PlayerMobile && Server.Misc.PlayerSettings.GetSpecialsKilled( from, "CaddelliteDragon" ) )
-				{
-					from.SendMessage( "The vault is empty." );
-					return;
-				}
-
 				from.SendSound( 0x3D );
 				from.PrivateOverheadMessage(MessageType.Regular, 1150, false, "You have pulled Vordinax's Vault toward you.", from.NetState);
 
@@ -184,30 +178,37 @@ namespace Server.Items
 				MyChest.Name = "Vordinax's Vault";
 				MyChest.Hue = 0x5B6;
 
-				if ( GetPlayerInfo.LuckyKiller( from.Luck ) )
+				if ( from is PlayerMobile )
 				{
-					Item arty = Loot.RandomArty();
-					MyChest.DropItem( arty );
-				}
-				Server.Misc.PlayerSettings.SetSpecialsKilled( from, "CaddelliteDragon", true );
-				ManualOfItems lexicon = new ManualOfItems();
-					lexicon.Hue = 0x5B6;
-					lexicon.Name = "Chest of Vordinax Relics";
-					lexicon.m_Charges = 1;
-					lexicon.SetItemBonus( new RelicModInfo
+					if ( GetPlayerInfo.LuckyKiller( from.Luck ) && !Server.Misc.PlayerSettings.GetSpecialsKilled( from, "CaddelliteDragon" ) )
 					{
-						Slayer = SlayerName.DragonSlaying,
-					} );
-					lexicon.Owner = from;
-					lexicon.Extra = "of Vordinax the Caddellite Dragon";
-					lexicon.FromWho = "Taken from Vordinax";
-					lexicon.HowGiven = "Acquired by";
-					lexicon.Points = 200;
-					MyChest.DropItem( lexicon );
+						if ( GetPlayerInfo.LuckyKiller( from.Luck ) )
+						{
+							Item arty = Loot.RandomArty();
+							MyChest.DropItem( arty );
+						}
+						Server.Misc.PlayerSettings.SetSpecialsKilled( from, "CaddelliteDragon", true );
+						ManualOfItems lexicon = new ManualOfItems();
+							lexicon.Hue = 0x5B6;
+							lexicon.Name = "Chest of Vordinax Relics";
+							lexicon.m_Charges = 1;
+							lexicon.SetItemBonus( new RelicModInfo
+							{
+								Slayer = SlayerName.DragonSlaying,
+							} );
+							lexicon.Owner = from;
+							lexicon.Extra = "of Vordinax the Caddellite Dragon";
+							lexicon.FromWho = "Taken from Vordinax";
+							lexicon.HowGiven = "Acquired by";
+							lexicon.Points = 200;
+							MyChest.DropItem( lexicon );
+					}
+				}
 
 				MyChest.MoveToWorld( from.Location, from.Map );
 
 				LoggingFunctions.LogGenericQuest( from, "defeated Vordinax the Caddellite Dragon" );
+				this.Delete();
 			}
 			else
 			{

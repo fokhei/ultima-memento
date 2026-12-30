@@ -6,8 +6,8 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a cave fisher corpse" )]
-	public class CaveFisher : BaseCreature
-	{
+	public class CaveFisher : EvilInsect
+    {
 		private Timer m_Timer;
 
 		public override int BreathPhysicalDamage{ get{ return 50; } }

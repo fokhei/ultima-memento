@@ -9,7 +9,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly essence" )]
-	public class Kull : BaseCreature
+	public class Kull : EvilUndead
 	{
 		[Constructable]
 		public Kull() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

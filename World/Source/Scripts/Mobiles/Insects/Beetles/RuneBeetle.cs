@@ -7,8 +7,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rune beetle corpse" )]
-	public class RuneBeetle : BaseCreature
-	{
+	public class RuneBeetle : EvilInsect
+    {
 		public override WeaponAbility GetWeaponAbility()
 		{
 			return WeaponAbility.BleedAttack;

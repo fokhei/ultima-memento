@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a tritun corpse" )]
-	public class Tritun : BaseCreature
-	{
+	public class Tritun : EvilHumanoid
+    {
 		[Constructable]
 		public Tritun() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

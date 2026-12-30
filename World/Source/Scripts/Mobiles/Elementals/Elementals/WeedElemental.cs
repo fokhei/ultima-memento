@@ -9,8 +9,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of weeds" )]
-	public class WeedElemental : BaseCreature
-	{
+	public class WeedElemental : EvilElemental
+    {
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 35.0; } }
 

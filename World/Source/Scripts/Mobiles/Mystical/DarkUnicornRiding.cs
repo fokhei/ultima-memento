@@ -6,7 +6,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a unicorn corpse" )]
-	public class DarkUnicornRiding : BaseMount
+	public class DarkUnicornRiding : NeturalMountable
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }

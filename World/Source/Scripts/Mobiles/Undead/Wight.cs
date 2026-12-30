@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a rotting corpse" )]
-	public class Wight : BaseCreature
-	{
+	public class Wight : EvilUndead
+    {
 		[Constructable]
 		public Wight() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

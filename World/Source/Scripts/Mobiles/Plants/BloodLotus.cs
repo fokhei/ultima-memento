@@ -8,7 +8,7 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a blood lotus corpse" )]
-	public class BloodLotus : BaseCreature
+	public class BloodLotus : EvilPlant
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

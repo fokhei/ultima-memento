@@ -7,7 +7,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dryad's corpse" )]
-	public class xDryad : BaseCreature
+	public class xDryad : BaseGood
 	{
 		[Constructable]
 		public xDryad() : base( AIType.AI_Mage, FightMode.Evil, 10, 1, 0.2, 0.4 )

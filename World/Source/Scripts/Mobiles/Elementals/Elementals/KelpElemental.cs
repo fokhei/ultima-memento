@@ -9,8 +9,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a patch of kelp" )]
-	public class KelpElemental : BaseCreature
-	{
+	public class KelpElemental : EvilElemental
+    {
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

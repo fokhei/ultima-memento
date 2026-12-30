@@ -2,12 +2,11 @@ using System;
 using Server;
 using Server.Items;
 using System.Collections;
-using Server.Spells;
 
 namespace Server.Mobiles
 {
 	[CorpseName( "a strange mist" )]
-	public class GasCloud : BaseCreature
+	public class GasCloud : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 		public override double DispelDifficulty{ get{ return 100.0; } }
@@ -90,7 +89,7 @@ namespace Server.Mobiles
 							}
 						}
 
-						if ( addTarget && CanBeHarmful( m, false ) && SpellHelper.ValidIndirectTarget( GetMaster() ?? this, m ) )
+						if ( addTarget )
 						{
 							targets.Add( m );
 						}

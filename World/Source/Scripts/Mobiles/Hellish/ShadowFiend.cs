@@ -4,8 +4,8 @@ using Server.Items;
 
 namespace Server.Mobiles
 {
-	public class ShadowFiend : BaseCreature
-	{
+	public class ShadowFiend : EvilHellish
+    {
 		private UnhideTimer m_Timer;
 
 		[Constructable]

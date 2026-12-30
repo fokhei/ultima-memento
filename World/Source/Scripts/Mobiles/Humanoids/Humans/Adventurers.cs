@@ -6,7 +6,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an adventurer corpse" )]
-	public class Adventurers : BaseCreature
+	public class Adventurers : BaseGood
 	{
 		public int CitizenType;
 		[CommandProperty(AccessLevel.Owner)]

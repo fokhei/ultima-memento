@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "an orcish corpse" )] 
-	public class OrkRogue : BaseCreature
-	{
+	public class OrkRogue : EvilHumanoid
+    {
 		public override int BreathPhysicalDamage{ get{ if ( YellHue == 2 ){ return 50; } else { return 100; } } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

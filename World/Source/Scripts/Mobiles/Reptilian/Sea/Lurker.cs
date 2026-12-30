@@ -7,8 +7,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a lurker corpse" )]
-	public class Lurker : BaseCreature
-	{
+	public class Lurker : EvilReptillian
+    {
 		[Constructable]
 		public Lurker() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

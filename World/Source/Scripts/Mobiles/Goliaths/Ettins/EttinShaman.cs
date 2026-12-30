@@ -8,8 +8,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ettin corpse" )]
-	public class EttinShaman : BaseCreature
-	{
+	public class EttinShaman : EvilGoliath
+    {
 		[Constructable]
 		public EttinShaman() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

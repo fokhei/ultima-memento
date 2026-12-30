@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an antaur corpse" )] // TODO: Corpse name?
-	public class AntaurKing : BaseCreature
-	{
+	public class AntaurKing : EvilInsect
+    {
 		[Constructable]
 		public AntaurKing() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -5,7 +5,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a horse corpse" )]
 	[TypeAlias( "Server.Mobiles.BrownHorse", "Server.Mobiles.DirtyHorse", "Server.Mobiles.GrayHorse", "Server.Mobiles.TanHorse" )]
-	public class Horse : BaseMount
+	public class Horse : NeturalMountable
 	{
 		private static int[] m_IDs = new int[]
 			{

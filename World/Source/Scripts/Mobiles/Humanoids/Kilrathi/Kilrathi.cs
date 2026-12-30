@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a kilrathi corpse" )]
-	public class Kilrathi : BaseCreature
+	public class Kilrathi : EvilHumanoid
 	{
 		[Constructable]
 		public Kilrathi() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

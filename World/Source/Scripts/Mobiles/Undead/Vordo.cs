@@ -12,8 +12,8 @@ using Server.Engines.PartySystem;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly essence" )]
-	public class Vordo : BaseCreature 
-	{ 
+	public class Vordo : EvilUndead
+    { 
 		[Constructable] 
 		public Vordo() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 ) 
 		{

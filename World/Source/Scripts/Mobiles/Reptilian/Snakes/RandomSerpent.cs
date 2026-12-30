@@ -6,8 +6,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName("an anaconda corpse")]
-	public class RandomSerpent : BaseCreature
-	{
+	public class RandomSerpent : EvilReptillian
+    {
 		public static Poison m_Poison;
 		public static int m_Treasure;
 

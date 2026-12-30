@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a drakkhen corpse" )]
-	public class DrakkhenRed : BaseMount
+	public class DrakkhenRed : EvilMountable
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }
@@ -83,8 +83,8 @@ namespace Server.Mobiles
 		}
 	}
 	[CorpseName( "a drakkhen corpse" )]
-	public class DrakkhenBlack : BaseMount
-	{
+	public class DrakkhenBlack : EvilMountable
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }
 		public override void BreathDealDamage( Mobile target, int form ){ base.BreathDealDamage( target, 17 ); }

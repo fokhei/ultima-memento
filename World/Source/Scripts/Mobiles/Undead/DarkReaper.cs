@@ -6,8 +6,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a reaper corpse" )]
-	public class DarkReaper : BaseCreature
-	{
+	public class DarkReaper : EvilUndead
+    {
 		[Constructable]
 		public DarkReaper() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

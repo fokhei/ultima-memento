@@ -7,7 +7,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a mantis corpse" )]
 	[TypeAlias( "Server.Mobiles.Mantis" )]
-	public class Mantis : BaseCreature
+	public class Mantis : EvilInsect
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a seal corpse" )]
-	public class Walrus : BaseCreature
+	public class Walrus : NeturalAnimal
 	{
 		[Constructable]
 		public Walrus() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )

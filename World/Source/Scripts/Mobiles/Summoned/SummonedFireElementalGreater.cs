@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fire elemental corpse" )]
-	public class SummonedFireElementalGreater : BaseCreature
+	public class SummonedFireElementalGreater : EvilSummoned
 	{
 		public override double DispelDifficulty{ get{ return 117.5; } }
 		public override double DispelFocus{ get{ return 45.0; } }

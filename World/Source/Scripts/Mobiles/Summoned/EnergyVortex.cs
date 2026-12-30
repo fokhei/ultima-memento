@@ -6,7 +6,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a vortex corpse" )]
-	public class EnergyVortex : BaseCreature
+	public class EnergyVortex : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath { get { return true; } }
 

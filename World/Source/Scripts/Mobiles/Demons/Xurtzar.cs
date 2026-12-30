@@ -14,8 +14,8 @@ using Server.Regions;
 namespace Server.Mobiles
 {
 	[CorpseName( "Xurtzar's corpse" )]
-	public class Xurtzar : BaseCreature
-	{
+	public class Xurtzar : EvilDemon
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }
@@ -150,12 +150,6 @@ namespace Server.Items
 		{
 			if ( from.InRange( this.GetWorldLocation(), 2 ) )
 			{
-				if ( from is PlayerMobile && Server.Misc.PlayerSettings.GetSpecialsKilled( from, "Xurtzar" ) )
-				{
-					from.SendMessage( "The vault is empty." );
-					return;
-				}
-
 				from.SendSound( 0x3D );
 				from.PrivateOverheadMessage(MessageType.Regular, 1150, false, "You have pulled Xurtzar's Vault toward you.", from.NetState);
 
@@ -163,30 +157,37 @@ namespace Server.Items
 				MyChest.Name = "Xurtzar's Vault";
 				MyChest.Hue = 0x490;
 
-				if ( GetPlayerInfo.LuckyKiller( from.Luck ) )
+				if ( from is PlayerMobile )
 				{
-					Item arty = Loot.RandomArty();
-					MyChest.DropItem( arty );
-				}
-				Server.Misc.PlayerSettings.SetSpecialsKilled( from, "Xurtzar", true );
-				ManualOfItems lexicon = new ManualOfItems();
-					lexicon.Hue = 0x490;
-					lexicon.Name = "Chest of Xurtzar Relics";
-					lexicon.m_Charges = 1;
-					lexicon.SetItemBonus( new RelicModInfo
+					if ( GetPlayerInfo.LuckyKiller( from.Luck ) && !Server.Misc.PlayerSettings.GetSpecialsKilled( from, "Xurtzar" ) )
 					{
-						Slayer = SlayerName.DaemonDismissal,
-					} );
-					lexicon.Owner = from;
-					lexicon.Extra = "of Xurtzar the caddellite dragon";
-					lexicon.FromWho = "Taken from Xurtzar";
-					lexicon.HowGiven = "Acquired by";
-					lexicon.Points = 200;
-					MyChest.DropItem( lexicon );
+						if ( GetPlayerInfo.LuckyKiller( from.Luck ) )
+						{
+							Item arty = Loot.RandomArty();
+							MyChest.DropItem( arty );
+						}
+						Server.Misc.PlayerSettings.SetSpecialsKilled( from, "Xurtzar", true );
+						ManualOfItems lexicon = new ManualOfItems();
+							lexicon.Hue = 0x490;
+							lexicon.Name = "Chest of Xurtzar Relics";
+							lexicon.m_Charges = 1;
+							lexicon.SetItemBonus( new RelicModInfo
+							{
+								Slayer = SlayerName.DaemonDismissal,
+							} );
+							lexicon.Owner = from;
+							lexicon.Extra = "of Xurtzar the caddellite dragon";
+							lexicon.FromWho = "Taken from Xurtzar";
+							lexicon.HowGiven = "Acquired by";
+							lexicon.Points = 200;
+							MyChest.DropItem( lexicon );
+					}
+				}
 
 				MyChest.MoveToWorld( from.Location, from.Map );
 
 				LoggingFunctions.LogGenericQuest( from, "defeated Xurtzar the caddellite dragon" );
+				this.Delete();
 			}
 			else
 			{

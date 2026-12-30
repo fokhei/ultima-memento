@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pile of wood" )]
-	public class DriftwoodElemental : BaseCreature
-	{
+	public class DriftwoodElemental : EvilElemental
+    {
 		[Constructable]
 		public DriftwoodElemental() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a blade spirit corpse" )]
-	public class IceBladeSpirits : BaseCreature
+	public class IceBladeSpirits : EvilSummoned
 	{
 		public override bool AlwaysAttackable{ get{ return true; } }
 		public override bool DeleteCorpseOnDeath { get { return true; } }

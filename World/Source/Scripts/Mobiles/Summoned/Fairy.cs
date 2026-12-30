@@ -6,7 +6,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a Fairy corpse" )]
-	public class Fairy : BaseCreature
+	public class Fairy : EvilSummoned
 	{
 		public override bool DeleteCorpseOnDeath{ get{ return true; } }
 

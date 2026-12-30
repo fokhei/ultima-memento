@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a pirate corpse" )] 
-	public class PirateCrew : BaseCreature
-	{
+	public class PirateCrew : EvilHuman
+    {
 		[Constructable]
 		public PirateCrew() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

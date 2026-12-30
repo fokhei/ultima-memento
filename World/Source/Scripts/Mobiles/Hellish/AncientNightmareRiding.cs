@@ -6,7 +6,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a nightmare corpse" )]
-	public class AncientNightmareRiding : BaseMount
+	public class AncientNightmareRiding : EvilMountable
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }

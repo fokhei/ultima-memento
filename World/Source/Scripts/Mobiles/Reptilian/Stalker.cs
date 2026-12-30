@@ -5,7 +5,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a stalker corpse" )]
-	public class Stalker : BaseCreature
+	public class Stalker : EvilReptillian
 	{
 		[Constructable]
 		public Stalker() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

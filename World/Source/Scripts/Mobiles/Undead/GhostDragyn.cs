@@ -10,8 +10,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly essence" )]
 	[TypeAlias( "Server.Mobiles.GhostDragyn" )]
-	public class GhostDragyn : BaseMount
-	{
+	public class GhostDragyn : EvilMountable
+    {
 		public override int BreathPhysicalDamage{ get{ return 0; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 100; } }

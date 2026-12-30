@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a hippogriff corpse" )]
-	public class HippogriffRiding : BaseMount
+	public class HippogriffRiding : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

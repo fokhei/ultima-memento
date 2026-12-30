@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghostly corpse" )]
-	public class SeaGhost : BaseCreature
-	{
+	public class SeaGhost : EvilUndead
+    {
 		[Constructable]
 		public SeaGhost() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

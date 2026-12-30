@@ -7,8 +7,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fallen tree" )]
-	public class EvilEnt : BaseCreature
-	{
+	public class EvilEnt : EvilPlant
+    {
 		public override int BreathPhysicalDamage{ get{ return 100; } }
 		public override int BreathFireDamage{ get{ return 0; } }
 		public override int BreathColdDamage{ get{ return 0; } }

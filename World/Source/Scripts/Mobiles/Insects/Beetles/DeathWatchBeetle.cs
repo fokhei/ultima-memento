@@ -7,7 +7,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "an insect corpse" )]
 	[TypeAlias( "Server.Mobiles.DeathWatchBeetle" )]
-	public class DeathwatchBeetle : BaseCreature
+	public class DeathwatchBeetle : EvilInsect
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

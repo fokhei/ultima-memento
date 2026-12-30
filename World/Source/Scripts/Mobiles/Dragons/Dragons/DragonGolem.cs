@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a broken machine" )]
-	public class DragonGolem : BaseCreature
+	public class DragonGolem : EvilDragon
 	{
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }
 		public override bool HasBreath{ get{ return true; } }

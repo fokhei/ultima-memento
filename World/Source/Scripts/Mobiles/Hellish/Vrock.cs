@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a vrock corpse" )]
-	public class Vrock : BaseCreature
-	{
+	public class Vrock : EvilHellish
+    {
 		private Timer m_Timer;
 
 		public override WeaponAbility GetWeaponAbility()

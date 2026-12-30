@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an arcticonda corpse" )]
-	public class GiantIceWorm : BaseCreature
-	{
+	public class GiantIceWorm : EvilReptillian
+    {
 		public override bool SubdueBeforeTame { get { return true; } }
 
 		[Constructable]

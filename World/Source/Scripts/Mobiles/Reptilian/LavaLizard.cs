@@ -6,7 +6,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a lava lizard corpse" )]
 	[TypeAlias( "Server.Mobiles.Lavalizard" )]
-	public class LavaLizard : BaseCreature
+	public class LavaLizard : EvilReptillian
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override double BreathEffectDelay{ get{ return 0.1; } }

@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an insect corpse" )] // TODO: Corpse name?
-	public class Shaclaw : BaseCreature
-	{
+	public class Shaclaw : EvilInsect
+    {
 		[Constructable]
 		public Shaclaw() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

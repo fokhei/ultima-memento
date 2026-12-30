@@ -6,8 +6,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ophidian corpse" )]
-	public class OphidianWarrior : BaseCreature
-	{
+	public class OphidianWarrior : EvilHumanoid
+    {
 		private static string[] m_Names = new string[]
 			{
 				"an ophidian warrior",

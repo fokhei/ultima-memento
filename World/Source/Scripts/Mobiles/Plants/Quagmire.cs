@@ -4,8 +4,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a quagmire corpse" )]
-	public class Quagmire : BaseCreature
-	{
+	public class Quagmire : EvilPlant
+    {
 		[Constructable]
 		public Quagmire() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.4, 0.8 )
 		{

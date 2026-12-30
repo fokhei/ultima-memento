@@ -5,8 +5,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "an ophidian corpse" )]
-	public class OphidianMatriarch : BaseCreature
-	{
+	public class OphidianMatriarch : EvilHumanoid
+    {
 		[Constructable]
 		public OphidianMatriarch() : base( AIType.AI_Mage, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

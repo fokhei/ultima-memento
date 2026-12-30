@@ -4,7 +4,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a wolf corpse" )]
-	public class Worg : BaseCreature
+	public class Worg : EvilAnimal
 	{
 		[Constructable]
 		public Worg() : base( AIType.AI_Animal, FightMode.Closest, 10, 1, 0.2, 0.4 )

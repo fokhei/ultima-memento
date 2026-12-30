@@ -8,8 +8,8 @@ using Server.Network;
 namespace Server.Mobiles
 {
 	[CorpseName( "a cultist corpse" )]
-	public class BloodAssassin : BaseCreature
-	{
+	public class BloodAssassin : EvilHuman
+    {
 		[Constructable]
 		public BloodAssassin() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

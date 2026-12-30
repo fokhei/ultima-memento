@@ -4,7 +4,7 @@ using Server.Mobiles;
 namespace Server.Mobiles
 {
 	[CorpseName( "a cow corpse" )]
-	public class Cow : BaseCreature
+	public class Cow : NeturalAnimal
 	{
 		private DateTime m_MilkedOn;
 

@@ -5,8 +5,8 @@ using Server.Engines.Plants;
 namespace Server.Mobiles
 {
 	[CorpseName( "a kuthulu corpse" )]
-	public class Kuthulu : BaseCreature
-	{
+	public class Kuthulu : EvilUnusal
+    {
 		private Timer m_Timer;
 
 		[Constructable]

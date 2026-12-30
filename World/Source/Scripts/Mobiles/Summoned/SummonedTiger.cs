@@ -1,13 +1,12 @@
 using System;
 using System.Collections;
 using Server.Items;
-using Server.Spells.Shinobi;
 using Server.Targeting;
 
 namespace Server.Mobiles
 {
 	[CorpseName( "a feline corpse" )]
-	public class SummonedTiger : BaseCreature
+	public class SummonedTiger : EvilSummoned
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{
@@ -48,14 +47,6 @@ namespace Server.Mobiles
 
 			VirtualArmor = 34;
 			ControlSlots = 2;
-		}
-
-		public override void OnGaveMeleeAttack( Mobile defender )
-		{
-			base.OnGaveMeleeAttack( defender );
-
-			if ( 0.2 > Utility.RandomDouble() )
-				TigerStrength.ImbueNearbyAlly( this );
 		}
 
 		public SummonedTiger( Serial serial ) : base( serial )

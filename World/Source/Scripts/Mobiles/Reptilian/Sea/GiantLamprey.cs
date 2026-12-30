@@ -6,8 +6,8 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a sleech corpse" )]
-	public class GiantLamprey : BaseCreature
-	{
+	public class GiantLamprey : EvilReptillian
+    {
 		[Constructable]
 		public GiantLamprey () : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )
 		{

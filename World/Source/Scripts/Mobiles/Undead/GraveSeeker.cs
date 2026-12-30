@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ghastly corpse" )]
-	public class GraveSeeker : BaseCreature
-	{
+	public class GraveSeeker : EvilUndead
+    {
 		private Timer m_Timer;
 
 		[Constructable]

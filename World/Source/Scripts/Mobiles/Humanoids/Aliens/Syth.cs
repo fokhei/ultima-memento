@@ -4,7 +4,7 @@ using Server.Items;
 
 namespace Server.Mobiles 
 { 
-	public class Syth : BaseCreature 
+	public class Syth : EvilHuman 
 	{
 		public int actionCount;
 		[CommandProperty(AccessLevel.Owner)]

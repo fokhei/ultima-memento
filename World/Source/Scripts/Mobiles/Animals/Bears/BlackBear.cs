@@ -5,8 +5,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a bear corpse" )]
 	[TypeAlias( "Server.Mobiles.Bear" )]
-	public class BlackBear : BaseCreature
-	{
+	public class BlackBear : NeturalAnimal
+    {
 		[Constructable]
 		public BlackBear() : base( AIType.AI_Animal, FightMode.Aggressor, 10, 1, 0.2, 0.4 )
 		{

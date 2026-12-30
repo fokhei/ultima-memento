@@ -9,7 +9,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles
 {
 	[CorpseName( "a teradactyl corpse" )]
-	public class Teradactyl : BaseMount
+	public class Teradactyl : EvilMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

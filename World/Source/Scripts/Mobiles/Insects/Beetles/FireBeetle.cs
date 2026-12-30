@@ -6,8 +6,8 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a fire beetle corpse" )]
 	[Server.Engines.Craft.Forge]
-	public class FireBeetle : BaseMount
-	{
+	public class FireBeetle : EvilMountable
+    {
 		public override bool SubdueBeforeTame{ get{ return true; } } // Must be beaten into submission
 		public virtual double BoostedSpeed{ get{ return 0.1; } }
 		public override bool ReduceSpeedWithDamage{ get{ return false; } }

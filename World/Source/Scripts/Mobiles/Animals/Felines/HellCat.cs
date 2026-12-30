@@ -6,7 +6,7 @@ namespace Server.Mobiles
 {
 	[CorpseName( "a hell cat corpse" )]
 	[TypeAlias( "Server.Mobiles.Hellcat" )]
-	public class HellCat : BaseCreature
+	public class HellCat : EvilAnimal
 	{
 		public override bool HasBreath{ get{ return true; } }
 		public override bool ReacquireOnMovement{ get{ return !Controlled; } }

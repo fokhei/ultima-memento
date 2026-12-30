@@ -5,7 +5,7 @@ using Server.Items;
 namespace Server.Mobiles
 {
 	[CorpseName( "a fox corpse" )]
-	public class MysticalFox : BaseCreature
+	public class MysticalFox : EvilMystical
 	{
 
 		[Constructable]

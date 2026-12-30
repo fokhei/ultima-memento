@@ -10,7 +10,7 @@ using Server.ContextMenus;
 namespace Server.Mobiles 
 {
 	[CorpseName( "an animal corpse" )] 
-	public class PackBeast : BaseCreature
+	public class PackBeast : NeturalPackAnimal
 	{
 		private DateTime m_NextTalking;
 		public DateTime NextTalking{ get{ return m_NextTalking; } set{ m_NextTalking = value; } }

@@ -7,8 +7,8 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a ratman archer corpse" )]
-	public class RatmanArcher : BaseCreature
-	{
+	public class RatmanArcher : EvilHumanoid
+    {
 		public override InhumanSpeech SpeechType{ get{ return InhumanSpeech.Ratman; } }
 
 		[Constructable]

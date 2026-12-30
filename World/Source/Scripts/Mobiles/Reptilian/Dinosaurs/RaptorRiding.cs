@@ -6,7 +6,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dinosaur corpse" )]
-	public class RaptorRiding : BaseMount
+	public class RaptorRiding : EvilMountable
 	{
 		[Constructable]
 		public RaptorRiding() : this( "a raptor" )

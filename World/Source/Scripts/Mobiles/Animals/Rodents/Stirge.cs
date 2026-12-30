@@ -7,7 +7,7 @@ using System.Collections;
 namespace Server.Mobiles
 {
 	[CorpseName( "a stirge corpse" )]
-	public class Stirge : BaseCreature
+	public class Stirge : EvilAnimal
 	{
 		[Constructable]
 		public Stirge() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 )

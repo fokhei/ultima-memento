@@ -8,7 +8,7 @@ using Server.Network;
 namespace Server.Mobiles 
 {
 	[CorpseName( "an elven corpse" )] 
-	public class ElfBerserker : BaseCreature 
+	public class ElfBerserker : EvilHuman 
 	{
 		[Constructable] 
 		public ElfBerserker() : base( AIType.AI_Melee, FightMode.Closest, 10, 1, 0.2, 0.4 ) 

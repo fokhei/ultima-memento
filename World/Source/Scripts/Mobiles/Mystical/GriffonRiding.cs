@@ -6,7 +6,7 @@ using Server.Targeting;
 namespace Server.Mobiles
 {
 	[CorpseName( "a griffon corpse" )]
-	public class GriffonRiding : BaseMount
+	public class GriffonRiding : NeturalMountable
 	{
 		public override WeaponAbility GetWeaponAbility()
 		{

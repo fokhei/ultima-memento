@@ -8,7 +8,7 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a dire boar corpse" )]
-	public class DireBoar : BaseCreature
+	public class DireBoar : EvilAnimal
 	{
 		[Constructable]
 		public DireBoar() : base( AIType.AI_Melee,FightMode.Closest, 10, 1, 0.2, 0.4 )

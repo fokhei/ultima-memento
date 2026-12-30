@@ -7,8 +7,8 @@ using Server.Misc;
 namespace Server.Mobiles
 {
 	[CorpseName( "a leviathan corpse" )]
-	public class Leviathan : BaseCreature
-	{
+	public class Leviathan : EvilReptillian
+    {
 		public override bool HasBreath{ get{ return true; } }
 		public override int BreathPhysicalDamage{ get{ return 70; } } // TODO: Verify damage type
 		public override int BreathColdDamage{ get{ return 30; } }
