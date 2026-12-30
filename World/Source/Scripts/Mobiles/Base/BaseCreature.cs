@@ -9377,8 +9377,19 @@ namespace Server.Mobiles
 			if ( GetMaster() is PlayerMobile && NameHue > 0 && !( this is HenchmanMonster || this is HenchmanFighter || this is HenchmanWizard || this is HenchmanArcher ) ){ NameHue = -1; }
 		}
 
+		public void avoidNoHome()
+		{
+            if (this.Home == Point3D.Zero && this.Location != Point3D.Zero)
+            {
+                this.Home = this.Location;
+            }
+        }
+
+
 		public virtual void OnThink()
 		{
+			this.avoidNoHome();
+			
 			if ( EmoteHue > 10000 )
 			{
 				bool keepMe = false;

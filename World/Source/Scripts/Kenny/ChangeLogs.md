@@ -1,6 +1,8 @@
 # Kenny's Change Logs
 
 
+- [fix] Creature in zero locaiton bug
+
 - [feature] CategorizedAddGump: mobile section improvement
     - re-design the mobiles catagery
 
