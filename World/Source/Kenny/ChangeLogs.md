@@ -1,5 +1,13 @@
 # Kenny's Change Logs
 
+- [feature] GenCategorization improvement
+    - alias command `[gencat]`
+    - supports the use of `#` as a comment in cfg
+    - supports the use of the `!` prefix in cfg to indicate temporary exclusion
+    - supports the use of the `!!` prefix in cfg to indicate permanent exclusion
+    - supports using directories without brackets in cfg files (no class directories)
+    - blank lines in cfg files no longer cause errors; they are simply skipped
+    - empty classes in cfg files are no longer processed; they are simply skipped
 
 - [fix] Add AddGump
     - remove non-existent items and mobiles

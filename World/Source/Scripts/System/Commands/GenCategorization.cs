@@ -11,6 +11,7 @@ namespace Server.Commands
 	public class Categorization
 	{
 		private static CategoryEntry m_RootItems, m_RootMobiles;
+		private static ArrayList m_GlobalExcludes = new ArrayList();
 
 		public static CategoryEntry Items
 		{
@@ -34,9 +35,32 @@ namespace Server.Commands
 			}
 		}
 
+		internal static void AddGlobalExclude( Type type )
+		{
+			if ( type != null && !m_GlobalExcludes.Contains( type ) )
+				m_GlobalExcludes.Add( type );
+		}
+
+		public static bool IsGlobalExcluded( Type type )
+		{
+			if ( type == null )
+				return false;
+
+			for ( int i = 0; i < m_GlobalExcludes.Count; ++i )
+			{
+				Type ex = (Type)m_GlobalExcludes[i];
+
+				if ( type == ex || type.IsSubclassOf( ex ) )
+					return true;
+			}
+
+			return false;
+		}
+
 		public static void Initialize()
 		{
 			CommandSystem.Register( "RebuildCategorization", AccessLevel.Administrator, new CommandEventHandler( RebuildCategorization_OnCommand ) );
+			CommandSystem.Register( "GenCat", AccessLevel.Administrator, new CommandEventHandler( RebuildCategorization_OnCommand ) );
 		}
 
 		[Usage( "RebuildCategorization" )]
@@ -163,6 +187,8 @@ namespace Server.Commands
 
 		private static CategoryEntry Load( ArrayList types, string config )
 		{
+			m_GlobalExcludes.Clear();
+
 			CategoryLine[] lines = CategoryLine.Load( config );
 
 			if ( lines.Length > 0 )
@@ -213,6 +239,10 @@ namespace Server.Commands
 			for ( int i = 0; i < list.Count; ++i )
 			{
 				Type type = (Type)list[i];
+
+				if ( IsGlobalExcluded( type ) )
+					continue;
+
 				CategoryEntry match = GetDeepestMatch( root, type );
 
 				if ( match == null )
@@ -230,7 +260,7 @@ namespace Server.Commands
 
 		private static CategoryEntry GetDeepestMatch( CategoryEntry root, Type type )
 		{
-			if ( !root.IsMatch( type ) )
+			if ( IsGlobalExcluded( type ) || root.IsExcluded( type ) )
 				return null;
 
 			for ( int i = 0; i < root.SubCategories.Length; ++i )
@@ -241,7 +271,10 @@ namespace Server.Commands
 					return check;
 			}
 
-			return root;
+			if ( root.IsMatch( type ) )
+				return root;
+
+			return null;
 		}
 	}
 
@@ -293,12 +326,14 @@ namespace Server.Commands
 	{
 		private string m_Title;
 		private Type[] m_Matches;
+		private Type[] m_Excludes;
 		private CategoryEntry[] m_SubCategories;
 		private CategoryEntry m_Parent;
 		private ArrayList m_Matched;
 
 		public string Title{ get{ return m_Title; } }
 		public Type[] Matches{ get{ return m_Matches; } }
+		public Type[] Excludes{ get{ return m_Excludes; } }
 		public CategoryEntry Parent{ get{ return m_Parent; } }
 		public CategoryEntry[] SubCategories{ get{ return m_SubCategories; } }
 		public ArrayList Matched{ get{ return m_Matched; } }
@@ -307,6 +342,7 @@ namespace Server.Commands
 		{
 			m_Title = "(empty)";
 			m_Matches = new Type[0];
+			m_Excludes = new Type[0];
 			m_SubCategories = new CategoryEntry[0];
 			m_Matched = new ArrayList();
 		}
@@ -317,11 +353,26 @@ namespace Server.Commands
 			m_Title = title;
 			m_SubCategories = subCats;
 			m_Matches = new Type[0];
+			m_Excludes = new Type[0];
 			m_Matched = new ArrayList();
+		}
+
+		public bool IsExcluded( Type type )
+		{
+			for ( int i = 0; i < m_Excludes.Length; ++i )
+			{
+				if ( type == m_Excludes[i] || type.IsSubclassOf( m_Excludes[i] ) )
+					return true;
+			}
+
+			return false;
 		}
 
 		public bool IsMatch( Type type )
 		{
+			if ( Categorization.IsGlobalExcluded( type ) || IsExcluded( type ) )
+				return false;
+
 			bool isMatch = false;
 
 			for ( int i = 0; !isMatch && i < m_Matches.Length; ++i )
@@ -338,45 +389,76 @@ namespace Server.Commands
 
 			int start = text.IndexOf( '(' );
 
+			ArrayList matchList = new ArrayList();
+			ArrayList excludeList = new ArrayList();
+
 			if ( start < 0 )
-				throw new FormatException( String.Format( "Input string not correctly formatted ('{0}')", text ) );
-
-			m_Title = text.Substring( 0, start ).Trim();
-
-			int end = text.IndexOf( ')', ++start );
-
-			if ( end < start )
-				throw new FormatException( String.Format( "Input string not correctly formatted ('{0}')", text ) );
-
-			text = text.Substring( start, end-start );
-			string[] split = text.Split( ';' );
-
-			ArrayList list = new ArrayList();
-
-			for ( int i = 0; i < split.Length; ++i )
 			{
-				Type type = ScriptCompiler.FindTypeByName( split[i].Trim() );
+				m_Title = text.Trim();
+			}
+			else
+			{
+				m_Title = text.Substring( 0, start ).Trim();
 
-				if ( type == null )
-					Console.WriteLine( "Match type not found ('{0}')", split[i].Trim() );
-				else
-					list.Add( type );
+				int end = text.IndexOf( ')', ++start );
+
+				if ( end < start )
+					throw new FormatException( String.Format( "Input string not correctly formatted ('{0}')", text ) );
+
+				string inner = text.Substring( start, end - start );
+				string[] split = inner.Split( ';' );
+
+				for ( int i = 0; i < split.Length; ++i )
+				{
+					string token = split[i].Trim();
+
+					if ( token.Length == 0 )
+						continue;
+
+					bool isGlobalExclude = false;
+					bool isExclude = false;
+
+					if ( token.StartsWith( "!!" ) )
+					{
+						isGlobalExclude = true;
+						token = token.Substring( 2 ).Trim();
+					}
+					else if ( token.StartsWith( "!" ) )
+					{
+						isExclude = true;
+						token = token.Substring( 1 ).Trim();
+					}
+
+					if ( token.Length == 0 )
+						continue;
+
+					Type type = ScriptCompiler.FindTypeByName( token );
+
+					if ( type == null )
+						Console.WriteLine( "Match type not found ('{0}')", token );
+					else if ( isGlobalExclude )
+						Categorization.AddGlobalExclude( type );
+					else if ( isExclude )
+						excludeList.Add( type );
+					else
+						matchList.Add( type );
+				}
 			}
 
-			m_Matches = (Type[])list.ToArray( typeof( Type ) );
-			list.Clear();
+			m_Matches = (Type[])matchList.ToArray( typeof( Type ) );
+			m_Excludes = (Type[])excludeList.ToArray( typeof( Type ) );
+
+			ArrayList subList = new ArrayList();
 
 			int ourIndentation = lines[index].Indentation;
 
 			++index;
 
 			while ( index < lines.Length && lines[index].Indentation > ourIndentation )
-				list.Add( new CategoryEntry( this, lines, ref index ) );
+				subList.Add( new CategoryEntry( this, lines, ref index ) );
 
-			m_SubCategories = (CategoryEntry[])list.ToArray( typeof( CategoryEntry ) );
-			list.Clear();
-
-			m_Matched = list;
+			m_SubCategories = (CategoryEntry[])subList.ToArray( typeof( CategoryEntry ) );
+			m_Matched = new ArrayList();
 		}
 	}
 
@@ -416,7 +498,14 @@ namespace Server.Commands
 					string line;
 
 					while ( (line = ip.ReadLine()) != null )
+					{
+						string trimmed = line.TrimStart();
+
+						if ( trimmed.Length == 0 || trimmed.StartsWith( "#" ) )
+							continue;
+
 						list.Add( new CategoryLine( line ) );
+					}
 				}
 			}
 
