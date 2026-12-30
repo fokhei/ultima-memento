@@ -35,7 +35,7 @@ namespace Server.Gumps
 			}
 			else
 			{
-				CommandSystem.Handle( from, String.Format( "{0}Add {1}", CommandSystem.Prefix, m_Type.Name ) );
+				CommandSystem.Handle( from, String.Format( "{0}m Add {1}", CommandSystem.Prefix, m_Type.Name ) );
 
 				from.SendGump( new CategorizedAddGump( from, m_Parent, page ) );
 			}
@@ -198,8 +198,8 @@ namespace Server.Gumps
 		private static readonly int NextLabelOffsetX = -29;
 		private static readonly int NextLabelOffsetY = 0;
 
-		private static readonly int EntryWidth = 180;
-		private static readonly int EntryCount = 15;
+		private static readonly int EntryWidth = 260;
+		private static readonly int EntryCount = 16;
 
 		private static readonly int TotalWidth = OffsetSize + EntryWidth + OffsetSize + SetWidth + OffsetSize;
 		private static readonly int TotalHeight = OffsetSize + ((EntryHeight + OffsetSize) * (EntryCount + 1));
@@ -325,9 +325,9 @@ namespace Server.Gumps
 					if ( itemID != 1 && bounds.Height < (EntryHeight * 2) )
 					{
 						if ( bounds.Height < EntryHeight )
-							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + (EntryHeight / 2) - (bounds.Height / 2) - bounds.Y, itemID );
+							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + (EntryHeight / 2) - (bounds.Height / 2) - bounds.Y, itemID , obj.Hue);
 						else
-							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + EntryHeight - 1 - bounds.Height - bounds.Y, itemID );
+							AddItem( x - OffsetSize - 22 - ((i % 2) * 44) - (bounds.Width / 2) - bounds.X, y + EntryHeight - 1 - bounds.Height - bounds.Y, itemID, obj.Hue);
 					}
 				}
 			}

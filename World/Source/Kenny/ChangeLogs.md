@@ -1,5 +1,11 @@
 # Kenny's Change Logs
 
+
+- [feature] CategorizedAddGump improvement
+    - fix no hue bug
+    - use `[m add` command
+    - size adjustment
+
 - [feature] AddGump improvement
     - render items preview
     - allow empty string keyword
