@@ -1,5 +1,9 @@
 # Kenny's Change Logs
 
+- [fix] remove hardcode limitations
+    - S_StatGainDelay
+    - S_SkillBoost
+
 - [feature] options for delay of the war quest
 
 - [feature] options for summon henchmen anywhere

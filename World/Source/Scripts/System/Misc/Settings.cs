@@ -7,7 +7,7 @@ namespace Server
     class MyServerSettings
     {
 		public const int DEFAULT_SKILL_COUNT = 10;
-		public const int MAX_BONUS_SKILL_COUNT = 10;
+		 //public const int MAX_BONUS_SKILL_COUNT = 10;
 
 		public static void UpdateWarning()
 		{
@@ -83,7 +83,7 @@ namespace Server
 			// THIS IS NOT ADVISED, BUT YOU CAN CHANGE THE TIME BETWEEN STAT GAINS
 			// HOW MANY MINUTES BETWEEN STAT GAINS
 
-			if ( MySettings.S_StatGainDelay > 60 ){ MySettings.S_StatGainDelay = 60.0; } else if ( MySettings.S_StatGainDelay < 5 ){ MySettings.S_StatGainDelay = 5.0; }
+			// if ( MySettings.S_StatGainDelay > 60 ){ MySettings.S_StatGainDelay = 60.0; } else if ( MySettings.S_StatGainDelay < 5 ){ MySettings.S_StatGainDelay = 5.0; }
 
 			return TimeSpan.FromMinutes( MySettings.S_StatGainDelay ); // 15.0 IS DEFAULT
 		}
@@ -446,8 +446,10 @@ namespace Server
 
 		public static int SkillBoostCount()
 		{
-			return Math.Max( 0, Math.Min( MAX_BONUS_SKILL_COUNT, MySettings.S_SkillBoost ) );
-		}
+			//return Math.Max( 0, Math.Min( MAX_BONUS_SKILL_COUNT, MySettings.S_SkillBoost ) );
+			return MySettings.S_SkillBoost;
+
+        }
 
 		public static int StartTypeBonusSkillCount( CharacterType type, PlayerMobile player )
 		{
