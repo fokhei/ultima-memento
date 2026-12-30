@@ -6912,9 +6912,14 @@ namespace Server.Mobiles
 
 			if ( ourSkill == null || theirSkill == null )
 				return TeachResult.Failure;
-				
-			if (theirSkill.IsSecondarySkill())
-				return TeachResult.NoSecondarySkills;
+			
+
+			if (!KConfig.EnableNpcTeachSecondarySkills) 
+			{
+				if (theirSkill.IsSecondarySkill())
+					return TeachResult.NoSecondarySkills;
+			}
+			
 
 			int baseToSet = ourSkill.BaseFixedPoint / 3;
 
@@ -7253,7 +7258,8 @@ namespace Server.Mobiles
 						if ( toTeach > 42.0 )
 							toTeach = 42.0;
 
-						list.Add( new TeachEntry( (SkillName)i, this, from, (!skill.IsSecondarySkill() && toTeach > theirSkill.Base )) );
+						bool enabled = skill.IsSecondarySkill() ? KConfig.EnableNpcTeachSecondarySkills : true;
+                        list.Add( new TeachEntry( (SkillName)i, this, from, enabled && toTeach > theirSkill.Base) );	
 					}
 				}
 			}
