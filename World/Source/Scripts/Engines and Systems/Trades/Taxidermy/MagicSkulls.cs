@@ -281,7 +281,7 @@ namespace Server.Misc
 
 namespace Server.Items
 {
-	public class HeartOfIce: Item
+	public class HeartOfIce: BaseHeart
 	{
 		public string HeartKiller;
 		public string HeartWhere;
@@ -330,7 +330,7 @@ namespace Server.Items
 		}
 	}
 
-	public class HeartOfFire: Item
+	public class HeartOfFire: BaseHeart
 	{
 		public string HeartKiller;
 		public string HeartWhere;
@@ -380,7 +380,7 @@ namespace Server.Items
 
 	[Furniture]
 	[Flipable(0x3DE0, 0x3DE1)]
-	public class SkullMinotaur: Item
+	public class SkullMinotaur: BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -427,7 +427,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x65CA,0x65CB)]
-	public class SkullDinosaur : Item
+	public class SkullDinosaur : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -474,7 +474,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x3DCC, 0x3DCD)]
-	public class SkullWyrm : Item
+	public class SkullWyrm : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -521,7 +521,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x1AEE, 0x1AEF)]
-	public class SkullGreatDragon : Item
+	public class SkullGreatDragon : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -568,7 +568,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(8782, 8783)]
-	public class SkullDragon : Item
+	public class SkullDragon : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -615,7 +615,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(8784, 8785)]
-	public class SkullDemon : Item
+	public class SkullDemon : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -662,7 +662,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x224, 0x225)]
-	public class SkullGiant : Item
+	public class SkullGiant : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -709,7 +709,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x65C2,0x65C3)]
-	public class DeamonHeadA : Item
+	public class DeamonHeadA : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -756,7 +756,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x65C4,0x65C5)]
-	public class DeamonHeadB : Item
+	public class DeamonHeadB : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -803,7 +803,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x65C6,0x65C7)]
-	public class DeamonHeadC : Item
+	public class DeamonHeadC : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;
@@ -850,7 +850,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(0x65C8,0x65C9)]
-	public class VampireHead : Item
+	public class VampireHead : BaseSkull
 	{
 		public string SkullKiller;
 		public string SkullWhere;

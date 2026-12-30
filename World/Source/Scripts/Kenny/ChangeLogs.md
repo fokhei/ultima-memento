@@ -1,5 +1,8 @@
 # Kenny's Change Logs
 
+- [feature] CategorizedAddGump: items section improvement
+    - re-design the items catagery
+
 - [feature] GenCategorization improvement
     - alias command `[gencat]`
     - supports the use of `#` as a comment in cfg

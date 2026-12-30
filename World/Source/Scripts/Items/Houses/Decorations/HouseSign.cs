@@ -1,13 +1,12 @@
 using System;
 using Server.Prompts;
-using Server.Multis;
 using Server.Network;
 
 namespace Server.Items
 {
 	[Furniture]
 	[Flipable(2967,2968)]
-	public class house_sign_sign_post_a : Item
+	public class house_sign_sign_post_a : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_post_a() : base(2967)
@@ -35,7 +34,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(2970,2969)]
-	public class house_sign_sign_post_b : Item
+	public class house_sign_sign_post_b : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_post_b() : base(2970)
@@ -63,7 +62,7 @@ namespace Server.Items
 	}
 	[Furniture]
 	[Flipable(3082,3081)]
-	public class house_sign_sign_merc : Item
+	public class house_sign_sign_merc : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_merc() : base(3082)
@@ -79,9 +78,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -97,9 +93,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -122,7 +115,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3008,3007)]
-	public class house_sign_sign_armor : Item
+	public class house_sign_sign_armor : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_armor() : base(3008)
@@ -138,9 +131,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -156,9 +146,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -181,7 +168,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2980,2979)]
-	public class house_sign_sign_bake : Item
+	public class house_sign_sign_bake : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_bake() : base(2980)
@@ -197,9 +184,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -215,9 +199,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -240,7 +221,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3084,3083)]
-	public class house_sign_sign_bank : Item
+	public class house_sign_sign_bank : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_bank() : base(3084)
@@ -256,9 +237,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -274,9 +252,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -299,7 +274,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3004,3003)]
-	public class house_sign_sign_bard : Item
+	public class house_sign_sign_bard : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_bard() : base(3004)
@@ -315,9 +290,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -333,9 +305,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -358,7 +327,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3016,3015)]
-	public class house_sign_sign_smith : Item
+	public class house_sign_sign_smith : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_smith() : base(3016)
@@ -374,9 +343,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -392,9 +358,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -417,7 +380,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3022,3021)]
-	public class house_sign_sign_bow : Item
+	public class house_sign_sign_bow : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_bow() : base(3022)
@@ -433,9 +396,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -451,9 +411,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -476,7 +433,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2998,2997)]
-	public class house_sign_sign_ship : Item
+	public class house_sign_sign_ship : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_ship() : base(2998)
@@ -492,9 +449,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -510,9 +464,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -535,7 +486,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3006,3005)]
-	public class house_sign_sign_fletch : Item
+	public class house_sign_sign_fletch : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_fletch() : base(3006)
@@ -551,9 +502,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -569,9 +517,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -594,7 +539,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2988,2987)]
-	public class house_sign_sign_heal : Item
+	public class house_sign_sign_heal : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_heal() : base(2988)
@@ -610,9 +555,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -628,9 +570,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -653,7 +592,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2996,2995)]
-	public class house_sign_sign_inn : Item
+	public class house_sign_sign_inn : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_inn() : base(2996)
@@ -669,9 +608,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -687,9 +623,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -712,7 +645,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3010,3009)]
-	public class house_sign_sign_gem : Item
+	public class house_sign_sign_gem : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_gem() : base(3010)
@@ -728,9 +661,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -746,9 +676,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -771,7 +698,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2966,2965)]
-	public class house_sign_sign_book : Item
+	public class house_sign_sign_book : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_book() : base(2966)
@@ -787,9 +714,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -805,9 +729,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -830,7 +751,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2990,2989)]
-	public class house_sign_sign_mage : Item
+	public class house_sign_sign_mage : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_mage() : base(2990)
@@ -846,9 +767,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -864,9 +782,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -889,7 +804,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3020,3019)]
-	public class house_sign_sign_supply : Item
+	public class house_sign_sign_supply : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_supply() : base(3020)
@@ -905,9 +820,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -923,9 +835,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -948,7 +857,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3014,3013)]
-	public class house_sign_sign_herb : Item
+	public class house_sign_sign_herb : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_herb() : base(3014)
@@ -964,9 +873,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -982,9 +888,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1007,7 +910,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3000,2999)]
-	public class house_sign_sign_pen : Item
+	public class house_sign_sign_pen : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_pen() : base(3000)
@@ -1023,9 +926,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1041,9 +941,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1066,7 +963,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2982,2981)]
-	public class house_sign_sign_sew : Item
+	public class house_sign_sign_sew : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_sew() : base(2982)
@@ -1082,9 +979,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1100,9 +994,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1125,7 +1016,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(3012,3011)]
-	public class house_sign_sign_tavern : Item
+	public class house_sign_sign_tavern : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_tavern() : base(3012)
@@ -1141,9 +1032,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1159,9 +1047,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1184,7 +1069,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2984,2983)]
-	public class house_sign_sign_tinker : Item
+	public class house_sign_sign_tinker : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_tinker() : base(2984)
@@ -1200,9 +1085,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1218,9 +1100,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1243,7 +1122,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2992,2991)]
-	public class house_sign_sign_wood : Item
+	public class house_sign_sign_wood : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_wood() : base(2992)
@@ -1259,9 +1138,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1277,9 +1153,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
@@ -1302,7 +1175,7 @@ namespace Server.Items
 ////////////////////////////////////////////////////////////////////////
 	[Furniture]
 	[Flipable(2811,2812)]
-	public class house_sign_sign_necro : Item
+	public class house_sign_sign_necro : BaseHouseSign
 	{
 		[Constructable]
 		public house_sign_sign_necro() : base(2811)
@@ -1318,9 +1191,6 @@ namespace Server.Items
 
 		public override void OnDoubleClick( Mobile from )
 		{
-			if ( !BaseHouse.CheckRename( from, this ) )
-				return;
-
 			from.SendMessage("Please Enter The New Name For This Sign");
 			from.Prompt = new RenamePrompt( this );
 		}
@@ -1336,9 +1206,6 @@ namespace Server.Items
 
 			public override void OnResponse( Mobile from, string text )
 			{
-				if ( !BaseHouse.CheckRename( from, m_Sign ) )
-					return;
-
 				m_Sign.Name = text;
 				from.SendMessage("The Name has been changed"); 
 			}
