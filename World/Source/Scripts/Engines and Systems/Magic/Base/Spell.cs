@@ -677,14 +677,17 @@ namespace Server.Spells
 			if ( spell != null && spell.IsItemCast && !spell.IsScrollCast )
 				return true;
 
-			if ( m is PlayerMobile )
+			if (!KConfig.EnableMixSpells) 
 			{
-				if ( m.Skills[SkillName.Necromancy].Value >= 1 && m.Skills[SkillName.Elementalism].Value >= 1 && ( s is ElementalSpell || s is NecromancerSpell ) )
-					canCast = false;
-				if ( m.Skills[SkillName.Magery].Value >= 1 && m.Skills[SkillName.Elementalism].Value >= 1 && ( s is ElementalSpell || s is MagerySpell ) )
-					canCast = false;
-				if ( m.Skills[SkillName.Elementalism].Value >= 1 && s is ResearchSpell )
-					canCast = false;
+				if ( m is PlayerMobile )
+				{
+					if ( m.Skills[SkillName.Necromancy].Value >= 1 && m.Skills[SkillName.Elementalism].Value >= 1 && ( s is ElementalSpell || s is NecromancerSpell ) )
+						canCast = false;
+					if ( m.Skills[SkillName.Magery].Value >= 1 && m.Skills[SkillName.Elementalism].Value >= 1 && ( s is ElementalSpell || s is MagerySpell ) )
+						canCast = false;
+					if ( m.Skills[SkillName.Elementalism].Value >= 1 && s is ResearchSpell )
+						canCast = false;
+				}
 			}
 
 			if ( !canCast )

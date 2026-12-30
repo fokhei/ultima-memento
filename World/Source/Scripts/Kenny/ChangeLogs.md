@@ -1,5 +1,6 @@
 # Kenny's Change Logs
 
+- [feature] options for mix spell
 
 - [fix] Creature in zero locaiton bug
 
