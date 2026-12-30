@@ -1,5 +1,6 @@
 # Kenny's Change Logs
 
+- [feature] CategorizedAddGump: Bundles
 
 - [feature] type specify of HalloweenCostume
 
