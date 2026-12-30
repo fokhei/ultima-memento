@@ -1,5 +1,8 @@
 # Kenny's Change Logs
 
+- [feature] GoGump improvement
+    - re-open GoGump after click
+    - add 3 Champion Idol locations 
 
 - [feature] CategorizedAddGump improvement
     - fix no hue bug
