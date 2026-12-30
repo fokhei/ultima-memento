@@ -1,15 +1,33 @@
+using System;
 namespace Server
 {
-	/// <summary>
-	/// You may apply explicit overrides `MySettings` overrides here.
-	/// This file will never be touched by Memento development.
-	/// </summary>
+
 	public static class SettingOverrides
 	{
 		public static void Initialize()
 		{
-			// Example:
-			// MySettings.S_SaveOnCharacterLogout = true;
+			SettingOverrides.Apply();
 		}
+
+
+		public static void Configure()
+		{
+			SettingOverrides.Apply();
+		}
+
+		/// <summary>
+		/// You may apply explicit overrides `MySettings` overrides here.
+		/// This file will never be touched by Memento development.
+		/// </summary>
+		public static void Apply()
+		{
+			MySettings.ConsoleLog = true;
+			MySettings.S_ServerName = "Local Memento";
+			MySettings.S_DeleteDays = 0.0;
+			MySettings.S_NoMountsInCertainRegions = false;
+			MySettings.S_NoMountBuilding = false;
+			MySettings.S_NoMountsInHouses = false;
+		}
+
 	}
 }
