@@ -1,5 +1,9 @@
 # Kenny's Change Logs
 
+
+- [fix] Add AddGump
+    - remove non-existent items and mobiles
+
 - [feature] GoGump improvement
     - re-open GoGump after click
     - add 3 Champion Idol locations 
