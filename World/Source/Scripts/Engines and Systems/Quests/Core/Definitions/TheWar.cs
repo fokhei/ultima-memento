@@ -87,7 +87,8 @@ namespace Server.Engines.MLQuests.Definitions
 
         public override TimeSpan GetRestartDelay()
         {
-            return TimeSpan.FromHours(23);
+            // return TimeSpan.FromHours(23);
+             return KConfig.TheWarQuestRestartDelay;
         }
     }
 

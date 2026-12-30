@@ -1,5 +1,7 @@
 # Kenny's Change Logs
 
+- [feature] options for delay of the war quest
+
 - [feature] options for summon henchmen anywhere
 
 - [feature] options for npc who teach secondary skills

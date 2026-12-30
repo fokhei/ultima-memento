@@ -16,5 +16,9 @@ namespace Server
          // 是否允許在任何地方召喚僱傭兵
         public static bool SummonHenchmanAnyWhere = true;
 
+        // 任務 "The War" (鐵匠武器配方任務) 重接間距
+        public static TimeSpan TheWarQuestRestartDelay = TimeSpan.FromMinutes(1);
+
+
     }
 }
