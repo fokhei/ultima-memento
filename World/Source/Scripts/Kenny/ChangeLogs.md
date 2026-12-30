@@ -1,5 +1,8 @@
 # Kenny's Change Logs
 
+
+- [feature] type specify of HalloweenCostume
+
 - [fix] remove hardcode limitations
     - S_StatGainDelay
     - S_SkillBoost
