@@ -1,5 +1,7 @@
 # Kenny's Change Logs
 
+- [feature] options for summon henchmen anywhere
+
 - [feature] options for npc who teach secondary skills
 
 - [feature] options for mix spell

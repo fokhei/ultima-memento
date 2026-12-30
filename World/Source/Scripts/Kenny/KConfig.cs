@@ -13,5 +13,8 @@ namespace Server
         // 是否啟用 NPC 教授次要技能
         public static bool EnableNpcTeachSecondarySkills = true; 
 
+         // 是否允許在任何地方召喚僱傭兵
+        public static bool SummonHenchmanAnyWhere = true;
+
     }
 }
