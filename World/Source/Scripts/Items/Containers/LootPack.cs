@@ -115,11 +115,12 @@ namespace Server
 		public static readonly LootPackItem[] ReagentItems = new LootPackItem[] { new LootPackItem( typeof( BlackPearl ), 1 ) };
 		public static readonly LootPackItem[] SongItems = new LootPackItem[] { new LootPackItem( typeof( FoeRequiemScroll ), 1 ) };
 		public static readonly LootPackItem[] MusicItems = new LootPackItem[] { new LootPackItem( typeof( Lute ), 1 ) };
+        public static readonly LootPackItem[] RandomRuneItems = new LootPackItem[] { new LootPackItem(typeof(RandomRune), 1) };
 
-		// ------------------------------------------------------------------------------------------------------------------------------------------
+        // ------------------------------------------------------------------------------------------------------------------------------------------
 
-		#region Magic Items
-		public static readonly LootPackItem[] MagicItemsPoor = new LootPackItem[]
+        #region Magic Items
+        public static readonly LootPackItem[] MagicItemsPoor = new LootPackItem[]
 			{
 				new LootPackItem( typeof( BaseWeapon ), 3 ),
 				new LootPackItem( typeof( BaseRanged ), 1 ),
@@ -232,8 +233,9 @@ namespace Server
 				new LootPackEntry( false, Spellbooks,				 0.04, 1, 1, 0, 25 ),
 				new LootPackEntry( false, Quivers,				  	 0.02, 1, 1, 0, 25 ),
 				new LootPackEntry( false, MagicItemsMeager1,	 	20.40, 1, 2, 0, 25 ),
-				new LootPackEntry( false, LowPotionItems,			20.00, 1 )
-			} );
+				new LootPackEntry( false, LowPotionItems,			20.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,    KUtil.RandomRuneChange(5.00), 1 )
+            } );
 
 		public static readonly LootPack MonsterMeager = new LootPack( new LootPackEntry[]
 			{
@@ -243,8 +245,9 @@ namespace Server
 				new LootPackEntry( false, Instruments,				  0.20, 1, 2, 0, 30 ),
 				new LootPackEntry( false, Spellbooks,				  0.20, 1, 2, 0, 30 ),
 				new LootPackEntry( false, Quivers,				  	  0.10, 1, 2, 0, 30 ),
-				new LootPackEntry( false, LowPotionItems,			 50.00, 1 )
-			} );
+				new LootPackEntry( false, LowPotionItems,			 50.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange(5.00), 1 )
+            } );
 
 		public static readonly LootPack MonsterAverage = new LootPack( new LootPackEntry[]
 			{
@@ -255,8 +258,9 @@ namespace Server
 				new LootPackEntry( false, Instruments,				 0.80, 1, 3, 0, 40 ),
 				new LootPackEntry( false, Spellbooks,				 0.80, 1, 3, 0, 40 ),
 				new LootPackEntry( false, Quivers,				  	 0.40, 1, 3, 0, 40 ),
-				new LootPackEntry( false, MedPotionItems,			20.00, 1 )
-			} );
+				new LootPackEntry( false, MedPotionItems,			20.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(5.00), 1 )
+            } );
 
 		public static readonly LootPack MonsterRich = new LootPack( new LootPackEntry[]
 			{
@@ -268,8 +272,9 @@ namespace Server
 				new LootPackEntry( false, Spellbooks,				 4.00, 2, 3, 20, 40 ),
 				new LootPackEntry( false, Quivers,				  	 2.00, 2, 3, 20, 40 ),
 				new LootPackEntry( false, SArtyItems,				 1.00, 2, 3, 20, 40 ),
-				new LootPackEntry( false, MedPotionItems,			50.00, 1 )
-			} );
+				new LootPackEntry( false, MedPotionItems,			50.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(5.00), 1 ),
+            } );
 
 		public static readonly LootPack MonsterFilthyRich = new LootPack( new LootPackEntry[]
 			{
@@ -282,8 +287,9 @@ namespace Server
 				new LootPackEntry( false, Quivers,				  	  	 2.00, 2, 4, 25,  50 ),
 				new LootPackEntry( false, SArtyItems,				  	 1.00, 1 ),
 				new LootPackEntry( false, ArtyItems,				 	 0.50, 1 ),
-				new LootPackEntry( false, HighPotionItems,				25.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,				25.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(5.00), 1 )
+            } );
 
 		public static readonly LootPack MonsterUltraRich = new LootPack( new LootPackEntry[]
 			{
@@ -299,8 +305,9 @@ namespace Server
 				new LootPackEntry( false, Quivers,				  	  4.00, 2, 5, 40, 70 ),
 				new LootPackEntry( false, SArtyItems,				  2.00, 1 ),
 				new LootPackEntry( false, ArtyItems,				  1.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,			 50.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,			 50.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange( 5.00), 1 )
+            } );
 
 		public static readonly LootPack MonsterMegaRich = new LootPack( new LootPackEntry[]
 			{
@@ -320,8 +327,9 @@ namespace Server
 				new LootPackEntry( false, Quivers,				  	  6.00, 3, 5, 40, 70 ),
 				new LootPackEntry( false, SArtyItems,				  4.00, 1 ),
 				new LootPackEntry( false, ArtyItems,				  2.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,			 75.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,			 75.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(5.00), 1 )
+            } );
 		#endregion
 
 		// ------------------------------------------------------------------------------------------------------------------------------------------
@@ -337,8 +345,9 @@ namespace Server
 				new LootPackEntry( false, LowScrollItems,			 5.00, 1 ),
 				new LootPackEntry( false, GemItems,					20.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				 5.00, 1 ),
-				new LootPackEntry( false, LowPotionItems,			 5.00, 1 )
-			} );
+				new LootPackEntry( false, LowPotionItems,			 5.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(10.00), 1 ),
+            } );
 
 		public static readonly LootPack TreasureMeager = new LootPack( new LootPackEntry[]
 			{
@@ -349,8 +358,9 @@ namespace Server
 				new LootPackEntry( false, LowScrollItems,			 10.00, 1 ),
 				new LootPackEntry( false, GemItems,					 40.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				 10.00, 1 ),
-				new LootPackEntry( false, LowPotionItems,			 10.00, 1 )
-			} );
+				new LootPackEntry( false, LowPotionItems,			 10.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange(20.00), 1 ),
+            });
 
 		public static readonly LootPack TreasureAverage = new LootPack( new LootPackEntry[]
 			{
@@ -361,8 +371,9 @@ namespace Server
 				new LootPackEntry( false, MedScrollItems,			20.00, 1 ),
 				new LootPackEntry( false, GemItems,					60.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				20.00, 1 ),
-				new LootPackEntry( false, MedPotionItems,			20.00, 1 )
-			} );
+				new LootPackEntry( false, MedPotionItems,			20.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange(30.00), 1 ),
+            });
 
 		public static readonly LootPack TreasureRich = new LootPack( new LootPackEntry[]
 			{
@@ -374,8 +385,9 @@ namespace Server
 				new LootPackEntry( false, HighScrollItems,			30.00, 1 ),
 				new LootPackEntry( false, GemItems,					70.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				30.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,			30.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,			30.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(40.00), 1 ),
+            });
 
 		public static readonly LootPack TreasureFilthyRich = new LootPack( new LootPackEntry[]
 			{
@@ -388,8 +400,9 @@ namespace Server
 				new LootPackEntry( false, HighScrollItems,			 	40.00, 1 ),
 				new LootPackEntry( false, GemItems,						80.00, 1 ),
 				new LootPackEntry( false, ReagentItems,					40.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,				40.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,				40.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange(50.00), 1 ),
+            });
 
 		public static readonly LootPack TreasureUltraRich = new LootPack( new LootPackEntry[]
 			{
@@ -402,8 +415,9 @@ namespace Server
 				new LootPackEntry( false, HighScrollItems,			 50.00, 1 ),
 				new LootPackEntry( false, GemItems,					 90.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				 50.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,			 50.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,			 50.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,             KUtil.RandomRuneChange(60.00), 1 ),
+            });
 
 		public static readonly LootPack TreasureMegaRich = new LootPack( new LootPackEntry[]
 			{
@@ -417,8 +431,9 @@ namespace Server
 				new LootPackEntry( false, HighScrollItems,			 60.00, 1 ),
 				new LootPackEntry( false, GemItems,					100.00, 1 ),
 				new LootPackEntry( false, ReagentItems,				 60.00, 1 ),
-				new LootPackEntry( false, HighPotionItems,			 60.00, 1 )
-			} );
+				new LootPackEntry( false, HighPotionItems,			 60.00, 1 ),
+                new LootPackEntry( false, RandomRuneItems,            KUtil.RandomRuneChange(60.00), 1 ),
+            });
 		#endregion
 
 		// ------------------------------------------------------------------------------------------------------------------------------------------

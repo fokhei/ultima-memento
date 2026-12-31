@@ -1,5 +1,7 @@
 # Kenny's Change Logs
 
+- [feature] options for drop RandomRune on loot
+
 - [feature] premarked recallrunes and runebooks
     - new item `RandomRune` for 135 open locations
     - new bundle `All_Runebooks`

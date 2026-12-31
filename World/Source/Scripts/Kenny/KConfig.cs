@@ -2,7 +2,7 @@ using System;
 
 namespace Server
 {
-    // 此榴配置檔用於 Kenny 的自訂設定
+    //  Kenny 的自訂功能設定
     
     public static class KConfig
 	{
@@ -20,7 +20,14 @@ namespace Server
         public static TimeSpan TheWarQuestRestartDelay = TimeSpan.FromMinutes(1);
 
 
-        // 是否啟用金幣以外的貸幣生成 (DDGemstones, DDGoldNuggets, DDSilver, DDCopper )
+        // 是否啟用金幣以外的貸幣 (DDGemstones, DDGoldNuggets, DDSilver, DDCopper )
         public static bool EnableExtraCurrency = false;
+
+
+        // 是否啟用 RandomRune
+        public static bool EnableRandomRune = true;
+
+
     }
+
 }
