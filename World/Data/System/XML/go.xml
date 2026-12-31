@@ -454,7 +454,7 @@
 				</parent>
 				<child name="Kylearan's Tower" x="6886" y="175" z="6" map="Lodor" />
 				<parent name="Mangar's Tower">
-					<child name="Entrance" x="527" y="1541" z="10" map="Lodor" />
+					<child name="Entrance" x="6527" y="1541" z="10" map="Lodor" />
 					<child name="Lvl 1" x="6295" y="1880" z="25" map="Lodor" />
 					<child name="Lvl 2" x="6290" y="1572" z="0" map="Lodor" />
 					<child name="Lvl 3" x="6482" y="1476" z="5" map="Lodor" />
@@ -462,8 +462,6 @@
 					<child name="Lvl 5" x="6653" y="1490" z="60" map="Lodor" />
 					<child name="Lvl 6" x="6427" y="1541" z="0" map="Lodor" />
 				</parent>
-			</parent>
-			<parent name="Others">
 			</parent>
 			<parent name="Towns">
 				<child name="Skara Brae" x="7019" y="245" z="0" map="Lodor" />
@@ -473,7 +471,7 @@
 			<parent name="Dungeons">
 				<child name="Accursed Maze (Easy)" x="878" y="594" z="0" map="Sosaria" />
 				<parent name="Ancient Pyramid (Normal)">
-					<child name="Entrance" x="1168" y="474" z="2" map="Sosaria" />
+					<child name="Entrance" x="1168" y="472" z="2" map="Sosaria" />
 					<child name="Level 1" x="5322" y="573" z="0" map="Sosaria" />
 					<child name="Level 2" x="5331" y="706" z="0" map="Sosaria" />
 					<child name="Level 3" x="5353" y="908" z="0" map="Sosaria" />
@@ -585,12 +583,12 @@
 				<child name="Lich Tower" x="3508" y="2294" z="0" map="Sosaria" />
 				<child name="Light House" x="3196" y="524" z="0" map="Sosaria" />
 				<child name="Mangar's Tower" x="2824" y="1901" z="0" map="Sosaria" />
-				<child name="Orc Fort Large" x="2314" y="1826" z="0" map="Sosaria" />
-				<child name="Orc Fort Small" x="572" y="503" z="0" map="Sosaria" />
+				<child name="Large Orc Fort" x="2314" y="1826" z="0" map="Sosaria" />
+				<child name="Small Orc Fort" x="572" y="503" z="0" map="Sosaria" />
 				<child name="Pirate Isle" x="1818" y="2232" z="0" map="Sosaria" />
 				<child name="Ratmen Fort" x="3402" y="1187" z="1" map="Sosaria" />
 				<child name="Ratmen Ruins" x="1292" y="1459" z="0" map="Sosaria" />
-				<child name="Ruins 2" x="1709" y="1819" z="0" map="Sosaria" />
+				<child name="Small Ruins" x="1709" y="1819" z="0" map="Sosaria" />
 				<child name="Skara Brae Ruins" x="4754" y="2791" z="0" map="Sosaria" />
 				<child name="Sorcerer Cave" x="3888" y="3694" z="0" map="Sosaria" />
 				<child name="Sosaria Prison" x="1956" y="1328" z="0" map="SerpentIsland" />
@@ -624,13 +622,13 @@
 				<child name="Death Gulch" x="3717" y="1540" z="0" map="Sosaria" />
 				<child name="Devil Guard" x="1656" y="1484" z="2" map="Sosaria" />
 				<child name="Fawn" x="2119" y="276" z="0" map="Sosaria" />
+				<child name="Fort of Stonewall" x="1833" y="756" z="0" map="Sosaria" />
 				<child name="Glacial Coast" x="4766" y="1196" z="2" map="Sosaria" />
 				<child name="Grey" x="902" y="2063" z="0" map="Sosaria" />
 				<child name="Iceclad Fisherman" x="4326" y="1169" z="2" map="Sosaria" />
 				<child name="Montor" x="3212" y="2610" z="1" map="Sosaria" />
 				<child name="Moon" x="806" y="728" z="0" map="Sosaria" />
 				<child name="Mountain Crest" x="4514" y="1276" z="2" map="Sosaria" />
-				<child name="Stone Wall Inn" x="1833" y="756" z="0" map="Sosaria" />
 				<child name="Umbra" x="2662" y="3272" z="0" map="Sosaria" />
 				<child name="Yew" x="2433" y="876" z="2" map="Sosaria" />
 				<child name="Xardok's Castle" x="4478" y="1837" z="0" map="Sosaria" />
