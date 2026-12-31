@@ -1,5 +1,10 @@
 # Kenny's Change Logs
 
+- [feature] premarked recallrunes and runebooks
+    - new item `RandomRune` for 135 open locations
+    - new bundle `All_Runebooks`
+    - new Gachapon for RandomRune
+
 - [feature] options of non-gold currency for loot pack
 
 - [feature] GoGump improvement
