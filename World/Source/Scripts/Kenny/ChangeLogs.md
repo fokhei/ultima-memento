@@ -1,5 +1,11 @@
 # Kenny's Change Logs
 
+
+- [feature] GoGump improvement
+    - rearrange categories
+    - fix name and locations
+    - adjust gump size
+
 - [feature] CategorizedAddGump: Bundles
 
 - [feature] type specify of HalloweenCostume
