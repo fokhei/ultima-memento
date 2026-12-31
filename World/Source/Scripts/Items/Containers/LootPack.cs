@@ -1194,7 +1194,7 @@ namespace Server
 
 						amount = amount * 10;
 
-						if (Utility.RandomMinMax( 1, 100 ) > 99)
+						if (KConfig.EnableExtraCurrency && Utility.RandomMinMax( 1, 100 ) > 99)
 						{
 							int nGm = 20;
 							int nGms = (int)Math.Floor((decimal)(amount/nGm));
@@ -1206,19 +1206,19 @@ namespace Server
 								amount = amount - (nGemstones * nGm);
 							}
 						}
-						if (Utility.RandomMinMax( 1, 100 ) > 95)
+						if (KConfig.EnableExtraCurrency && Utility.RandomMinMax(1, 100) > 95)
 						{
 							int nGs = 10;
-							int nGps = (int)Math.Floor((decimal)(amount/nGs));
+							int nGps = (int)Math.Floor((decimal)(amount / nGs));
 							if (nGps > 0)
 							{
-								int nNuggets = Utility.RandomMinMax( 1, nGps );
-									if ( nNuggets < 10 ){ nNuggets = Utility.RandomMinMax( 10, 15 ); }
-								pack.DropItem( new DDGoldNuggets( nNuggets ) );
+								int nNuggets = Utility.RandomMinMax(1, nGps);
+								if (nNuggets < 10) { nNuggets = Utility.RandomMinMax(10, 15); }
+								pack.DropItem(new DDGoldNuggets(nNuggets));
 								amount = amount - (nNuggets * nGs);
 							}
 						}
-						if (Utility.RandomMinMax( 1, 100 ) > 66)
+						if (!KConfig.EnableExtraCurrency || Utility.RandomMinMax( 1, 100 ) > 66)
 						{
 							int nGp = 10;
 							int nGpp = (int)Math.Floor((decimal)(amount/nGp));
@@ -1230,23 +1230,23 @@ namespace Server
 								amount = amount - (nGold * nGp);
 							}
 						}
-						if (Utility.RandomMinMax( 1, 100 ) > 33)
+						if (KConfig.EnableExtraCurrency && Utility.RandomMinMax(1, 100) > 33)
 						{
 							int nSp = 5;
-							int nSpp = (int)Math.Floor((decimal)(amount/nSp));
+							int nSpp = (int)Math.Floor((decimal)(amount / nSp));
 							if (nSpp > 0)
 							{
-								int nSilver = Utility.RandomMinMax( 1, nSpp );
-									if ( nSilver < 10 ){ nSilver = Utility.RandomMinMax( 10, 15 ); }
-								pack.DropItem( new DDSilver( nSilver ) );
+								int nSilver = Utility.RandomMinMax(1, nSpp);
+								if (nSilver < 10) { nSilver = Utility.RandomMinMax(10, 15); }
+								pack.DropItem(new DDSilver(nSilver));
 								amount = amount - (nSilver * nSp);
 							}
 						}
-						if (amount > 0)
+						if (KConfig.EnableExtraCurrency &&  amount > 0)
 						{
-							if ( amount < 10 ){ amount = Utility.RandomMinMax( 10, 15 ); }
+							if (amount < 10) { amount = Utility.RandomMinMax(10, 15); }
 							foreach (var item in ItemUtilities.AddStacks(amount, () => new DDCopper()))
-								pack.DropItem( item );
+								pack.DropItem(item);
 						}
 					}
 				}

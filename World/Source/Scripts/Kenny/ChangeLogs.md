@@ -1,5 +1,6 @@
 # Kenny's Change Logs
 
+- [feature] options of non-gold currency for loot pack
 
 - [feature] GoGump improvement
     - rearrange categories

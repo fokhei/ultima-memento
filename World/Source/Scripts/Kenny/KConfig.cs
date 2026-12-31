@@ -20,5 +20,7 @@ namespace Server
         public static TimeSpan TheWarQuestRestartDelay = TimeSpan.FromMinutes(1);
 
 
+        // 是否啟用金幣以外的貸幣生成 (DDGemstones, DDGoldNuggets, DDSilver, DDCopper )
+        public static bool EnableExtraCurrency = false;
     }
 }
