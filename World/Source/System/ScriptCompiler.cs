@@ -25,6 +25,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Reflection;
 using System.Security.Cryptography;
 using Microsoft.CSharp;
@@ -214,66 +215,179 @@ namespace Server
 
 			DeleteFiles( "Data*.bin" );
 
-			using( StreamWriter writer = new StreamWriter( "Data/Data.ref" ) )
-			using ( CSharpCodeProvider provider = new CSharpCodeProvider() )
+			string path = GetUnusedPath( "Data" );
+			string roslynCsc = Path.Combine( Core.BaseDirectory, "Roslyn", "csc.exe" );
+
+			if( !File.Exists( roslynCsc ) )
 			{
-				string path = GetUnusedPath( "Data" );
+				Console.WriteLine( "ScriptCompiler: Roslyn csc.exe not found at {0}", roslynCsc );
+				assembly = null;
+				return false;
+			}
 
-				CompilerParameters parms = new CompilerParameters( GetReferenceAssemblies(), path, debug );
+			string rspPath = Path.Combine( Core.BaseDirectory, "Data", "Data.rsp" );
+			using( StreamWriter rsp = new StreamWriter( rspPath, false, Encoding.UTF8 ) )
+			{
+				rsp.WriteLine( "/nologo" );
+				rsp.WriteLine( "/utf8output" );
+				rsp.WriteLine( "/nowarn:0162,0168,0169,0184,0219,0649" );
+				rsp.WriteLine( "/target:library" );
+				rsp.WriteLine( "/langversion:latest" );
+				rsp.WriteLine( "/out:\"{0}\"", path );
 
-				string defines = GetDefines();
-
-				if( defines != null )
-					parms.CompilerOptions = defines;
+				if( debug )
+				{
+					rsp.WriteLine( "/debug+" );
+					rsp.WriteLine( "/optimize-" );
+				}
+				else
+				{
+					rsp.WriteLine( "/debug-" );
+					rsp.WriteLine( "/optimize+" );
+				}
 
 				if( Core.HaltOnWarning )
-					parms.WarningLevel = 4;
+					rsp.WriteLine( "/warn:4" );
 
-				CompilerResults results = provider.CompileAssemblyFromFile( parms, files );
+				string defines = GetDefines();
+				if( defines != null )
+					rsp.WriteLine( defines );
 
-				m_AdditionalReferences.Add( path );
+				foreach( string refAsm in GetReferenceAssemblies() )
+					rsp.WriteLine( "/r:\"{0}\"", refAsm );
 
-				Display( results );
+				foreach( string file in files )
+					rsp.WriteLine( "\"{0}\"", file );
+			}
+
+			CompilerResults results = new CompilerResults( new TempFileCollection() );
+			int exitCode = RunRoslynCsc( roslynCsc, rspPath, results );
+
+			m_AdditionalReferences.Add( path );
+
+			Display( results );
+
+			if( exitCode != 0 )
+			{
+				assembly = null;
+				return false;
+			}
 
 #if !MONO
-				if( results.Errors.Count > 0 )
+			if( results.Errors.Count > 0 )
+			{
+				foreach( CompilerError err in results.Errors )
 				{
-					assembly = null;
-					return false;
-				}
-#else
-				if( results.Errors.Count > 0 ) {
-					foreach( CompilerError err in results.Errors ) {
-						if ( !err.IsWarning ) {
-							assembly = null;
-							return false;
-						}
+					if( !err.IsWarning )
+					{
+						assembly = null;
+						return false;
 					}
 				}
+			}
+#else
+			if( results.Errors.Count > 0 ) {
+				foreach( CompilerError err in results.Errors ) {
+					if ( !err.IsWarning ) {
+						assembly = null;
+						return false;
+					}
+				}
+			}
 #endif
 
-
-				if( cache && Path.GetFileName( path ) == "Data.bin" )
+			if( cache && Path.GetFileName( path ) == "Data.bin" )
+			{
+				try
 				{
-					try
-					{
-						byte[] hashCode = GetHashCode( path, files, debug );
+					byte[] hashCode = GetHashCode( path, files, debug );
 
-						using( FileStream fs = new FileStream( "Data/Data.hash", FileMode.Create, FileAccess.Write, FileShare.None ) )
+					using( FileStream fs = new FileStream( "Data/Data.hash", FileMode.Create, FileAccess.Write, FileShare.None ) )
+					{
+						using( BinaryWriter bin = new BinaryWriter( fs ) )
 						{
-							using( BinaryWriter bin = new BinaryWriter( fs ) )
-							{
-								bin.Write( hashCode, 0, hashCode.Length );
-							}
+							bin.Write( hashCode, 0, hashCode.Length );
 						}
 					}
-					catch
-					{
-					}
+				}
+				catch
+				{
+				}
+			}
+
+			assembly = Assembly.LoadFrom( path );
+			return true;
+		}
+
+		private static readonly Regex m_CscErrorRegex = new Regex(
+			@"^(?<file>.+?)\((?<line>\d+),(?<col>\d+)\):\s+(?<level>error|warning|錯誤|警告)\s+(?<code>[A-Z]+\d+):\s+(?<text>.*)$",
+			RegexOptions.Compiled | RegexOptions.IgnoreCase );
+
+		private static int RunRoslynCsc( string cscPath, string rspPath, CompilerResults results )
+		{
+			ProcessStartInfo psi = new ProcessStartInfo
+			{
+				FileName = cscPath,
+				Arguments = string.Format( "@\"{0}\"", rspPath ),
+				UseShellExecute = false,
+				RedirectStandardOutput = true,
+				RedirectStandardError = true,
+				CreateNoWindow = true,
+				StandardOutputEncoding = Encoding.UTF8,
+				StandardErrorEncoding = Encoding.UTF8
+			};
+
+			using( Process proc = Process.Start( psi ) )
+			{
+				string stdout = proc.StandardOutput.ReadToEnd();
+				string stderr = proc.StandardError.ReadToEnd();
+				proc.WaitForExit();
+
+				ParseCscOutput( stdout, results );
+				ParseCscOutput( stderr, results );
+
+				if( proc.ExitCode != 0 && results.Errors.Count == 0 )
+				{
+					if( !string.IsNullOrEmpty( stdout ) )
+						Console.WriteLine( stdout );
+					if( !string.IsNullOrEmpty( stderr ) )
+						Console.WriteLine( stderr );
 				}
 
-				assembly = results.CompiledAssembly;
-				return true;
+				return proc.ExitCode;
+			}
+		}
+
+		private static void ParseCscOutput( string output, CompilerResults results )
+		{
+			if( string.IsNullOrEmpty( output ) )
+				return;
+
+			string[] lines = output.Split( new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries );
+			foreach( string line in lines )
+			{
+				Match m = m_CscErrorRegex.Match( line );
+				if( m.Success )
+				{
+					string level = m.Groups["level"].Value;
+					CompilerError err = new CompilerError(
+						m.Groups["file"].Value.Trim(),
+						int.Parse( m.Groups["line"].Value ),
+						int.Parse( m.Groups["col"].Value ),
+						m.Groups["code"].Value,
+						m.Groups["text"].Value
+					);
+					err.IsWarning =
+						string.Equals( level, "warning", StringComparison.OrdinalIgnoreCase ) ||
+						string.Equals( level, "警告", StringComparison.OrdinalIgnoreCase );
+					results.Errors.Add( err );
+				}
+				else
+				{
+					if( line.IndexOf( "error ", StringComparison.OrdinalIgnoreCase ) >= 0 ||
+						line.IndexOf( "錯誤", StringComparison.OrdinalIgnoreCase ) >= 0 )
+						results.Errors.Add( new CompilerError( null, 0, 0, "CSC", line ) );
+				}
 			}
 		}
 
@@ -307,8 +421,6 @@ namespace Server
 
 				if( errors.Count > 0 )
 					Console.WriteLine( "failed ({0} errors, {1} warnings)", errors.Count, warnings.Count );
-				//else
-					// Console.WriteLine( "done ({0} errors, {1} warnings)", errors.Count, warnings.Count );
 
 				string scriptRoot = Path.GetFullPath( Path.Combine( Core.BaseDirectory, "Data/Scripts" + Path.DirectorySeparatorChar ) );
 				Uri scriptRootUri = new Uri( scriptRoot );
@@ -362,10 +474,6 @@ namespace Server
 				}
 
 				Utility.PopColor();
-			}
-			else
-			{
-				// Console.WriteLine( "done (0 errors, 0 warnings)" );
 			}
 		}
 
