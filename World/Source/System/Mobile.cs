@@ -4324,15 +4324,38 @@ namespace Server
 
 			if( okay )
 			{
-				if( !item.Deleted )
-					item.OnItemUsed( this, item );
 
-				if( !item.Deleted )
-					item.OnDoubleClick( this );
+				bool looted = false;
+                if (item.RootParent != null)
+				{
+					String parentName = item.RootParent.GetType().Name;
+					if (parentName == "Corpse" || parentName == "DungeonChest" || parentName == "LandChest")
+					{
+                        looted = QuickLoot(item);
+                    }
+                }
+
+				if (!looted)
+				{
+                    if (!item.Deleted)
+                        item.OnItemUsed(this, item);
+
+                    if (!item.Deleted)
+                        item.OnDoubleClick(this);
+                }
+             
 			}
 		}
 
-		public virtual void Use( Mobile m )
+
+
+        public virtual bool QuickLoot(Item item)
+        {
+			return false;
+        }
+
+
+        public virtual void Use( Mobile m )
 		{
 			if( m == null || m.Deleted || this.Deleted )
 				return;

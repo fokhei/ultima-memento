@@ -27,7 +27,8 @@ namespace Server
         // 是否啟用 RandomRune
         public static bool EnableRandomRune = true;
 
-
+        // 是否啟用 double click looting (Corpse / DungeonChest / LandChest)
+        public static bool EnableQuickLoot = true;
     }
 
 }

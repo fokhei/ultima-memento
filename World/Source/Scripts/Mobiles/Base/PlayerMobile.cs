@@ -4506,5 +4506,20 @@ namespace Server.Mobiles
         {
 			EventSink.InvokeOnEnterRegion(new OnEnterRegionArgs(this, Old, New));
         }
+
+        public override bool QuickLoot(Item item)
+        {
+			if (!KConfig.EnableQuickLoot)
+			{
+                return false;
+            }
+            BaseContainer.PutStuffInContainer(this, 1, item);
+            int dropSound = item.GetDropSound();
+            if (dropSound == -1)
+                dropSound = Backpack?.DropSound ?? 0x048;
+            PlaySound(dropSound);
+            return true;
+        }
+
     }
 }

@@ -1,5 +1,10 @@
 # Kenny's Change Logs
 
+- [feature] options for quick loot
+    - double click looting on Corpse / DungeonChest / LandChest  
+
+- [feature] update ScriptCompiler with Roslyn csc.exe using latest C# langversion 
+
 - [feature] options for drop RandomRune on loot
 
 - [feature] premarked recallrunes and runebooks
